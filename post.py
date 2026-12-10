@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+"""Публикация: python3 post.py 2026-12-11 06:30 [ru kz qq] [--dry]
+Токен бота берётся из переменной окружения TELEGRAM_BOT_TOKEN."""
+import json, os, sys, glob, urllib.request, uuid
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+CFG = json.load(open(os.path.join(ROOT, 'config.json')))
+FILES = {l: f'week1_{l}.json' for l in ['ru', 'kz', 'qq', 'uz']}
+
+def api(method, fields, photo=None):
+    token = os.environ['TELEGRAM_BOT_TOKEN']
+    url = f'https://api.telegram.org/bot{token}/{method}'
+    b = uuid.uuid4().hex
+    body = b''
+    for k, v in fields.items():
+        body += f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+    if photo:
+        body += (f'--{b}\r\nContent-Disposition: form-data; name="photo"; filename="card.png"\r\n'
+                 f'Content-Type: image/png\r\n\r\n').encode() + open(photo, 'rb').read() + b'\r\n'
+    body += f'--{b}--\r\n'.encode()
+    req = urllib.request.Request(url, body, {'Content-Type': f'multipart/form-data; boundary={b}'})
+    return json.load(urllib.request.urlopen(req, timeout=60))
+
+def find(lang, date, slot):
+    data = json.load(open(os.path.join(ROOT, 'content', FILES[lang])))
+    for d in data['days']:
+        if d['date'] == date:
+            for p in d['posts']:
+                if p['slot'] == slot:
+                    return p
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    dry = '--dry' in sys.argv
+    date, slot, langs = args[0], args[1], (args[2:] or ['ru', 'kz', 'qq', 'uz'])
+    for lang in langs:
+        p = find(lang, date, slot)
+        if not p:
+            print(f'{lang}: нет поста на {date} {slot}'); continue
+        chat = CFG['channels'][lang]['chat_id']
+        if p['type'] == 'card':
+            img = glob.glob(os.path.join(ROOT, 'out', lang, f"{date}_{slot.replace(':','')}_{p['id']}.png"))
+            if dry: print(lang, 'ФОТО', img, len(p['caption'])); continue
+            r = api('sendPhoto', {'chat_id': chat, 'caption': p['caption']}, img[0])
+        else:
+            if dry: print(lang, 'ТЕКСТ', len(p['caption'])); continue
+            r = api('sendMessage', {'chat_id': chat, 'text': p['caption']})
+        print(lang, 'OK' if r.get('ok') else r)
+
+if __name__ == '__main__':
+    main()

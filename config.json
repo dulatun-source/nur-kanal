@@ -1,0 +1,21 @@
+{
+  "timezone": "Asia/Tashkent",
+  "channels": {
+    "ru": {
+      "brand": "НУР · ДУА И ЗИКР",
+      "chat_id": "@nur_dua_ru"
+    },
+    "kz": {
+      "brand": "НҰР · ДҰҒА МЕН ЗІКІР",
+      "chat_id": "@nur_dua_kz"
+    },
+    "qq": {
+      "brand": "NUR · DUWA HÁM ZIKIR",
+      "chat_id": "@nur_dua_qq"
+    },
+    "uz": {
+      "brand": "NUR · DUO VA ZIKR",
+      "chat_id": "@nur_dua_uz"
+    }
+  }
+}
