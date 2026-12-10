@@ -1,0 +1,38 @@
+{
+ "ru": {
+  "handle": "@nur_dua_ru", "brand": "НУР · ДУА И ЗИКР", "source": "Муслим, 854",
+  "labels": ["ДЖУМА","ДЖУМА","ХАДИС","ХАДИС","СУННА","СУННА · 1","СУННА · 2","СУННА · 3","САЛАВАТ","ДЖУМА","ПОДЕЛИТЕСЬ"],
+  "titles": ["Ассаляму *алейкум!*","Сегодня — *джума*","Слова *Пророка* ﷺ","Лучший *день*","Три *сунны* пятницы","Сунна 1: *гусль*","Сунна 2: *аль-Кахф*","Сунна 3: *салават*","*Салават* Пророку ﷺ","*Джума* мубарак!","*Поделитесь* с близкими"],
+  "lines": ["Ассаляму алейкум!","Сегодня пятница — *джума*.","*Пророк*, мир ему и благословение Аллаха, сказал:","«Лучший из дней, в которые восходит солнце, — *пятница*».","Вот *три сунны* этого дня.","Первая — совершить *гусль* перед джума-намазом.","Вторая — прочитать суру *«аль-Кахф»*.","Третья — побольше *салавата* Пророку:","Аллахумма салли аля *Мухаммад*.","*Джума мубарак!*","Поделитесь с *близкими*."],
+  "days": ["Пн","Вт","Ср","Чт","Пт","Сб","Вс"], "fri": 4,
+  "chips": ["Гусль","Аль-Кахф","Салават"],
+  "translit": "Аллахумма салли аля Мухаммад"
+ },
+ "kz": {
+  "handle": "@nur_dua_kz", "brand": "НҰР · ДҰҒА МЕН ЗІКІР", "source": "Мүслим, 854",
+  "labels": ["ЖҰМА","ЖҰМА","ХАДИС","ХАДИС","СҮННЕТ","СҮННЕТ · 1","СҮННЕТ · 2","СҮННЕТ · 3","САЛАУАТ","ЖҰМА","БӨЛІСІҢІЗ"],
+  "titles": ["Ассаламу *ғалейкум!*","Бүгін — *жұма*","*Пайғамбарымыздың* ﷺ сөзі","Ең жақсы *күн*","Жұманың үш *сүннеті*","1-сүннет: *ғұсыл*","2-сүннет: *Кәһф*","3-сүннет: *салауат*","Пайғамбарға ﷺ *салауат*","*Жұма* мүбарак!","Жақындарыңызбен *бөлісіңіз*"],
+  "lines": ["Ассаламу ғалейкум!","Бүгін *жұма*.","*Пайғамбарымыз*, оған Алланың салауаты мен сәлемі болсын, былай деді:","«Күн шыққан күндердің ең жақсысы — *жұма күні*».","Бұл күннің *үш сүннеті* бар.","Біріншісі — жұма намазының алдында *ғұсыл* алу.","Екіншісі — *«Кәһф»* сүресін оқу.","Үшіншісі — Пайғамбарымызға көп *салауат* айту:","Аллаһумма салли ала *Мұхаммад*.","*Жұма мүбарак!*","*Жақындарыңызбен* бөлісіңіз."],
+  "days": ["Дс","Сс","Ср","Бс","Жм","Сб","Жс"], "fri": 4,
+  "chips": ["Ғұсыл","Кәһф","Салауат"],
+  "translit": "Аллаһумма салли ала Мұхаммад"
+ },
+ "qq": {
+  "handle": "@nur_dua_qq", "brand": "NUR · DUWA HÁM ZIKIR", "source": "Muslim, 854",
+  "labels": ["JUMA","JUMA","HÁDIS","HÁDIS","SUNNET","SUNNET · 1","SUNNET · 2","SUNNET · 3","SALAWAT","JUMA","JIBERIŃ"],
+  "titles": ["Assalawma *áleykum!*","Búgin — *juma*","*Payǵambarımızdıń* ﷺ sózi","Eń jaqsı *kún*","Jumanıń úsh *sunneti*","1-sunnet: *ǵusıl*","2-sunnet: *Kahf*","3-sunnet: *salawat*","Payǵambarǵa ﷺ *salawat*","*Juma* mubarak!","Jaqınlarıńızǵa *jiberiń*"],
+  "lines": ["Assalawma áleykum!","Búgin *juma*.","*Payǵambarımız*, oǵan Allanıń salawatı hám sálemi bolsın, bılay dedi:","«Quyash shıqqan kúnlerdiń eń jaqsısı — *juma kúni*».","Bul kúnniń *úsh sunneti* bar.","Birinshisi — juma namazınan aldın *ǵusıl* alıw.","Ekinshisi — *«Kahf»* súresin oqıw.","Úshinshisi — Payǵambarımızǵa kóp *salawat* aytıw:","Allahumma salli ala *Muhammad*.","*Juma mubarak!*","*Jaqınlarıńızǵa* jiberiń."],
+  "days": ["Dú","Si","Sá","Pi","Ju","Sh","Ek"], "fri": 4,
+  "chips": ["Ǵusıl","Kahf","Salawat"],
+  "translit": "Allahumma salli ala Muhammad"
+ },
+ "uz": {
+  "handle": "@nur_dua_uz", "brand": "NUR · DUO VA ZIKR", "source": "Muslim, 854",
+  "labels": ["JUMA","JUMA","HADIS","HADIS","SUNNAT","SUNNAT · 1","SUNNAT · 2","SUNNAT · 3","SALOVOT","JUMA","ULASHING"],
+  "titles": ["Assalomu *alaykum!*","Bugun — *juma*","*Paygʻambarimiz* ﷺ soʻzlari","Eng yaxshi *kun*","Jumaning uchta *sunnati*","1-sunnat: *gʻusl*","2-sunnat: *Kahf*","3-sunnat: *salovot*","Paygʻambarimizga ﷺ *salovot*","*Juma* muborak!","Yaqinlaringiz bilan *ulashing*"],
+  "lines": ["Assalomu alaykum!","Bugun *juma*.","*Paygʻambarimiz* sollallohu alayhi va sallam aytdilar:","«Quyosh chiqadigan kunlarning eng yaxshisi — *juma kuni*».","Bu kunning *uchta sunnati* bor.","Birinchisi — juma namozidan oldin *gʻusl* qilish.","Ikkinchisi — *«Kahf»* surasini oʻqish.","Uchinchisi — Paygʻambarimizga koʻp *salovot* aytish:","Allohumma solli ala *Muhammad*.","*Juma muborak!*","*Yaqinlaringiz* bilan ulashing."],
+  "days": ["Du","Se","Ch","Pa","Ju","Sh","Ya"], "fri": 4,
+  "chips": ["Gʻusl","Kahf","Salovot"],
+  "translit": "Allohumma solli ala Muhammad"
+ }
+}
