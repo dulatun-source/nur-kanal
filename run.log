@@ -40,3 +40,14 @@ tj OK
 === 2026-12-11 12:30:51 UTC · workflow_dispatch
 Токен: OK @NurDuaZikr_bot
 Слот 2026-12-11 12:30 UTC, опоздание 0:00:51.898439
+=== 2026-12-11 13:01:19 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-11 13:00 UTC, опоздание 0:01:19.987889
+>> python3 post.py 2026-12-11 18:00 ru kz qq uz tj --tz=Asia/Tashkent
+ru OK
+kz OK
+qq OK
+uz OK
+tj OK
+>> python3 post.py 2026-12-11 11:00 en --tz=Etc/GMT+2
+en OK
