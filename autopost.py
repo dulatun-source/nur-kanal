@@ -68,6 +68,8 @@ def main():
         loc = inst.astimezone(ZoneInfo(tz))
         d, t = loc.strftime('%Y-%m-%d'), loc.strftime('%H:%M')
         flag = [f'--tz={tz}']
+        if f'{tz} {d} {t}' in CFG.get('skip', []):
+            print(f'{tz} {d} {t}: уже опубликовано вручную — пропуск'); continue
         if t in SLOTS:
             rc |= run(['post.py', d, t] + langs + flag, dry)
         if t == AUDIO:
