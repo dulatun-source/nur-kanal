@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Публикация: python3 post.py 2026-12-11 06:30 [ru kz qq] [--dry]
 Токен бота берётся из переменной окружения TELEGRAM_BOT_TOKEN."""
-import datetime, json, os, sys, glob, urllib.request, uuid
+import datetime, json, os, sys, glob, time, urllib.request, uuid
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
@@ -68,9 +68,14 @@ def main():
             if dry: print(lang, 'ФОТО', img, len(p['caption'])); continue
             r = api('sendPhoto', {'chat_id': chat, 'caption': p['caption']}, img[0])
         else:
-            if dry: print(lang, 'ТЕКСТ', len(p['caption'])); continue
+            if dry: print(lang, 'ТЕКСТ', len(p['caption']), '+', [len(m) for m in p.get('more', [])]); continue
             r = api('sendMessage', {'chat_id': chat, 'text': p['caption']})
         print(lang, 'OK' if r.get('ok') else r)
+        # Длинные тексты (суры, аяты, зикры) уходят отдельными сообщениями сразу после поста
+        for i, m in enumerate(p.get('more', []), 1):
+            time.sleep(1)
+            r = api('sendMessage', {'chat_id': chat, 'text': m})
+            print(lang, f'+{i}', 'OK' if r.get('ok') else r)
 
 if __name__ == '__main__':
     main()
