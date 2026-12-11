@@ -1,0 +1,393 @@
+{
+ "week": "2027-01-08 — 2027-01-14 · Theme: duas along life's path (travel, anger, hoping for a child, dua for loved ones, the start of Shaʿban)",
+ "slots": [
+  "06:30",
+  "09:00",
+  "13:00",
+  "16:30",
+  "20:00",
+  "22:30"
+ ],
+ "days": [
+  {
+   "date": "2027-01-08",
+   "weekday": "Friday",
+   "theme": "Allah is near",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d1_morning",
+     "title": "FROM THE EVIL OF DEEDS",
+     "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا عَمِلْتُ وَمِنْ شَرِّ مَا لَمْ أَعْمَلْ",
+     "tr": "Allahumma inni aʿudhu bika min sharri ma ʿamiltu wa min sharri ma lam aʿmal",
+     "text": "O Allah, I seek refuge in You from the evil of what I have done and from the evil of what I have not yet done",
+     "src": "Muslim, 2716",
+     "caption": "☀️ Good morning!\n\nAisha (may Allah be pleased with her) narrated that the Prophet ﷺ used to say these words in his duas.\n📚 Muslim, 2716\n\nWe don't fully know the consequences of yesterday's deeds, nor what we will do today. Entrust both to Allah and begin your day 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d1_ayah",
+     "caption": "📖 Verse of the day\n\n«Indeed, We created man, and We know what his soul whispers to him. And We are closer to him than his jugular vein.»\n📚 Surah Qaf, 50:16\n\nEven if you have not yet told anyone about your pain, Allah knows it.\n\nDua is not calling out to someone far away — it is turning to the One who is closest 🤍"
+    },
+    {
+     "slot": "11:00",
+     "type": "text",
+     "id": "w5d1_jumua",
+     "caption": "🕌 Jumu'ah Mubarak!\n\nThe Prophet ﷺ said: «Whoever performs wudu and does it well, then comes to Jumu'ah, listens (to the khutbah) and keeps silent, will be forgiven his sins between that Friday and the next, plus three more days. And whoever plays with pebbles (during the khutbah) has done something futile.»\n📚 Muslim, 857\n\nToday:\n✅ Ghusl, a proper wudu and going early\n✅ During the khutbah — no phone, no talking, no fidgeting with your hands\n✅ Throughout the day — plenty of salawat and dua 🤲"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d1_evening",
+     "caption": "🌆 Hands that are not returned empty\n\nThe Prophet ﷺ said: «Indeed, your Lord is Shy and Generous. When His servant raises his hands to Him, He is shy to return them empty.»\n📚 Abu Dawud, 1488; al-Tirmidhi, 3556\n\nPeople grow tired of someone who knocks on their door too often. But Allah dislikes the one who does not knock on His door.\n\nRaise your hands today — they will not come back empty 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d1_story",
+     "caption": "🌧 The dua in the Friday khutbah\n\nAnas (may Allah be pleased with him) narrated: On a Friday, while the Prophet ﷺ was delivering the khutbah, a man entered the mosque and said: «O Messenger of Allah, the livestock are dying and the roads are cut off. Ask Allah to send us rain.» He ﷺ raised his hands and made dua three times: «Allahumma asqina» (O Allah, give us rain).\n\nAnas said: «There was not a single patch of cloud in the sky.» Soon a cloud rose from behind the mountain, rain began to fall, and the sun was not seen for a whole week.\n\nThe next Friday the same man came in and said: «Now the livestock are dying and the roads are cut off — ask Him to stop the rain.» He ﷺ said: «Allahumma hawalayna wa la ʿalayna» (O Allah, around us, not upon us). The rain stopped, and the people walked out in the sunshine.\n📚 al-Bukhari, 1013; Muslim, 897\n\nOne Friday — the asking, the next Friday — the answer. Don't think little of today's dua either 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d1_night",
+     "title": "DUA OF TAWAKKUL",
+     "ar": "رَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ",
+     "tr": "Rabbana ʿalayka tawakkalna wa ilayka anabna wa ilaykal-masir",
+     "text": "Our Lord, upon You we rely, to You we turn, and to You is the return",
+     "src": "Surah al-Mumtahanah, 60:4",
+     "caption": "🌙 The words of Ibrahim (peace be upon him)\n\nIbrahim (peace be upon him) and the believers with him leaned on their Lord with these words when they parted from their people and were left alone.\n📚 Surah al-Mumtahanah, 60:4\n\nDon't take the day's worries to bed with you — hand them over to Allah. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "Saturday",
+   "theme": "Travel and the month of Shaʿban",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d2_morning",
+     "title": "A BLESSED LANDING",
+     "ar": "رَبِّ أَنْزِلْنِي مُنْزَلًا مُبَارَكًا وَأَنْتَ خَيْرُ الْمُنْزِلِينَ",
+     "tr": "Rabbi anzilni munzalan mubarakan wa Anta khayrul-munzilin",
+     "text": "My Lord, let me land at a blessed landing place, for You are the best of those who bring to land",
+     "src": "Surah al-Mu'minun, 23:29",
+     "caption": "☀️ Good morning!\n\nAllah taught this dua to Nuh (peace be upon him) after he boarded the Ark: «And say: „My Lord, let me land at a blessed landing place…“»\n📚 Surah al-Mu'minun, 23:28–29\n\nSetting off on a journey, moving into a new home or starting a new job — ask for every new place with this dua 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d2_ayah",
+     "caption": "📖 Verse of the day\n\n«It is He who made the earth subservient to you, so walk through its regions and eat of His provision. And to Him is the resurrection.»\n📚 Surah al-Mulk, 67:15\n\nMany people have left for another city or another country in search of provision. The road is Allah's earth, and the provision is His provision.\n\nWherever you are, don't forget that the return is to Him 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w5d2_shaban",
+     "caption": "🌙 The month of Shaʿban is approaching\n\nIn these days (depending on the sighting of the new moon) the month of Shaʿban begins — the last month before Ramadan.\n\nAisha (may Allah be pleased with her) said: «I never saw the Prophet ﷺ fast a complete month except Ramadan, and I never saw him fast more in any month than in Shaʿban.»\n📚 al-Bukhari, 1969; Muslim, 1156\n\nWhen Usamah ibn Zayd (may Allah be pleased with him) asked him the reason, he ﷺ said: «It is a month between Rajab and Ramadan that people neglect. In it, deeds are raised to the Lord of the worlds, and I love for my deeds to be raised while I am fasting.»\n📚 an-Nasa'i, 2357\n\nIn Shaʿban:\n✅ If you owe days from Ramadan — make them up first\n✅ Voluntary fasts as you are able: Mondays, Thursdays or a few days of the month\n✅ Gradually increase your Qur'an recitation — getting ready for Ramadan 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d2_problem",
+     "caption": "🆘 A dua for your problem\n\nThe problem: you are setting off on a long journey — to another city, abroad for work, or on a dangerous winter road. Your family stays behind, and your heart is uneasy.\n\nIbn ʿUmar (may Allah be pleased with him) narrated: When the Prophet ﷺ mounted his camel to set out on a journey, he would say «Allahu akbar» three times and then recite the travel dua. When he returned, he would recite it again and add: «Ayibuna, ta'ibuna, ʿabiduna, li Rabbina hamidun» (we return, repenting, worshipping, and praising our Lord).\n📚 Muslim, 1342\n\nWhen and how:\n✅ When you get into a car, bus, train or plane and set off\n✅ After the three takbirs — the dua itself\n✅ In this dua you entrust your family to Allah: «You are the Guardian of the family»\n✅ On the road — follow the safety rules: dua does not cancel caution 🤍\n\nThe full text of the dua 👇",
+     "more": [
+      "🤲 The travel dua\n\nاللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ. اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى. اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ. اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمَنْظَرِ، وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ\n\nAllahu akbar, Allahu akbar, Allahu akbar. Subhanalladhi sakhkhara lana hadha wa ma kunna lahu muqrinin, wa inna ila Rabbina lamunqalibun. Allahumma inna nas'aluka fi safarina hadhal-birra wat-taqwa, wa minal-ʿamali ma tarda. Allahumma hawwin ʿalayna safarana hadha watwi ʿanna buʿdah. Allahumma Antas-sahibu fis-safar, wal-khalifatu fil-ahl. Allahumma inni aʿudhu bika min waʿtha'is-safar, wa ka'abatil-manzar, wa su'il-munqalabi fil-mali wal-ahl\n\n«Allah is the Greatest (three times). Glory be to the One who has made this subservient to us, for we could never have done it ourselves. And indeed, to our Lord we will surely return. O Allah, on this journey of ours we ask You for goodness and piety, and for deeds that please You. O Allah, make this journey easy for us and shorten its distance for us. O Allah, You are the Companion on the journey and the Guardian of the family (in our absence). O Allah, I seek refuge in You from the hardships of travel, from a gloomy sight, and from returning to find harm in my wealth and family»\n📚 Muslim, 1342"
+     ]
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d2_road",
+     "caption": "🛣 Dhikr on the road and returning quickly\n\nJabir (may Allah be pleased with him) said: «(On journeys) when we went uphill we would say „Allahu akbar“, and when we went downhill we would say „SubhanAllah“.»\n📚 al-Bukhari, 2993\n\nThe Prophet ﷺ said: «Travel is a piece of torment: it keeps each of you from his food, his drink and his sleep. So when one of you has finished his business on a journey, let him hurry back to his family.»\n📚 al-Bukhari, 1804; Muslim, 1927\n\nIf you work far from home:\n✅ Spend your time on the road in dhikr\n✅ Stay in touch with your family\n✅ Once you have reached your goal, don't delay your return — your family needs you, not just your money 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d2_night",
+     "title": "BEFORE SLEEP",
+     "ar": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+     "tr": "Bismika Rabbi wadaʿtu janbi wa bika arfaʿuh, in amsakta nafsi farhamha, wa in arsaltaha fahfazha bima tahfazu bihi ʿibadakas-salihin",
+     "text": "My Lord, in Your name I lie down, by You I rise. If You take my soul, have mercy on it; if not, guard it as You guard the pious",
+     "src": "al-Bukhari, 6320",
+     "caption": "🌙 When you go to bed\n\nThe Prophet ﷺ said: «When one of you goes to bed, let him dust it off with the edge of his lower garment, for he does not know what has landed on it. Then let him say this dua.»\n📚 al-Bukhari, 6320; Muslim, 2714\n\nWhether at home or on the road, we go to sleep entrusting our souls to Allah. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "weekday": "Sunday",
+   "theme": "The power of earnest pleading",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d3_morning",
+     "title": "GUIDANCE AND RIGHTNESS",
+     "ar": "اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي",
+     "tr": "Allahummahdini wa saddidni",
+     "text": "O Allah, guide me and keep me on the right course (in my words and deeds)",
+     "src": "Muslim, 2725",
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ said to ʿAli (may Allah be pleased with him): «Say: „Allahummahdini wa saddidni“. When you ask for guidance, think of finding the right road; when you ask for rightness, think of an arrow hitting its target.»\n📚 Muslim, 2725\n\nA short dua, yet enough for every decision you make today 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d3_ayah",
+     "caption": "📖 Verse of the day\n\n«Or do you think that you will enter Paradise without there coming to you the like of what came to those who passed before you? Poverty and hardship struck them, and they were so shaken that even the Messenger and those who believed with him said: „When will the help of Allah come?“ Know that the help of Allah is near.»\n📚 Surah al-Baqarah, 2:214\n\nThe moment help seems late is often the moment it is closest 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w5d3_qadar",
+     "caption": "🛡 Dua is a shield\n\nThe Prophet ﷺ said: «Nothing turns back the decree except dua, and nothing increases one's life span except righteousness.»\n📚 al-Tirmidhi, 2139\n\nThe scholars say: dua is also part of Allah's decree. If Allah has written that His servant will be saved from a calamity, He has also written its cause — the dua.\n\nSo don't abandon dua, saying «Whatever is decreed will happen anyway». Dua is not resisting the decree — it is walking the path Allah has shown 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d3_evening",
+     "caption": "🌆 The One who loves to be asked\n\nThe Prophet ﷺ said: «Whoever does not ask Allah, Allah becomes angry with him.»\n📚 al-Tirmidhi, 3373\n\nWhen you ask people for something, they get annoyed. But Allah is displeased when you do not ask Him.\n\nBig needs and small needs alike — ask Him first 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d3_power",
+     "caption": "💫 The power of dua\n\nThe plea on the day of Badr\n\nʿUmar ibn al-Khattab (may Allah be pleased with him) narrated: On the day of Badr the Prophet ﷺ looked at the idolaters — they were a thousand men, while his companions were just over three hundred. He ﷺ turned towards the qiblah, stretched out his hands and began calling out to his Lord: «O Allah, fulfil for me what You promised me! O Allah, give me what You promised! O Allah, if this band of Muslims perishes, You will not be worshipped on earth.»\n\nHe ﷺ kept pleading for so long that his cloak fell from his shoulders. Abu Bakr (may Allah be pleased with him) came, put the cloak back on his shoulders, embraced him from behind and said: «O Prophet of Allah, your pleading with your Lord is enough. He will surely fulfil His promise to you.»\n\nThen Allah revealed the verse: «Remember when you asked your Lord for help, and He answered you: „I will reinforce you with a thousand angels, following one after another.“»\n📚 Muslim, 1763; Surah al-Anfal, 8:9\n\nThe few overcame the many. The reason was not weapons — it was the plea made to Allah.\n\nWhat is your own «Badr»? Tell Allah about it 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d3_night",
+     "title": "FORGIVE OUR MISTAKES",
+     "ar": "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+     "tr": "Rabbanaghfir lana dhunubana wa israfana fi amrina wa thabbit aqdamana wansurna ʿalal-qawmil-kafirin",
+     "text": "Our Lord, forgive us our sins and our excesses in our affairs, make our feet firm and help us against the disbelieving people",
+     "src": "Surah Al ‘Imran, 3:147",
+     "caption": "🌙 Firmness begins with repentance\n\nThe Qur'an cites this dua as the words of believers who fought alongside the prophets and did not weaken in hardship. Before asking for victory, they asked forgiveness for their sins. And Allah gave them the reward of this world and the excellent reward of the Hereafter.\n📚 Surah Al ‘Imran, 3:146–148\n\nGood night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "weekday": "Monday",
+   "theme": "Overcoming anger",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d4_morning",
+     "title": "TWO LIGHT PHRASES",
+     "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+     "tr": "SubhanAllahi wa bihamdihi, subhanAllahil-ʿAzim",
+     "text": "Glory be to Allah and praise be to Him. Glory be to Allah, the Magnificent",
+     "src": "al-Bukhari, 6406",
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ said: «There are two phrases that are light on the tongue, heavy on the Scale and beloved to the Most Merciful: „SubhanAllahi wa bihamdihi, subhanAllahil-ʿAzim“.»\n📚 al-Bukhari, 6406; Muslim, 2694\n\nOn the road, in a queue, between tasks — one second is enough 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d4_ayah",
+     "caption": "📖 Verse of the day\n\n«…Those who spend (in Allah's way) in ease and in hardship, who restrain their anger and pardon people. And Allah loves those who do good.»\n📚 Surah Al ‘Imran, 3:134\n\nNot getting angry is not always in our hands. But swallowing our anger is.\n\nToday, swallow your anger once and forgive one person 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w5d4_strong",
+     "caption": "💪 Who is truly strong?\n\nThe Prophet ﷺ said: «The strong one is not the one who throws (his opponent) in wrestling. The strong one is the one who controls himself when angry.»\n📚 al-Bukhari, 6114; Muslim, 2609\n\nThe one who raises his voice, slams the door or shouts down the phone is not strong — he is a prisoner of his anger.\n\nThe one who stays silent and then speaks calmly is the winner 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d4_problem",
+     "caption": "🆘 A dua for your problem\n\nThe problem: you lose your temper quickly. One word makes your blood boil, and afterwards you regret what you said — at home, at work, on the road.\n\nSulayman ibn Surad (may Allah be pleased with him) narrated: Two men were insulting each other in the presence of the Prophet ﷺ. One of them went red in the face and his veins swelled. He ﷺ said: «I know a word which, if he said it, what he feels would go away: „Aʿudhu billahi minash-shaytanir-rajim“.»\n📚 al-Bukhari, 3282; Muslim, 2610\n\nThe Prophet ﷺ also said: «When one of you becomes angry while standing, let him sit down. If the anger leaves him, good; otherwise, let him lie down.»\n📚 Abu Dawud, 4782\n\nWhen and how:\n✅ The moment anger flares — seek refuge aloud or within yourself\n✅ If you are standing — sit down; if you are sitting — lie down\n✅ Don't reply or type a message until the anger has passed 🤍\n\nThe full text of the dua 👇",
+     "more": [
+      "🤲 When anger flares\n\nأَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\n\nAʿudhu billahi minash-shaytanir-rajim\n\n«I seek refuge in Allah from the accursed Shaytan»\n📚 al-Bukhari, 3282; Muslim, 2610"
+     ]
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d4_advice",
+     "caption": "🗝 «Do not get angry»\n\nAbu Hurayrah (may Allah be pleased with him) narrated: A man said to the Prophet ﷺ: «Advise me.» He said: «Do not get angry.» The man asked several times, and each time he said: «Do not get angry.»\n📚 al-Bukhari, 6116\n\nThe man was expecting long advice. But this one short piece of advice shuts the door to many sins: divorces, broken family ties, words that can't be taken back, raised hands…\n\nIf someone makes you angry today, remember these words 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d4_night",
+     "title": "ISTIGHFAR OF MUSA (AS)",
+     "ar": "رَبِّ اغْفِرْ لِي وَلِأَخِي وَأَدْخِلْنَا فِي رَحْمَتِكَ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ",
+     "tr": "Rabbighfir li wa li-akhi wa adkhilna fi rahmatik, wa Anta arhamur-rahimin",
+     "text": "My Lord, forgive me and my brother and admit us into Your mercy, for You are the Most Merciful of the merciful",
+     "src": "Surah al-A‘raf, 7:151",
+     "caption": "🌙 A dua after anger\n\nWhen Musa (peace be upon him) saw that his people had worshipped the calf, he became furious and seized his brother Harun by the head, pulling him towards himself. When he learned the truth, his anger subsided and he immediately made this dua.\n📚 Surah al-A‘raf, 7:150–151\n\nIf you spoke harshly to someone, say istighfar before you sleep and apologise tomorrow. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "weekday": "Tuesday",
+   "theme": "Dua for your loved ones",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d5_morning",
+     "title": "MERCY AND GUIDANCE",
+     "ar": "رَبَّنَا آتِنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+     "tr": "Rabbana atina min ladunka rahmatan wa hayyi' lana min amrina rashada",
+     "text": "Our Lord, grant us mercy from Yourself and set our affair on the right course",
+     "src": "Surah al-Kahf, 18:10",
+     "caption": "☀️ Good morning!\n\nThe People of the Cave — young men who left their city to preserve their faith — made this dua as they entered the cave. Allah protected them and made their story eternal in the Qur'an.\n\nIf your affairs are tangled and the future is uncertain, begin your day with this dua 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d5_ayah",
+     "caption": "📖 Verse of the day\n\n«We have enjoined upon man (goodness) to his parents: his mother carried him in weakness upon weakness, and his weaning was in two years. (And We said:) „Be grateful to Me and to your parents. To Me is the return.“»\n📚 Surah Luqman, 31:14\n\nAllah mentioned gratitude to Himself in the same verse as gratitude to parents.\n\nToday, call them or make dua for them 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w5d5_deeds",
+     "caption": "📿 A deed that is never cut off\n\nThe Prophet ﷺ said: «When a person dies, his deeds come to an end except for three: ongoing charity, knowledge that is benefited from, or a righteous child who makes dua for him.»\n📚 Muslim, 1631\n\nIf your parents are alive — earn their duas. If they have passed away — be their deed that is never cut off.\n\nRemember them after every prayer 🤲"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d5_evening",
+     "caption": "🌆 Make dua for your loved ones by name\n\nThe mother of Anas (may Allah be pleased with him) said: «O Messenger of Allah, make dua to Allah for your young servant Anas.» He ﷺ said: «O Allah, increase his wealth and his children, and bless him in what You give him.»\n📚 al-Bukhari, 6334; Muslim, 2480\n\nA mother asked for dua for her child, and the Prophet ﷺ made dua for him by name. Anas lived a long life, and his children and grandchildren were many.\n\nToday, in your dua, mention your children, your parents and your spouse one by one, by name 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d5_story",
+     "caption": "🚪 The door that opened\n\nAbu Hurayrah (may Allah be pleased with him) used to invite his mother to Islam, but she refused. One day she said something hurtful about the Prophet ﷺ. Abu Hurayrah came to him ﷺ in tears and asked him to make dua for his mother's guidance.\n\nThe Prophet ﷺ said: «O Allah, guide the mother of Abu Hurayrah.»\n\nOverjoyed, Abu Hurayrah ran home. The door was closed. Hearing his footsteps, his mother said: «Stay where you are, O Abu Hurayrah.» He heard the splashing of water inside. His mother performed ghusl, got dressed and, without even stopping to put on her headscarf, opened the door and said: «Ashhadu an la ilaha illallah, wa ashhadu anna Muhammadan ʿabduhu wa rasuluh.»\n\nAbu Hurayrah went back weeping with joy. The Prophet ﷺ praised Allah.\n📚 Muslim, 2491\n\nDoes a loved one not listen to you? Keep telling Allah about them. Hearts are in His hand 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d5_night",
+     "title": "FORGIVE MY PARENTS",
+     "ar": "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+     "tr": "Rabbanaghfir li wa li-walidayya wa lil-mu'minina yawma yaqumul-hisab",
+     "text": "Our Lord, forgive me, my parents and the believers on the Day when the reckoning takes place",
+     "src": "Surah Ibrahim, 14:41",
+     "caption": "🌙 The dua of Ibrahim (peace be upon him)\n\nIn his old age, Ibrahim (peace be upon him) praised Allah and made dua for himself and his offspring. Then he included his parents and all the believers too.\n📚 Surah Ibrahim, 14:39–41\n\nBefore you sleep, don't leave your parents out of your dua. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "weekday": "Wednesday",
+   "theme": "For those hoping for a child",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d6_morning",
+     "title": "A RIGHTEOUS CHILD",
+     "ar": "رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ",
+     "tr": "Rabbi hab li minas-salihin",
+     "text": "My Lord, grant me (a child) from among the righteous",
+     "src": "Surah as-Saffat, 37:100",
+     "caption": "☀️ Good morning!\n\nIbrahim (peace be upon him) made this dua when he left his homeland and emigrated to a new land. Allah gifted him Ismaʿil: «So We gave him the good news of a forbearing boy.»\n📚 Surah as-Saffat, 37:100–101\n\nHe did not ask simply for a child — he asked for a righteous child 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d6_ayah",
+     "caption": "📖 Verse of the day\n\n«To Allah belongs the dominion of the heavens and the earth. He creates what He wills: He grants daughters to whom He wills and sons to whom He wills, or pairs them, sons and daughters, and He makes barren whom He wills. Indeed, He is All-Knowing, All-Powerful.»\n📚 Surah ash-Shura, 42:49–50\n\nA child is a gift from Allah. A delay is no one's fault or punishment.\n\nSupport families who are waiting for a child with dua, not with remarks 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w5d6_sara",
+     "caption": "🌸 There is no room for despair\n\nThe angels came as guests to the house of Ibrahim (peace be upon him) and gave Sarah the good news of Ishaq, and after him Yaʿqub. She was astonished: «Woe is me! Shall I give birth when I am an old woman and this husband of mine is an old man? This is truly an amazing thing!»\n\nThe angels said: «Do you wonder at the command of Allah? The mercy of Allah and His blessings be upon you, O people of the house…»\n📚 Surah Hud, 11:71–73\n\nWhat is «too late» by people's reckoning is not too late before Allah's command.\n\nEven if years have passed, don't stop making dua 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d6_problem",
+     "caption": "🆘 A dua for your problem\n\nThe problem: the years go by and there is no child. Treatments, waiting, questions, people's remarks… your heart sinks.\n\nZakariyya (peace be upon him) had grown old, and his wife was barren. One day he saw out-of-season provision in Maryam's prayer niche and asked: «Where did this come from?» Maryam said: «It is from Allah. Allah provides for whom He wills without measure.» Right there Zakariyya made dua to his Lord. While he stood praying in the prayer niche, the angels gave him the good news of Yahya.\n📚 Surah Al ‘Imran, 3:37–39\n\nWhen and how:\n✅ As a couple, together — after prayer, in sujud, in the last part of the night\n✅ Increase your istighfar\n✅ Keep up treatment too — it does not contradict tawakkul\n✅ Don't envy other people's children — say «Barakallah» 🤍\n\nThe full text of the dua 👇",
+     "more": [
+      "🤲 A dua for a child\n\nرَبِّ هَبْ لِي مِنْ لَدُنْكَ ذُرِّيَّةً طَيِّبَةً إِنَّكَ سَمِيعُ الدُّعَاءِ\n\nRabbi hab li min ladunka dhurriyyatan tayyibah, innaka samiʿud-duʿa\n\n«My Lord, grant me from Yourself good offspring. Indeed, You are the Hearer of dua»\n📚 Surah Al ‘Imran, 3:38"
+     ]
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d6_istigfor",
+     "caption": "🌧 Istighfar and children\n\nNuh (peace be upon him) said to his people: «Ask forgiveness of your Lord. Indeed, He is ever Forgiving. He will send down rain upon you in abundance, give you increase in wealth and children, and provide for you gardens and rivers.»\n📚 Surah Nuh, 71:10–12\n\nIstighfar washes away sins and becomes a means for blessings such as provision and children. But the result comes only by Allah's leave.\n\nFrom today, make it a habit to say «Astaghfirullah» a hundred times a day 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d6_night",
+     "title": "RIGHTEOUS OFFSPRING",
+     "ar": "وَأَصْلِحْ لِي فِي ذُرِّيَّتِي إِنِّي تُبْتُ إِلَيْكَ وَإِنِّي مِنَ الْمُسْلِمِينَ",
+     "tr": "Wa aslih li fi dhurriyyati, inni tubtu ilayka wa inni minal-muslimin",
+     "text": "(My Lord,) make my offspring righteous for me. Indeed, I have turned to You in repentance, and I am of the Muslims",
+     "src": "Surah al-Ahqaf, 46:15",
+     "caption": "🌙 For those with children and those without\n\nThe Qur'an cites this dua as the words of a believing servant who reached the age of forty and gave thanks to his Lord.\n\nIf you have children — ask for their righteousness. If you don't yet — make dua now for your future offspring. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "weekday": "Thursday",
+   "theme": "The heart and whispers",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d7_morning",
+     "title": "TURNER OF HEARTS",
+     "ar": "اللَّهُمَّ مُصَرِّفَ الْقُلُوبِ صَرِّفْ قُلُوبَنَا عَلَى طَاعَتِكَ",
+     "tr": "Allahumma musarrifal-qulub, sarrif qulubana ʿala taʿatik",
+     "text": "O Allah, Turner of hearts, turn our hearts to obeying You",
+     "src": "Muslim, 2654",
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ used to make this dua.\n📚 Muslim, 2654\n\nEager today, lazy tomorrow; gentle today, harsh tomorrow… Our hearts change quickly. Keeping them steady in obedience is something we ask of Allah alone 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d7_ayah",
+     "caption": "📖 Verse of the day\n\n«And if a whisper from Shaytan stirs you, seek refuge in Allah. Indeed, He is All-Hearing, All-Knowing. Indeed, when those who are mindful of Allah are touched by a whisper from Shaytan, they remember (Allah) and at once they see (the truth).»\n📚 Surah al-A‘raf, 7:200–201\n\nHaving whispers come to you is not a fault. Following them is the mistake.\n\nRemembering Allah is the way out 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w5d7_waswas",
+     "caption": "🧠 When bad thoughts torment you\n\nThe Prophet ﷺ said: «Shaytan comes to one of you and says: „Who created this? Who created that?“ until he says: „Who created your Lord?“ When it reaches that point, let him seek refuge in Allah and stop (that thought).»\n📚 al-Bukhari, 3276\n\nSome of the Companions said: «We find things within ourselves that we consider too grave even to speak of.» He ﷺ said: «Do you really feel that?» They said: «Yes.» He said: «That is clear faith.»\n📚 Muslim, 132\n\nThe very fact that you fear bad thoughts is a sign that there is faith in your heart.\n\nDon't give in to them or argue with them: seek refuge in Allah and move on to something else 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d7_evening",
+     "caption": "🌆 Everything starts with the heart\n\nThe Prophet ﷺ said: «Truly, in the body there is a piece of flesh: if it is sound, the whole body is sound; if it is corrupt, the whole body is corrupt. Truly, it is the heart.»\n📚 al-Bukhari, 52; Muslim, 1599\n\nOur tongue, our eyes and our hands follow our heart.\n\nToday, make one of the duas you learned this week for the sake of your heart 🤲"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d7_friday",
+     "caption": "🌙 The night before Friday: don't be stingy\n\nThe Prophet ﷺ said: «The truly stingy one is the one in whose presence I am mentioned and who does not send salawat upon me.»\n📚 al-Tirmidhi, 3546\n\nTonight is the night before Friday:\n✅ Plenty of salawat: Allahumma salli ʿala Muhammadin wa ʿala ali Muhammad\n✅ Surah al-Kahf\n✅ This week's duas: travel, anger, a child — save the ones you need and send them to your loved ones 🤲"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d7_night",
+     "title": "LIFE AND DEATH",
+     "ar": "اللَّهُمَّ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا، لَكَ مَمَاتُهَا وَمَحْيَاهَا، إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا، وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ",
+     "tr": "Allahumma khalaqta nafsi wa Anta tawaffaha, laka mamatuha wa mahyaha, in ahyaytaha fahfazha, wa in amattaha faghfir laha. Allahumma inni as'alukal-ʿafiyah",
+     "text": "O Allah, You created my soul and You take it. If You let it live, protect it; if it dies, forgive it. I ask You for well-being",
+     "src": "Muslim, 2712",
+     "caption": "🌙 ʿAbdullah ibn ʿUmar (may Allah be pleased with him) told a man to say this dua when lying down, and said: «I heard it from the Prophet ﷺ.»\n📚 Muslim, 2712\n\nSleep is a minor death. Let us go to sleep entrusting our souls to their Owner. Good night 🤍"
+    }
+   ]
+  }
+ ]
+}
