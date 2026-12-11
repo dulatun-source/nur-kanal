@@ -1,0 +1,393 @@
+{
+ "week": "2027-01-08 — 2027-01-14 · Mavzu: hayot yoʻlidagi duolar (safar, gʻazab, farzand kutish, yaqinlar uchun duo, Shaʼbon kirishi)",
+ "slots": [
+  "06:30",
+  "09:00",
+  "13:00",
+  "16:30",
+  "20:00",
+  "22:30"
+ ],
+ "days": [
+  {
+   "date": "2027-01-08",
+   "weekday": "Juma",
+   "theme": "Alloh — yaqin",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d1_morning",
+     "title": "AMALLAR YOMONLIGIDAN",
+     "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا عَمِلْتُ وَمِنْ شَرِّ مَا لَمْ أَعْمَلْ",
+     "tr": "Allohumma inniy aʼuzu bika min sharri ma ʼamiltu va min sharri ma lam aʼmal",
+     "text": "Allohim, qilgan va hali qilmagan ishlarimning yomonligidan Sendan panoh tilayman",
+     "src": "Muslim, 2716",
+     "caption": "☀️ Xayrli tong!\n\nOisha (roziyallohu anho) aytadi: Paygʻambarimiz ﷺ duolarida shu soʻzlarni aytar edilar.\n📚 Muslim, 2716\n\nKechagi ishlarimizning oqibatini ham, bugun nima qilishimizni ham toʻliq bilmaymiz. Ikkalasini ham Allohga topshirib, kunni boshlang 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d1_ayah",
+     "caption": "📖 Kun oyati\n\n«Darhaqiqat, insonni Biz yaratdik va nafsi unga nimalarni vasvasa qilishini bilurmiz. Biz unga jon tomiridan ham yaqinroqmiz».\n📚 «Qof» surasi, 50:16\n\nDardingizni hali hech kimga aytmagan boʻlsangiz ham, Alloh uni biladi.\n\nDuo — uzoqdagi zotni chaqirish emas, eng Yaqin zotga yuzlanish 🤍"
+    },
+    {
+     "slot": "11:00",
+     "type": "text",
+     "id": "w5d1_jumua",
+     "caption": "🕌 Juma muborak!\n\nPaygʻambarimiz ﷺ aytdilar: «Kim chiroyli qilib tahorat olsa, soʻng jumaga kelib, (xutbani) tinglasa va jim tursa, unga shu juma bilan keyingi juma orasidagi va yana uch kunlik gunohlari kechiriladi. Kim (xutba paytida) toshchalarni oʻynasa, behuda ish qilibdi».\n📚 Muslim, 857\n\nBugun:\n✅ Gʻusl, chiroyli tahorat va erta borish\n✅ Xutba paytida telefon, gap va qoʻl bilan oʻynashdan saqlanish\n✅ Kun davomida — koʻp salavot va duo 🤲"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d1_evening",
+     "caption": "🌆 Boʻsh qaytarilmaydigan qoʻllar\n\nPaygʻambarimiz ﷺ aytdilar: «Albatta, Robbingiz hayoli va karamlidir. Bandasi Unga qoʻl koʻtarsa, ularni boʻsh qaytarishdan hayo qiladi».\n📚 Abu Dovud, 1488; Termiziy, 3556\n\nOdamlar eshigini koʻp qoqqan kishidan zerikadi. Alloh esa Uning eshigini qoqmaganni yoqtirmaydi.\n\nBugun qoʻlingizni koʻtaring — u boʻsh qaytmaydi 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d1_story",
+     "caption": "🌧 Juma xutbasidagi duo\n\nAnas (roziyallohu anhu) aytadi: Juma kuni Paygʻambarimiz ﷺ xutba qilib turganlarida bir kishi masjidga kirib: «Ey Allohning Rasuli, mollar halok boʻldi, yoʻllar uzildi. Allohga duo qiling, bizga yomgʻir yogʻdirsin», dedi. U zot ﷺ qoʻllarini koʻtarib: «Allohumma asqina» (Allohim, bizga yomgʻir yogʻdir), deb uch marta duo qildilar.\n\nAnas aytadi: «Osmonda bir parcha bulut ham yoʻq edi». Birozdan soʻng togʻ ortidan bulut chiqib, yomgʻir yogʻa boshladi va bir hafta quyosh koʻrinmadi.\n\nKeyingi juma oʻsha kishi kirib: «Endi mollar halok boʻlyapti, yoʻllar uzildi, yomgʻirni toʻxtatishini soʻrang», dedi. U zot ﷺ: «Allohumma havalayna va la ʼalayna» (Allohim, atrofimizga yogʻdir, ustimizga emas), dedilar. Yomgʻir toʻxtadi, odamlar quyosh ostida chiqib ketdilar.\n📚 Buxoriy, 1013; Muslim, 897\n\nBir juma — soʻrash, keyingi juma — ijobat. Bugungi duoingizni ham kichik sanamang 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d1_night",
+     "title": "TAVAKKUL DUOSI",
+     "ar": "رَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ",
+     "tr": "Robbana ʼalayka tavakkalna va ilayka anabna va ilaykal-masir",
+     "text": "Robbimiz, Senga tavakkul qildik, Senga yuzlandik va qaytish ham Sengadir",
+     "src": "«Mumtahana» surasi, 60:4",
+     "caption": "🌙 Ibrohim alayhissalomning soʻzi\n\nIbrohim alayhissalom va u bilan birga boʻlgan moʻminlar qavmidan ajralib, yolgʻiz qolganlarida shu soʻzlar bilan Robbiga suyandilar.\n📚 «Mumtahana» surasi, 60:4\n\nKun tashvishlarini yostiqqa olib yotmang — Allohga topshiring. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "Shanba",
+   "theme": "Safar va Shaʼbon oyi",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d2_morning",
+     "title": "MUBORAK MANZIL",
+     "ar": "رَبِّ أَنْزِلْنِي مُنْزَلًا مُبَارَكًا وَأَنْتَ خَيْرُ الْمُنْزِلِينَ",
+     "tr": "Robbi anzilniy munzalan mubarokan va Anta xoyrul-munzilin",
+     "text": "Robbim, meni muborak manzilga tushir. Sen manzilga tushiruvchilarning eng yaxshisisan",
+     "src": "«Muʼminun» surasi, 23:29",
+     "caption": "☀️ Xayrli tong!\n\nAlloh bu duoni Nuh alayhissalomga kemaga minganidan soʻng oʻrgatdi: «Va ayting: „Robbim, meni muborak manzilga tushir…“»\n📚 «Muʼminun» surasi, 23:28–29\n\nYoʻlga chiqyapsizmi, yangi uyga koʻchyapsizmi yoki yangi ishga boryapsizmi — har bir manzilni shu duo bilan soʻrang 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d2_ayah",
+     "caption": "📖 Kun oyati\n\n«U sizlar uchun yerni boʻysundirib qoʻygan zotdir. Bas, uning atroflarida yuringiz va Uning rizqidan yeyingiz. Qayta tirilish Uning huzuridadir».\n📚 «Mulk» surasi, 67:15\n\nRizq izlab boshqa shahar yoki boshqa yurtga ketganlar koʻp. Yoʻl — Allohning yeri, rizq — Uning rizqi.\n\nQayerda boʻlsangiz ham, qaytish Unga ekanini unutmang 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w5d2_shaban",
+     "caption": "🌙 Shaʼbon oyi kirib kelmoqda\n\nShu kunlarda (hilol koʻrinishiga qarab) Shaʼbon oyi kiradi — Ramazondan oldingi soʻnggi oy.\n\nOisha (roziyallohu anho) aytadi: «Paygʻambarimiz ﷺ ning Ramazondan boshqa biror oyni toʻliq roʻza tutganlarini koʻrmadim. Shaʼbondagidan koʻproq roʻza tutgan oylarini ham koʻrmadim».\n📚 Buxoriy, 1969; Muslim, 1156\n\nUsoma ibn Zayd (roziyallohu anhu) buning sababini soʻraganda, u zot ﷺ dedilar: «Bu — Rajab bilan Ramazon orasidagi, odamlar gʻofil qoladigan oy. Unda amallar olamlar Robbiga koʻtariladi. Men amalim roʻzador holimda koʻtarilishini yaxshi koʻraman».\n📚 Nasoiy, 2357\n\nShaʼbonda:\n✅ Ramazon qazosi boʻlsa — avval uni tuting\n✅ Imkon qadar nafl roʻza: dushanba, payshanba yoki oyning bir necha kuni\n✅ Qurʼon tilovatini asta-sekin koʻpaytiring — Ramazonga tayyorgarlik 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d2_problem",
+     "caption": "🆘 Muammoga — duo\n\nMuammo: uzoq yoʻlga chiqyapsiz — boshqa shaharga, ishlash uchun chet elga yoki qishki xavfli yoʻlga. Oila ortda qoladi, koʻngil xavotirda.\n\nIbn Umar (roziyallohu anhumo) aytadi: Paygʻambarimiz ﷺ safarga chiqish uchun tuyalariga minganlarida uch marta «Allohu akbar» deb, soʻng safar duosini oʻqir edilar. Qaytganlarida ham shu duoni oʻqib, unga «Oyibuna, toibuna, ʼobiduna, li Robbina hamidun» (qaytuvchimiz, tavba qiluvchimiz, ibodat qiluvchimiz, Robbimizga hamd aytuvchimiz) soʻzlarini qoʻshar edilar.\n📚 Muslim, 1342\n\nQachon va qanday:\n✅ Mashina, avtobus, poyezd yoki samolyotga oʻtirib, yoʻlga tushganda\n✅ Uchta takbirdan soʻng — duoning oʻzi\n✅ Duoda oilangizni Allohga omonat qilasiz: «Sen oiladagi xalifasan»\n✅ Yoʻlda — xavfsizlik qoidalariga rioya: duo ehtiyotkorlikni bekor qilmaydi 🤍\n\nDuoning toʻliq matni 👇",
+     "more": [
+      "🤲 Safar duosi\n\nاللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ. اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى. اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ. اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمَنْظَرِ، وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ\n\nAllohu akbar, Allohu akbar, Allohu akbar. Subhanallaziy saxxoro lana haza va ma kunna lahu muqrinin, va inna ila Robbina lamunqolibun. Allohumma inna nasʼaluka fi safarina hazal-birro vat-taqva, va minal-ʼamali ma tarzo. Allohumma havvin ʼalayna safarana haza vatvi ʼanna buʼdah. Allohumma Antas-sohibu fis-safar, val-xolifatu fil-ahl. Allohumma inniy aʼuzu bika min vaʼsaʼis-safar, va kaʼabatil-manzar, va suʼil-munqolabi fil-mali val-ahl\n\n«Alloh buyukdir (uch marta). Buni bizga boʻysundirib qoʻygan zot pokdir, aks holda biz bunga qodir emas edik. Albatta, biz Robbimizga qaytuvchimiz. Allohim, bu safarimizda Sendan yaxshilik va taqvo hamda Sen rozi boʻladigan amalni soʻraymiz. Allohim, bu safarimizni bizga yengil qil, uzoqligini qisqartir. Allohim, safarda hamroh ham, oilada (bizning oʻrnimizga) qoʻriqlovchi ham Sensan. Allohim, safar mashaqqatidan, gʻamgin manzaradan, mol va oilaga yomon holda qaytishdan Sendan panoh tilayman»\n📚 Muslim, 1342"
+     ]
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d2_road",
+     "caption": "🛣 Yoʻldagi zikr va tez qaytish\n\nJobir (roziyallohu anhu) aytadi: «Biz (safarda) balandlikka koʻtarilsak — „Allohu akbar“, pastlikka tushsak — „Subhanalloh“ der edik».\n📚 Buxoriy, 2993\n\nPaygʻambarimiz ﷺ aytdilar: «Safar — azobning bir boʻlagidir: u sizlardan biringizni taomidan, ichimligidan va uyqusidan toʻsadi. Kim safardagi ishini bitirsa, oilasiga tezroq qaytsin».\n📚 Buxoriy, 1804; Muslim, 1927\n\nUzoqda ishlayotgan boʻlsangiz:\n✅ Yoʻlda vaqtni zikr bilan oʻtkazing\n✅ Oilangiz bilan aloqani uzmang\n✅ Maqsadingizga yetgach, qaytishni choʻzmang — oilangizga siz kerak, faqat pulingiz emas 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d2_night",
+     "title": "YOTISHDAN OLDIN",
+     "ar": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+     "tr": "Bismika Robbiy vazaʼtu janbiy va bika arfaʼuh, in amsakta nafsiy farhamha, va in arsaltaha fahfazha bima tahfazu bihi ʼibadakas-solihin",
+     "text": "Robbim, isming bilan yotdim, Sen bilan turaman. Jonimni olsang — rahm qil, qaytarsang — solih bandalaringni asragandek asra",
+     "src": "Buxoriy, 6320",
+     "caption": "🌙 Toʻshakka yotganda\n\nPaygʻambarimiz ﷺ aytdilar: «Sizlardan biringiz toʻshagiga yotmoqchi boʻlsa, uni izorining cheti bilan qoqib olsin — chunki unga nima tushganini bilmaydi. Soʻng shu duoni aytsin».\n📚 Buxoriy, 6320; Muslim, 2714\n\nUyda boʻlsangiz ham, yoʻlda boʻlsangiz ham, jonimizni Allohga topshirib yotamiz. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "weekday": "Yakshanba",
+   "theme": "Iltijoning kuchi",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d3_morning",
+     "title": "HIDOYAT VA TOʻGʻRILIK",
+     "ar": "اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي",
+     "tr": "Allohummahdiniy va saddidniy",
+     "text": "Allohim, meni hidoyat qil va (soʻzim-u ishimda) toʻgʻri qil",
+     "src": "Muslim, 2725",
+     "caption": "☀️ Xayrli tong!\n\nPaygʻambarimiz ﷺ Ali (roziyallohu anhu)ga dedilar: «„Allohummahdiniy va saddidniy“, de. Hidoyatni soʻraganda yoʻlni toʻgʻri topishni, toʻgʻrilikni soʻraganda oʻqning nishonga toʻgʻri tegishini koʻz oldingga keltir».\n📚 Muslim, 2725\n\nQisqa duo, ammo bugungi har bir qaroringiz uchun yetarli 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d3_ayah",
+     "caption": "📖 Kun oyati\n\n«Yoki sizlardan oldin oʻtganlarning holi kabi hol sizlarga kelmasdan turib jannatga kirishni gumon qildingizmi? Ularga shunday qashshoqlik va zarar yetdiki, qattiq larzaga tushdilar. Hatto paygʻambar va u bilan birga iymon keltirganlar: „Allohning yordami qachon?“ deyishdi. Bilingizki, Allohning yordami yaqindir».\n📚 «Baqara» surasi, 2:214\n\nYordam kechikkandek tuyulgan payt — koʻpincha u eng yaqin kelgan paytdir 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w5d3_qadar",
+     "caption": "🛡 Duo — qalqon\n\nPaygʻambarimiz ﷺ aytdilar: «Qazoni faqat duo qaytaradi, umrni faqat yaxshilik ziyoda qiladi».\n📚 Termiziy, 2139\n\nUlamolar aytadi: duo ham Allohning taqdiridandir. Alloh bandasiga bir balodan saqlanishni yozgan boʻlsa, uning sababini — duoni ham yozib qoʻygan.\n\nShuning uchun «Taqdirda nima boʻlsa, oʻsha boʻladi», deb duoni tashlamang. Duo — taqdirga qarshi chiqish emas, Alloh koʻrsatgan yoʻldan yurish 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d3_evening",
+     "caption": "🌆 Soʻrashni yaxshi koʻradigan Zot\n\nPaygʻambarimiz ﷺ aytdilar: «Kim Allohdan soʻramasa, Alloh undan gʻazablanadi».\n📚 Termiziy, 3373\n\nOdamlardan bir narsa soʻrasangiz, ular ogʻrinadi. Alloh esa Undan soʻramaganingizdan norozi boʻladi.\n\nKatta hojat ham, kichik hojat ham — avval Undan soʻrang 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d3_power",
+     "caption": "💫 Duo kuchi\n\nBadr kunidagi iltijo\n\nUmar ibn Xattob (roziyallohu anhu) rivoyat qiladi: Badr kuni Paygʻambarimiz ﷺ mushriklarga qaradilar — ular ming kishi edi, sahobalar esa uch yuzdan sal koʻproq. U zot ﷺ qiblaga yuzlanib, qoʻllarini choʻzdilar va Robbilariga nido qila boshladilar: «Allohim, menga bergan vaʼdangni bajo keltir! Allohim, vaʼda qilganingni ber! Allohim, agar musulmonlarning bu jamoasi halok boʻlsa, yer yuzida Senga ibodat qilinmay qoladi».\n\nU zot ﷺ shunchalik uzoq iltijo qildilarki, ridolari yelkalaridan tushib ketdi. Abu Bakr (roziyallohu anhu) kelib, ridoni yelkalariga qoʻydi va ortlaridan quchoqlab: «Ey Allohning Paygʻambari, Robbingizga qilgan iltijoyingiz yetarli. U sizga vaʼdasini albatta bajaradi», dedi.\n\nShunda Alloh oyat nozil qildi: «Eslang, Robbingizdan yordam soʻragan edingiz, U esa sizlarga: „Men sizlarga ketma-ket keluvchi ming farishta bilan madad beruvchiman“, deb ijobat qildi».\n📚 Muslim, 1763; «Anfol» surasi, 8:9\n\nOzchilik koʻpchilikni yengdi. Sabab — qurol emas, Allohga qilingan iltijo edi.\n\nSizning «Badr»ingiz qaysi? Uni Allohga ayting 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d3_night",
+     "title": "XATOLARIMIZNI KECHIR",
+     "ar": "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+     "tr": "Robbanagʻfir lana zunubana va isrofana fi amrina va sabbit aqdamana vansurna ʼalal-qavmil-kafirin",
+     "text": "Robbimiz, gunohlarimizni va ishimizdagi haddan oshishni kechir, qadamimizni sobit qil, kofirlarga qarshi bizga yordam ber",
+     "src": "«Oli Imron» surasi, 3:147",
+     "caption": "🌙 Sobitlik — avval tavbadan\n\nQurʼon bu duoni paygʻambarlar bilan birga jang qilgan, qiyinchilikda boʻshashmagan moʻminlarning soʻzi sifatida keltiradi. Ular gʻalabani soʻrashdan oldin gunohlari uchun magʻfirat soʻradilar. Alloh esa ularga dunyo savobini ham, oxiratning goʻzal savobini ham berdi.\n📚 «Oli Imron» surasi, 3:146–148\n\nXayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "weekday": "Dushanba",
+   "theme": "Gʻazabni yengish",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d4_morning",
+     "title": "IKKI YENGIL KALIMA",
+     "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+     "tr": "Subhanallohi va bihamdihi, subhanallohil-ʼAzim",
+     "text": "Allohni hamd bilan poklayman. Ulugʻ Allohni poklayman",
+     "src": "Buxoriy, 6406",
+     "caption": "☀️ Xayrli tong!\n\nPaygʻambarimiz ﷺ aytdilar: «Ikki kalima borki, tilga yengil, tarozida ogʻir, Rahmonga suyukli: „Subhanallohi va bihamdihi, subhanallohil-ʼAzim“».\n📚 Buxoriy, 6406; Muslim, 2694\n\nYoʻlda, navbatda, ish orasida — bir soniya yetadi 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d4_ayah",
+     "caption": "📖 Kun oyati\n\n«…Ular kenglikda ham, tanglikda ham (Alloh yoʻlida) infoq qiladilar, gʻazablarini yutadilar va odamlarni afv etadilar. Alloh esa yaxshilik qiluvchilarni sevadi».\n📚 «Oli Imron» surasi, 3:134\n\nGʻazablanmaslik har doim ham qoʻlimizda emas. Ammo uni yutish — qoʻlimizda.\n\nBugun bitta gʻazabni yuting va bitta odamni kechiring 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w5d4_strong",
+     "caption": "💪 Haqiqiy kuchli kim?\n\nPaygʻambarimiz ﷺ aytdilar: «Kuchli kishi kurashda (raqibini) yiqitadigan emas. Kuchli kishi — gʻazab paytida oʻzini tuta oladigan kishidir».\n📚 Buxoriy, 6114; Muslim, 2609\n\nOvozini koʻtargan, eshikni qarsillatib yopgan, telefonda baqirgan odam kuchli emas — u gʻazabning asiri.\n\nJim turib, keyin xotirjam gapirgan odam — gʻolib 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d4_problem",
+     "caption": "🆘 Muammoga — duo\n\nMuammo: tez jahlingiz chiqadi. Bir ogʻiz soʻzdan qoningiz qaynaydi, keyin aytgan gaplaringizdan afsuslanasiz — oilada, ishda, yoʻlda.\n\nSulaymon ibn Surad (roziyallohu anhu) aytadi: Paygʻambarimiz ﷺ huzurlarida ikki kishi soʻkishdi. Ulardan birining yuzi qizarib, tomirlari boʻrtib ketdi. U zot ﷺ dedilar: «Men bir kalimani bilaman — agar u shuni aytsa, undagi holat ketadi: „Aʼuzu billahi minash-shaytonir-rojim“».\n📚 Buxoriy, 3282; Muslim, 2610\n\nPaygʻambarimiz ﷺ yana aytdilar: «Sizlardan biringiz tik turgan holda gʻazablansa, oʻtirsin. Agar gʻazabi ketsa — yaxshi, aks holda yonboshlasin».\n📚 Abu Dovud, 4782\n\nQachon va qanday:\n✅ Jahl chiqqan zahoti — ovoz chiqarib yoki ichingizda panoh tilang\n✅ Tik turgan boʻlsangiz — oʻtiring, oʻtirgan boʻlsangiz — yonboshlang\n✅ Gʻazab bosilguncha javob bermang, xabar yozmang 🤍\n\nDuoning toʻliq matni 👇",
+     "more": [
+      "🤲 Gʻazab chiqqanda\n\nأَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\n\nAʼuzu billahi minash-shaytonir-rojim\n\n«Quvilgan shaytondan Allohga panoh tilayman»\n📚 Buxoriy, 3282; Muslim, 2610"
+     ]
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d4_advice",
+     "caption": "🗝 «Gʻazablanma»\n\nAbu Hurayra (roziyallohu anhu) aytadi: Bir kishi Paygʻambarimizga ﷺ: «Menga nasihat qiling», dedi. U zot: «Gʻazablanma», dedilar. U bir necha bor soʻradi, u zot har safar: «Gʻazablanma», dedilar.\n📚 Buxoriy, 6116\n\nBu kishi uzun nasihat kutgan edi. Ammo bitta soʻz koʻp gunohlarning eshigini yopadi: ajrashishlar, buzilgan qarindoshlik, aytib qoʻyilgan soʻzlar, qoʻl koʻtarish…\n\nBugun kimgadir jahlingiz chiqsa, shu bir soʻzni eslang 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d4_night",
+     "title": "MUSO (A.S.) ISTIGʻFORI",
+     "ar": "رَبِّ اغْفِرْ لِي وَلِأَخِي وَأَدْخِلْنَا فِي رَحْمَتِكَ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ",
+     "tr": "Robbigʻfir liy va li axiy va adxilna fi rohmatik, va Anta arhamur-rohimin",
+     "text": "Robbim, meni va birodarimni magʻfirat qil va bizni rahmatingga kirgiz. Sen rahm qiluvchilarning eng rahmlisisan",
+     "src": "«Aʼrof» surasi, 7:151",
+     "caption": "🌙 Gʻazabdan keyingi duo\n\nMuso alayhissalom qavmining buzoqqa sigʻinganini koʻrib, qattiq gʻazablandi va akasi Horunning boshidan ushlab tortdi. Haqiqatni bilgach, gʻazabi bosildi va darhol shu duoni qildi.\n📚 «Aʼrof» surasi, 7:150–151\n\nKimgadir qattiq gapirgan boʻlsangiz, uxlashdan oldin istigʻfor ayting va ertaga uzr soʻrang. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "weekday": "Seshanba",
+   "theme": "Yaqinlaringiz uchun duo",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d5_morning",
+     "title": "RAHMAT VA TOʻGʻRI YOʻL",
+     "ar": "رَبَّنَا آتِنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+     "tr": "Robbana atina min ladunka rohmatan va hayyiʼ lana min amrina rashada",
+     "text": "Robbimiz, bizga Oʻz huzuringdan rahmat ber va ishimizni toʻgʻri yoʻlga solib qoʻy",
+     "src": "«Kahf» surasi, 18:10",
+     "caption": "☀️ Xayrli tong!\n\nGʻor ahli — dinini saqlab qolish uchun shahardan chiqib ketgan yigitlar — gʻorga kirganlarida shu duoni qildilar. Alloh ularni asradi va qissasini Qurʼonda abadiy qildi.\n\nIshingiz chigal, kelajak noaniq boʻlsa, shu duo bilan kunni boshlang 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d5_ayah",
+     "caption": "📖 Kun oyati\n\n«Biz insonga ota-onasi haqida tavsiya qildik: onasi uni zaiflik ustiga zaiflik bilan koʻtarib yurdi, sutdan ajratilishi ikki yilda boʻldi. (Va dedik:) „Menga va ota-onangga shukr qil. Qaytish Mengadir“».\n📚 «Luqmon» surasi, 31:14\n\nAlloh Oʻziga shukrni ota-onaga shukr bilan bir oyatda zikr qildi.\n\nBugun ularga qoʻngʻiroq qiling yoki ular uchun duo qiling 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w5d5_deeds",
+     "caption": "📿 Uzilmaydigan amal\n\nPaygʻambarimiz ﷺ aytdilar: «Inson vafot etsa, uning amali uzilib qoladi, faqat uch narsadan tashqari: davomli sadaqa, foydalaniladigan ilm yoki unga duo qiladigan solih farzand».\n📚 Muslim, 1631\n\nOta-onangiz hayot boʻlsa — ularning duosini oling. Vafot etgan boʻlsa — ularning uzilmaydigan amali boʻling.\n\nHar namozdan keyin ularni bir eslang 🤲"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d5_evening",
+     "caption": "🌆 Yaqiningizni ismi bilan duo qiling\n\nAnas (roziyallohu anhu)ning onasi: «Ey Allohning Rasuli, xizmatkoringiz Anas uchun Allohga duo qiling», dedi. U zot ﷺ: «Allohim, uning molini va farzandini koʻpaytir va unga berganingda baraka ber», dedilar.\n📚 Buxoriy, 6334; Muslim, 2480\n\nOna farzandi uchun duo soʻradi, Paygʻambarimiz ﷺ esa uni ismi bilan duo qildilar. Anas uzoq umr koʻrdi, farzandlari va nevaralari koʻpaydi.\n\nBugun duoingizda farzandlaringiz, ota-onangiz, juftingizni birma-bir, ismi bilan ayting 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d5_story",
+     "caption": "🚪 Ochilgan eshik\n\nAbu Hurayra (roziyallohu anhu) onasini Islomga chaqirar, ammo u rad etar edi. Bir kuni onasi Paygʻambarimiz ﷺ haqida yoqimsiz gap aytdi. Abu Hurayra yigʻlab u zotning ﷺ huzurlariga keldi va onasining hidoyati uchun duo qilishlarini soʻradi.\n\nPaygʻambarimiz ﷺ: «Allohim, Abu Hurayraning onasini hidoyat qil», dedilar.\n\nAbu Hurayra xursand boʻlib uyiga yugurdi. Eshik yopiq edi. Onasi uning qadam tovushini eshitib: «Joyingda tur, ey Abu Hurayra», dedi. Ichkaridan suv shildirashi eshitildi. Onasi gʻusl qilib, kiyinib, roʻmolini ham oʻrashga shoshilmay eshikni ochdi va dedi: «Ashhadu an la ilaha illalloh, va ashhadu anna Muhammadan ʼabduhu va rasuluh».\n\nAbu Hurayra quvonchdan yigʻlab ortga qaytdi. Paygʻambarimiz ﷺ Allohga hamd aytdilar.\n📚 Muslim, 2491\n\nYaqiningiz sizni tinglamayaptimi? Uni Allohga aytishda davom eting. Qalblar Uning qoʻlida 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d5_night",
+     "title": "OTA-ONA MAGʻFIRATI",
+     "ar": "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+     "tr": "Robbanagʻfir liy va li volidayya va lil-muʼminina yavma yaqumul-hisab",
+     "text": "Robbimiz, hisob qoim boʻladigan kunda meni, ota-onamni va moʻminlarni magʻfirat qil",
+     "src": "«Ibrohim» surasi, 14:41",
+     "caption": "🌙 Ibrohim alayhissalomning duosi\n\nIbrohim alayhissalom keksalik chogʻida Allohga hamd aytib, oʻzi va zurriyoti uchun duo qildi. Soʻng ota-onasi va barcha moʻminlarni ham qoʻshdi.\n📚 «Ibrohim» surasi, 14:39–41\n\nUxlashdan oldin ota-onangizni duodan chetda qoldirmang. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "weekday": "Chorshanba",
+   "theme": "Farzand kutayotganlar",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d6_morning",
+     "title": "SOLIH FARZAND DUOSI",
+     "ar": "رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ",
+     "tr": "Robbi hab liy minas-solihin",
+     "text": "Robbim, menga solihlardan (boʻlgan farzand) ato et",
+     "src": "«Soffot» surasi, 37:100",
+     "caption": "☀️ Xayrli tong!\n\nIbrohim alayhissalom yurtini tark etib, yangi yerga hijrat qilganda shu duoni qildi. Alloh unga Ismoilni hadya etdi: «Bas, Biz unga halim bir oʻgʻil xushxabarini berdik».\n📚 «Soffot» surasi, 37:100–101\n\nU shunchaki farzand emas — solih farzand soʻradi 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d6_ayah",
+     "caption": "📖 Kun oyati\n\n«Osmonlar va yerning mulki Allohnikidir. U xohlaganini yaratadi: xohlaganiga qizlar, xohlaganiga oʻgʻillar hadya etadi yoki ularni oʻgʻil va qiz qilib juftlaydi, xohlaganini esa tugʻmas qilib qoʻyadi. Albatta, U biluvchi, qodirdir».\n📚 «Shuro» surasi, 42:49–50\n\nFarzand — Allohning hadyasi. Uning kechikishi hech kimning aybi yoki jazosi emas.\n\nFarzand kutayotgan oilalarni gap bilan emas, duo bilan qoʻllang 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w5d6_sara",
+     "caption": "🌸 Umidsizlikka joy yoʻq\n\nFarishtalar Ibrohim alayhissalomning uyiga mehmon boʻlib kelib, Soraga Ishoq va undan keyin Yaʼqub xushxabarini berdilar. U hayratda qoldi: «Voy, men kampir boʻlsam, mana bu erim ham chol boʻlsa, tugʻamanmi? Bu, albatta, ajib narsa!»\n\nFarishtalar dedilar: «Allohning amridan ajablanasanmi? Ey ahli bayt, sizlarga Allohning rahmati va barakalari boʻlsin…»\n📚 «Hud» surasi, 11:71–73\n\nOdamlarning hisobida «kech» boʻlgan narsa Allohning amri oldida kech emas.\n\nYillar oʻtgan boʻlsa ham, duodan toʻxtamang 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d6_problem",
+     "caption": "🆘 Muammoga — duo\n\nMuammo: yillar oʻtyapti, farzand yoʻq. Davolanish, kutish, savollar, odamlarning gap-soʻzi… koʻngil choʻkib qoladi.\n\nZakariyo alayhissalom keksayib qolgan, ayoli esa tugʻmas edi. Bir kuni Maryamning mehrobida mavsumi boʻlmagan rizqni koʻrdi va: «Bu senga qayerdan?» deb soʻradi. Maryam: «Bu Allohning huzuridandir. Alloh xohlagan kishiga hisobsiz rizq beradi», dedi. Oʻsha yerda Zakariyo Robbiga duo qildi. U mehrobda namoz oʻqib turganida farishtalar unga Yahyo xushxabarini berdilar.\n📚 «Oli Imron» surasi, 3:37–39\n\nQachon va qanday:\n✅ Er-xotin birga — namozdan keyin, sajdada, tunning oxirida\n✅ Istigʻforni koʻpaytiring\n✅ Davolanishni ham davom ettiring — bu tavakkulga zid emas\n✅ Boshqalarning farzandiga hasad emas, «Barakalloh» deng 🤍\n\nDuoning toʻliq matni 👇",
+     "more": [
+      "🤲 Farzand soʻrash duosi\n\nرَبِّ هَبْ لِي مِنْ لَدُنْكَ ذُرِّيَّةً طَيِّبَةً إِنَّكَ سَمِيعُ الدُّعَاءِ\n\nRobbi hab liy min ladunka zurriyyatan toyyibah, innaka samiʼud-duʼa\n\n«Robbim, menga Oʻz huzuringdan pokiza zurriyot ato et. Albatta, Sen duoni eshituvchisan»\n📚 «Oli Imron» surasi, 3:38"
+     ]
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d6_istigfor",
+     "caption": "🌧 Istigʻfor va farzand\n\nNuh alayhissalom qavmiga dedi: «Robbingizdan magʻfirat soʻrangiz, albatta, U magʻfiratli zotdir. U osmondan sizlarga yomgʻirni toʻxtovsiz yogʻdiradi, mollar va farzandlar bilan madad beradi, sizlarga bogʻlar va anhorlar paydo qiladi».\n📚 «Nuh» surasi, 71:10–12\n\nIstigʻfor — gunohni yuvadi va rizq, farzand kabi neʼmatlarning sababi boʻladi. Natija esa faqat Allohning izni bilan.\n\nBugundan boshlab kuniga yuz marta «Astagʻfirulloh» deyishni odat qiling 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d6_night",
+     "title": "ZURRIYOT ISLOHI",
+     "ar": "وَأَصْلِحْ لِي فِي ذُرِّيَّتِي إِنِّي تُبْتُ إِلَيْكَ وَإِنِّي مِنَ الْمُسْلِمِينَ",
+     "tr": "Va aslih liy fi zurriyyatiy, inniy tubtu ilayka va inniy minal-muslimin",
+     "text": "(Robbim,) zurriyotimni men uchun solih qil. Albatta, men Senga tavba qildim va men musulmonlardanman",
+     "src": "«Ahqof» surasi, 46:15",
+     "caption": "🌙 Farzandi bor-u yoʻqlar uchun\n\nQurʼon bu duoni qirq yoshga yetib, Robbiga shukr qilgan moʻmin bandaning soʻzi sifatida keltiradi.\n\nFarzandingiz boʻlsa — uning solihligini soʻrang. Hali boʻlmasa — kelajakdagi zurriyotingiz uchun hozirdan duo qiling. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "weekday": "Payshanba",
+   "theme": "Qalb va vasvasa",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w5d7_morning",
+     "title": "QALBLARNI BURGUVCHI",
+     "ar": "اللَّهُمَّ مُصَرِّفَ الْقُلُوبِ صَرِّفْ قُلُوبَنَا عَلَى طَاعَتِكَ",
+     "tr": "Allohumma musorrifal-qulub, sorrif qulubana ʼala toʼatik",
+     "text": "Ey qalblarni burguvchi Alloh, qalblarimizni Oʻz toatingga bur",
+     "src": "Muslim, 2654",
+     "caption": "☀️ Xayrli tong!\n\nPaygʻambarimiz ﷺ shu duoni qilar edilar.\n📚 Muslim, 2654\n\nBugun gʻayratli, ertaga dangasa; bugun yumshoq, ertaga qattiq… Qalbimiz tez oʻzgaradi. Uni toatda saqlashni faqat Allohdan soʻraymiz 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w5d7_ayah",
+     "caption": "📖 Kun oyati\n\n«Agar sizni shaytondan bir vasvasa qoʻzgʻasa, Allohdan panoh tilang. Albatta, U eshituvchi, biluvchidir. Taqvo qilganlarga shaytondan bir vasvasa tegsa, (Allohni) eslaydilar va shu zahoti (haqni) koʻra boshlaydilar».\n📚 «Aʼrof» surasi, 7:200–201\n\nVasvasa kelishi — ayb emas. Unga ergashib ketish — xato.\n\nEslash — chiqish yoʻli 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w5d7_waswas",
+     "caption": "🧠 Yomon xayollar qiynasa\n\nPaygʻambarimiz ﷺ aytdilar: «Shayton sizlardan biringizga kelib: „Buni kim yaratdi? Buni kim yaratdi?“ deydi. Hatto: „Robbingni kim yaratdi?“ deydi. Ish shunga yetsa, Allohdan panoh tilasin va (bu fikrni) toʻxtatsin».\n📚 Buxoriy, 3276\n\nBir guruh sahobalar: «Ichimizda shunday narsalarni topamizki, ularni aytishni ham ogʻir sanaymiz», deyishdi. U zot ﷺ: «Haqiqatan shunday his qilyapsizlarmi?» dedilar. «Ha», deyishdi. U zot: «Bu — ochiq iymondir», dedilar.\n📚 Muslim, 132\n\nYomon xayoldan qoʻrqishingizning oʻzi — qalbingizda iymon borligining belgisi.\n\nUnga berilmang, bahslashmang: panoh tilang va boshqa ishga oʻting 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w5d7_evening",
+     "caption": "🌆 Hammasi qalbdan boshlanadi\n\nPaygʻambarimiz ﷺ aytdilar: «Bilingizki, jasadda bir parcha goʻsht bor: u isloh boʻlsa, butun jasad isloh boʻladi; u buzilsa, butun jasad buziladi. Bilingizki, u — qalbdir».\n📚 Buxoriy, 52; Muslim, 1599\n\nTilimiz, koʻzimiz, qoʻlimiz qalbimizga ergashadi.\n\nShu hafta oʻrgangan duolardan birini bugun qalbingiz uchun qiling 🤲"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w5d7_friday",
+     "caption": "🌙 Juma kechasi: baxil boʻlmang\n\nPaygʻambarimiz ﷺ aytdilar: «Haqiqiy baxil — huzurida mening ismim zikr qilinganda menga salovot aytmagan kishidir».\n📚 Termiziy, 3546\n\nBu kecha — juma kechasi:\n✅ Koʻp salovot: Allohumma solli ʼala Muhammadin va ʼala ali Muhammad\n✅ «Kahf» surasi\n✅ Shu haftaning duolari: safar, gʻazab, farzand — kerak boʻlganlarini saqlab qoʻying va yaqinlaringizga yuboring 🤲"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w5d7_night",
+     "title": "HAYOT VA MAMOT",
+     "ar": "اللَّهُمَّ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا، لَكَ مَمَاتُهَا وَمَحْيَاهَا، إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا، وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ",
+     "tr": "Allohumma xolaqta nafsiy va Anta tavaffaha, laka mamatuha va mahyaha, in ahyaytaha fahfazha, va in amattaha fagʻfir laha. Allohumma inniy asʼalukal-ʼafiyah",
+     "text": "Allohim, jonimni Sen yaratding va uni Sen olasan. Tirik qoldirsang — asra, oʻldirsang — magʻfirat qil. Sendan ofiyat soʻrayman",
+     "src": "Muslim, 2712",
+     "caption": "🌙 Abdulloh ibn Umar (roziyallohu anhumo) bir kishiga yotayotganda shu duoni aytishni buyurdi va: «Buni Paygʻambarimizdan ﷺ eshitdim», dedi.\n📚 Muslim, 2712\n\nYotish — kichik oʻlim. Jonimizni Egasiga topshirib uxlaylik. Xayrli tun 🤍"
+    }
+   ]
+  }
+ ]
+}

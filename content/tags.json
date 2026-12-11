@@ -996,6 +996,182 @@
    "oila",
    "istigfor",
    "uyqu"
+  ],
+  "w5d1_morning": [
+   "tong",
+   "himoya"
+  ],
+  "w5d1_ayah": [
+   "oyat",
+   "duokuchi"
+  ],
+  "w5d1_jumua": [
+   "juma"
+  ],
+  "w5d1_evening": [
+   "duokuchi"
+  ],
+  "w5d1_story": [
+   "duokuchi",
+   "qissa",
+   "juma"
+  ],
+  "w5d1_night": [
+   "xavotir",
+   "uyqu"
+  ],
+  "w5d2_morning": [
+   "safar",
+   "tong"
+  ],
+  "w5d2_ayah": [
+   "oyat",
+   "rizq",
+   "safar"
+  ],
+  "w5d2_shaban": [
+   "roza"
+  ],
+  "w5d2_problem": [
+   "muammo",
+   "safar",
+   "himoya"
+  ],
+  "w5d2_road": [
+   "safar",
+   "oila"
+  ],
+  "w5d2_night": [
+   "uyqu",
+   "himoya"
+  ],
+  "w5d3_morning": [
+   "qalb",
+   "tong"
+  ],
+  "w5d3_ayah": [
+   "oyat",
+   "sabr",
+   "duokuchi"
+  ],
+  "w5d3_qadar": [
+   "duokuchi",
+   "himoya"
+  ],
+  "w5d3_evening": [
+   "duokuchi"
+  ],
+  "w5d3_power": [
+   "duokuchi",
+   "qissa"
+  ],
+  "w5d3_night": [
+   "istigfor",
+   "sabr",
+   "uyqu"
+  ],
+  "w5d4_morning": [
+   "tong"
+  ],
+  "w5d4_ayah": [
+   "oyat",
+   "odob"
+  ],
+  "w5d4_strong": [
+   "odob",
+   "qalb"
+  ],
+  "w5d4_problem": [
+   "muammo",
+   "odob",
+   "oila"
+  ],
+  "w5d4_advice": [
+   "odob"
+  ],
+  "w5d4_night": [
+   "istigfor",
+   "odob",
+   "uyqu"
+  ],
+  "w5d5_morning": [
+   "tong",
+   "ish"
+  ],
+  "w5d5_ayah": [
+   "oyat",
+   "oila"
+  ],
+  "w5d5_deeds": [
+   "oila",
+   "oxirat"
+  ],
+  "w5d5_evening": [
+   "oila",
+   "farzand",
+   "duokuchi"
+  ],
+  "w5d5_story": [
+   "oila",
+   "duokuchi",
+   "qissa"
+  ],
+  "w5d5_night": [
+   "oila",
+   "istigfor",
+   "uyqu"
+  ],
+  "w5d6_morning": [
+   "farzand",
+   "tong"
+  ],
+  "w5d6_ayah": [
+   "oyat",
+   "farzand"
+  ],
+  "w5d6_sara": [
+   "farzand",
+   "sabr",
+   "qissa"
+  ],
+  "w5d6_problem": [
+   "muammo",
+   "farzand",
+   "oila"
+  ],
+  "w5d6_istigfor": [
+   "istigfor",
+   "farzand",
+   "rizq"
+  ],
+  "w5d6_night": [
+   "farzand",
+   "tavba",
+   "uyqu"
+  ],
+  "w5d7_morning": [
+   "qalb",
+   "tong"
+  ],
+  "w5d7_ayah": [
+   "oyat",
+   "qalb",
+   "himoya"
+  ],
+  "w5d7_waswas": [
+   "qalb",
+   "xavotir"
+  ],
+  "w5d7_evening": [
+   "qalb"
+  ],
+  "w5d7_friday": [
+   "salovot",
+   "juma"
+  ],
+  "w5d7_night": [
+   "uyqu",
+   "kasallik"
   ]
  }
 }
