@@ -2,6 +2,7 @@
 """Публикация: python3 post.py 2026-12-11 06:30 [ru kz qq] [--dry]
 Токен бота берётся из переменной окружения TELEGRAM_BOT_TOKEN."""
 import datetime, json, os, sys, glob, time, urllib.request, uuid
+import tags
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
@@ -62,6 +63,7 @@ def main():
         if not p:
             print(f'{lang}: нет поста на {date} {slot}'); continue
         chat = CFG['channels'][lang]['chat_id']
+        p = dict(p, caption=tags.add(p['caption'], p['id'], lang, 1024 if p['type'] == 'card' else 4096))
         if p['type'] == 'card':
             img = glob.glob(os.path.join(ROOT, 'out', lang, f"{date}_{slot.replace(':','')}_{p['id']}.png"))
             if not img:
