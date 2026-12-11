@@ -3,6 +3,7 @@
 Берёт <папка>/<имя>_<lang>.mp4 и подпись из <папка>/captions.json. Токен — TELEGRAM_BOT_TOKEN."""
 import json, os, sys, subprocess, urllib.request, uuid
 
+import tags
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
 
@@ -58,7 +59,7 @@ def main():
             print(lang, 'НЕТ файла или подписи'); continue
         if dry:
             print(lang, chat, os.path.getsize(path) // 1024, 'КБ', probe(path), 'подпись', len(caps[lang])); continue
-        r = send_video(chat, caps[lang], path)
+        r = send_video(chat, tags.add(caps[lang], 'video_' + name, lang, 1024), path)
         print(lang, 'OK message_id', r['result']['message_id'] if r.get('ok') else r)
 
 if __name__ == '__main__':

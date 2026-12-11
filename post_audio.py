@@ -2,6 +2,7 @@
 """Ночное аудио Корана: python3 post_audio.py 2026-12-11 [ru kz qq uz tj en] [--dry]
 Берёт запись по дню недели из audio/nochnoe.json. Токен — TELEGRAM_BOT_TOKEN."""
 import datetime, json, os, sys, urllib.request, urllib.error, uuid
+import tags
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
@@ -52,7 +53,8 @@ def main():
         chat = CFG['channels'][lang]['chat_id']
         if dry:
             print(lang, 'АУДИО', e['file'], os.path.getsize(path) // 1024, 'КБ', 'подпись', len(e['caption'][lang])); continue
-        r = send_audio(chat, e['caption'][lang], e['title'][lang], PERFORMER[lang], path, thumb)
+        cap = tags.add(e['caption'][lang], 'audio_' + str(datetime.date.fromisoformat(date).weekday()), lang, 1024)
+        r = send_audio(chat, cap, e['title'][lang], PERFORMER[lang], path, thumb)
         print(lang, 'OK message_id', r['result']['message_id'] if r.get('ok') else r)
 
 if __name__ == '__main__':

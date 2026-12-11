@@ -1,0 +1,819 @@
+{
+ "_info": "Хэштеги навигации. vocab: ключ темы → тег на каждом языке (uz — оригинал). posts: id поста → ключи (1–3). Добавляет tags.py при публикации.",
+ "vocab": {
+  "qarz": {
+   "uz": "qarz",
+   "ru": "долг",
+   "kz": "қарыз",
+   "qq": "qarız",
+   "tj": "қарз",
+   "en": "debt"
+  },
+  "rizq": {
+   "uz": "rizq",
+   "ru": "достаток",
+   "kz": "ризық",
+   "qq": "rizıq",
+   "tj": "ризқ",
+   "en": "provision"
+  },
+  "xavotir": {
+   "uz": "xavotir",
+   "ru": "тревога",
+   "kz": "уайым",
+   "qq": "qáwip",
+   "tj": "ташвиш",
+   "en": "anxiety"
+  },
+  "gam": {
+   "uz": "tushkunlik",
+   "ru": "грусть",
+   "kz": "қайғы",
+   "qq": "qayǵı",
+   "tj": "ғам",
+   "en": "sadness"
+  },
+  "kasallik": {
+   "uz": "shifo",
+   "ru": "исцеление",
+   "kz": "шипа",
+   "qq": "shıpa",
+   "tj": "шифо",
+   "en": "healing"
+  },
+  "oila": {
+   "uz": "oila",
+   "ru": "семья",
+   "kz": "отбасы",
+   "qq": "shańaraq",
+   "tj": "оила",
+   "en": "family"
+  },
+  "farzand": {
+   "uz": "farzand",
+   "ru": "дети",
+   "kz": "бала",
+   "qq": "perzent",
+   "tj": "фарзанд",
+   "en": "children"
+  },
+  "uyqu": {
+   "uz": "uyqu",
+   "ru": "сон",
+   "kz": "ұйқы",
+   "qq": "uyqı",
+   "tj": "хоб",
+   "en": "sleep"
+  },
+  "himoya": {
+   "uz": "himoya",
+   "ru": "защита",
+   "kz": "қорғаныс",
+   "qq": "qorǵanıw",
+   "tj": "ҳимоя",
+   "en": "protection"
+  },
+  "tavba": {
+   "uz": "tavba",
+   "ru": "покаяние",
+   "kz": "тәубе",
+   "qq": "tawba",
+   "tj": "тавба",
+   "en": "repentance"
+  },
+  "sabr": {
+   "uz": "sabr",
+   "ru": "терпение",
+   "kz": "сабыр",
+   "qq": "sabır",
+   "tj": "сабр",
+   "en": "patience"
+  },
+  "shukr": {
+   "uz": "shukr",
+   "ru": "благодарность",
+   "kz": "шүкір",
+   "qq": "shúkir",
+   "tj": "шукр",
+   "en": "gratitude"
+  },
+  "tong": {
+   "uz": "tonggi_zikr",
+   "ru": "утренние_зикры",
+   "kz": "таңғы_зікір",
+   "qq": "tańǵı_zikir",
+   "tj": "зикри_субҳ",
+   "en": "morning_adhkar"
+  },
+  "kech": {
+   "uz": "kechki_zikr",
+   "ru": "вечерние_зикры",
+   "kz": "кешкі_зікір",
+   "qq": "keshki_zikir",
+   "tj": "зикри_шом",
+   "en": "evening_adhkar"
+  },
+  "juma": {
+   "uz": "juma",
+   "ru": "пятница",
+   "kz": "жұма",
+   "qq": "juma",
+   "tj": "ҷумъа",
+   "en": "jumuah"
+  },
+  "oyat": {
+   "uz": "kun_oyati",
+   "ru": "аят_дня",
+   "kz": "күн_аяты",
+   "qq": "kún_ayatı",
+   "tj": "ояти_рӯз",
+   "en": "ayah_of_the_day"
+  },
+  "qissa": {
+   "uz": "qissa",
+   "ru": "история",
+   "kz": "хикая",
+   "qq": "qıssa",
+   "tj": "қисса",
+   "en": "story"
+  },
+  "duokuchi": {
+   "uz": "duo_kuchi",
+   "ru": "сила_дуа",
+   "kz": "дұға_күші",
+   "qq": "duwa_kúshi",
+   "tj": "қуввати_дуо",
+   "en": "power_of_dua"
+  },
+  "salovot": {
+   "uz": "salovot",
+   "ru": "салават",
+   "kz": "салауат",
+   "qq": "salawat",
+   "tj": "салавот",
+   "en": "salawat"
+  },
+  "istigfor": {
+   "uz": "istigfor",
+   "ru": "истигфар",
+   "kz": "истиғфар",
+   "qq": "istiǵfar",
+   "tj": "истиғфор",
+   "en": "istighfar"
+  },
+  "roza": {
+   "uz": "roza",
+   "ru": "пост",
+   "kz": "ораза",
+   "qq": "oraza",
+   "tj": "рӯза",
+   "en": "fasting"
+  },
+  "ish": {
+   "uz": "ish",
+   "ru": "работа",
+   "kz": "жұмыс",
+   "qq": "jumıs",
+   "tj": "кор",
+   "en": "work"
+  },
+  "safar": {
+   "uz": "safar",
+   "ru": "путь",
+   "kz": "сапар",
+   "qq": "sapar",
+   "tj": "сафар",
+   "en": "travel"
+  },
+  "ilm": {
+   "uz": "ilm",
+   "ru": "знание",
+   "kz": "білім",
+   "qq": "bilim",
+   "tj": "илм",
+   "en": "knowledge"
+  },
+  "qalb": {
+   "uz": "qalb",
+   "ru": "сердце",
+   "kz": "жүрек",
+   "qq": "júrek",
+   "tj": "қалб",
+   "en": "heart"
+  },
+  "odob": {
+   "uz": "odob",
+   "ru": "нрав",
+   "kz": "мінез",
+   "qq": "minez",
+   "tj": "ахлоқ",
+   "en": "character"
+  },
+  "oxirat": {
+   "uz": "oxirat",
+   "ru": "ахират",
+   "kz": "ақырет",
+   "qq": "aqıret",
+   "tj": "охират",
+   "en": "hereafter"
+  }
+ },
+ "posts": {
+  "d1_morning": [
+   "tong",
+   "shukr"
+  ],
+  "d1_ayah": [
+   "oyat",
+   "tavba"
+  ],
+  "d1_jumua": [
+   "juma",
+   "salovot"
+  ],
+  "d1_evening": [
+   "kech",
+   "himoya"
+  ],
+  "d1_story": [
+   "qissa",
+   "odob",
+   "oxirat"
+  ],
+  "d1_night": [
+   "uyqu"
+  ],
+  "d2_morning": [
+   "himoya",
+   "tong"
+  ],
+  "d2_ayah": [
+   "oyat",
+   "xavotir",
+   "qalb"
+  ],
+  "d2_gibat": [
+   "odob"
+  ],
+  "d2_evening": [
+   "kech"
+  ],
+  "d2_hadith": [
+   "odob",
+   "oxirat"
+  ],
+  "d2_night": [
+   "uyqu",
+   "oxirat"
+  ],
+  "d3_morning": [
+   "tong",
+   "oxirat"
+  ],
+  "d3_ayah": [
+   "oyat",
+   "shukr"
+  ],
+  "d3_gaze": [
+   "odob",
+   "qalb"
+  ],
+  "d3_evening": [
+   "himoya",
+   "kech",
+   "roza"
+  ],
+  "d3_story": [
+   "qissa",
+   "oila",
+   "uyqu"
+  ],
+  "d3_night": [
+   "uyqu"
+  ],
+  "d4_morning": [
+   "tong",
+   "roza"
+  ],
+  "d4_ayah": [
+   "oyat",
+   "tavba"
+  ],
+  "d4_speech": [
+   "odob"
+  ],
+  "d4_evening": [
+   "istigfor",
+   "tavba",
+   "kech"
+  ],
+  "d4_story": [
+   "qissa",
+   "odob",
+   "qalb"
+  ],
+  "d4_night": [
+   "qalb",
+   "tavba",
+   "farzand"
+  ],
+  "d5_morning": [
+   "tong",
+   "ish"
+  ],
+  "d5_ayah": [
+   "oyat",
+   "duokuchi"
+  ],
+  "d5_senses": [
+   "himoya",
+   "odob",
+   "qalb"
+  ],
+  "d5_evening": [
+   "kech",
+   "himoya",
+   "kasallik"
+  ],
+  "d5_hadith": [
+   "odob",
+   "oxirat"
+  ],
+  "d5_night": [
+   "himoya",
+   "uyqu"
+  ],
+  "d6_morning": [
+   "xavotir",
+   "himoya",
+   "tong"
+  ],
+  "d6_ayah": [
+   "oyat",
+   "sabr",
+   "gam"
+  ],
+  "d6_anxiety": [
+   "gam",
+   "qarz",
+   "xavotir"
+  ],
+  "d6_evening": [
+   "himoya",
+   "uyqu",
+   "roza"
+  ],
+  "d6_hadith": [
+   "roza",
+   "oila",
+   "odob"
+  ],
+  "d6_night": [
+   "gam",
+   "duokuchi",
+   "qissa"
+  ],
+  "d7_morning": [
+   "tong",
+   "odob"
+  ],
+  "d7_ayah": [
+   "oyat",
+   "rizq"
+  ],
+  "d7_majlis": [
+   "istigfor",
+   "odob"
+  ],
+  "d7_evening": [
+   "himoya",
+   "kech",
+   "salovot"
+  ],
+  "d7_hadith": [
+   "duokuchi",
+   "istigfor"
+  ],
+  "d7_night": [
+   "qalb"
+  ],
+  "w2d1_morning": [
+   "tong",
+   "kasallik"
+  ],
+  "w2d1_ayah": [
+   "oyat",
+   "rizq"
+  ],
+  "w2d1_jumua": [
+   "juma",
+   "duokuchi"
+  ],
+  "w2d1_evening": [
+   "qarz",
+   "gam",
+   "kech"
+  ],
+  "w2d1_story": [
+   "qissa",
+   "duokuchi",
+   "oila"
+  ],
+  "w2d1_night": [
+   "gam",
+   "duokuchi"
+  ],
+  "w2d2_morning": [
+   "tong",
+   "rizq",
+   "ilm"
+  ],
+  "w2d2_ayah": [
+   "oyat",
+   "sabr",
+   "rizq"
+  ],
+  "w2d2_rich": [
+   "shukr",
+   "rizq"
+  ],
+  "w2d2_evening": [
+   "kech",
+   "xavotir"
+  ],
+  "w2d2_story": [
+   "qissa",
+   "sabr",
+   "rizq"
+  ],
+  "w2d2_night": [
+   "uyqu",
+   "oila"
+  ],
+  "w2d3_morning": [
+   "tong",
+   "xavotir"
+  ],
+  "w2d3_ayah": [
+   "oyat",
+   "qarz"
+  ],
+  "w2d3_debt": [
+   "qarz"
+  ],
+  "w2d3_evening": [
+   "qarz",
+   "kech"
+  ],
+  "w2d3_hadith": [
+   "qarz",
+   "oxirat"
+  ],
+  "w2d3_night": [
+   "qarz",
+   "rizq",
+   "uyqu"
+  ],
+  "w2d4_morning": [
+   "himoya",
+   "tong",
+   "safar"
+  ],
+  "w2d4_ayah": [
+   "oyat",
+   "oila"
+  ],
+  "w2d4_world": [
+   "shukr",
+   "rizq"
+  ],
+  "w2d4_evening": [
+   "himoya",
+   "oila"
+  ],
+  "w2d4_story": [
+   "qissa",
+   "oila",
+   "sabr"
+  ],
+  "w2d4_night": [
+   "shukr",
+   "uyqu"
+  ],
+  "w2d5_morning": [
+   "oila",
+   "farzand",
+   "tong"
+  ],
+  "w2d5_ayah": [
+   "oyat",
+   "oila"
+  ],
+  "w2d5_best": [
+   "oila",
+   "odob"
+  ],
+  "w2d5_evening": [
+   "oila"
+  ],
+  "w2d5_hadith": [
+   "oila",
+   "odob"
+  ],
+  "w2d5_night": [
+   "farzand",
+   "gam",
+   "duokuchi"
+  ],
+  "w2d6_morning": [
+   "gam",
+   "xavotir",
+   "tong"
+  ],
+  "w2d6_ayah": [
+   "oyat",
+   "sabr",
+   "gam"
+  ],
+  "w2d6_pain": [
+   "gam",
+   "sabr",
+   "kasallik"
+  ],
+  "w2d6_evening": [
+   "gam",
+   "kech"
+  ],
+  "w2d6_story": [
+   "qissa",
+   "gam",
+   "sabr"
+  ],
+  "w2d6_night": [
+   "xavotir",
+   "uyqu"
+  ],
+  "w2d7_morning": [
+   "tong",
+   "shukr"
+  ],
+  "w2d7_ayah": [
+   "oyat",
+   "tavba"
+  ],
+  "w2d7_birds": [
+   "rizq",
+   "ish"
+  ],
+  "w2d7_evening": [
+   "sabr",
+   "shukr",
+   "kech"
+  ],
+  "w2d7_friday": [
+   "juma",
+   "salovot"
+  ],
+  "w2d7_night": [
+   "ish",
+   "sabr"
+  ],
+  "w3d1_morning": [
+   "sabr",
+   "tong"
+  ],
+  "w3d1_ayah": [
+   "oyat",
+   "sabr"
+  ],
+  "w3d1_jumua": [
+   "juma",
+   "salovot"
+  ],
+  "w3d1_evening": [
+   "sabr",
+   "gam"
+  ],
+  "w3d1_story": [
+   "qissa",
+   "sabr",
+   "gam"
+  ],
+  "w3d1_night": [
+   "sabr",
+   "gam"
+  ],
+  "w3d2_morning": [
+   "tavba",
+   "istigfor",
+   "tong"
+  ],
+  "w3d2_ayah": [
+   "oyat",
+   "tavba"
+  ],
+  "w3d2_hand": [
+   "tavba"
+  ],
+  "w3d2_evening": [
+   "tavba"
+  ],
+  "w3d2_story": [
+   "qissa",
+   "tavba"
+  ],
+  "w3d2_night": [
+   "istigfor",
+   "tavba"
+  ],
+  "w3d3_morning": [
+   "kasallik",
+   "tong"
+  ],
+  "w3d3_ayah": [
+   "oyat",
+   "kasallik"
+  ],
+  "w3d3_two": [
+   "kasallik",
+   "shukr"
+  ],
+  "w3d3_evening": [
+   "kasallik"
+  ],
+  "w3d3_hadith": [
+   "kasallik",
+   "odob"
+  ],
+  "w3d3_night": [
+   "kasallik"
+  ],
+  "w3d4_morning": [
+   "ish",
+   "rizq",
+   "tong"
+  ],
+  "w3d4_ayah": [
+   "oyat",
+   "ish",
+   "rizq"
+  ],
+  "w3d4_hands": [
+   "ish",
+   "rizq"
+  ],
+  "w3d4_evening": [
+   "ish",
+   "rizq"
+  ],
+  "w3d4_hadith": [
+   "ish",
+   "odob"
+  ],
+  "w3d4_night": [
+   "ish",
+   "rizq",
+   "qissa"
+  ],
+  "w3d5_morning": [
+   "odob",
+   "tong"
+  ],
+  "w3d5_ayah": [
+   "oyat",
+   "odob",
+   "oila"
+  ],
+  "w3d5_rizq": [
+   "rizq",
+   "oila"
+  ],
+  "w3d5_evening": [
+   "oila",
+   "odob"
+  ],
+  "w3d5_hadith": [
+   "odob",
+   "oila"
+  ],
+  "w3d5_night": [
+   "qalb",
+   "uyqu"
+  ],
+  "w3d6_morning": [
+   "tong",
+   "shukr"
+  ],
+  "w3d6_ayah": [
+   "oyat",
+   "sabr",
+   "oxirat"
+  ],
+  "w3d6_four": [
+   "oxirat",
+   "ilm"
+  ],
+  "w3d6_evening": [
+   "oxirat",
+   "kasallik"
+  ],
+  "w3d6_muhasaba": [
+   "oxirat",
+   "tavba"
+  ],
+  "w3d6_night": [
+   "shukr",
+   "himoya"
+  ],
+  "w3d7_morning": [
+   "shukr",
+   "tong"
+  ],
+  "w3d7_ayah": [
+   "oyat",
+   "shukr"
+  ],
+  "w3d7_people": [
+   "shukr",
+   "odob"
+  ],
+  "w3d7_evening": [
+   "xavotir",
+   "kech"
+  ],
+  "w3d7_friday": [
+   "juma",
+   "salovot"
+  ],
+  "w3d7_night": [
+   "oxirat",
+   "duokuchi"
+  ],
+  "rem_0700": [
+   "istigfor",
+   "tavba"
+  ],
+  "rem_1100": [
+   "qarz",
+   "rizq"
+  ],
+  "rem_1230": [
+   "salovot"
+  ],
+  "rem_1500": [
+   "gam",
+   "xavotir"
+  ],
+  "rem_1800": [
+   "ish",
+   "xavotir"
+  ],
+  "rem_2130": [
+   "oila",
+   "farzand"
+  ],
+  "audio_0": [
+   "uyqu",
+   "oxirat"
+  ],
+  "audio_1": [
+   "uyqu"
+  ],
+  "audio_2": [
+   "uyqu",
+   "himoya"
+  ],
+  "audio_3": [
+   "juma",
+   "himoya",
+   "uyqu"
+  ],
+  "audio_4": [
+   "uyqu",
+   "qalb"
+  ],
+  "audio_5": [
+   "gam",
+   "uyqu"
+  ],
+  "audio_6": [
+   "shukr",
+   "uyqu"
+  ],
+  "video_dua_uyut": [
+   "qarz",
+   "xavotir"
+  ],
+  "video_juma_pozdr": [
+   "juma"
+  ],
+  "video_dua_20dek": [
+   "shukr",
+   "oila"
+  ],
+  "video_dua_30dek": [
+   "istigfor",
+   "tavba"
+  ]
+ }
+}
