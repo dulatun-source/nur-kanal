@@ -1,5 +1,5 @@
 {
- "week": "2026-12-25 — 2026-12-31 · Theme: a new chance (patience, repentance, health, work, people, the year in review)",
+ "week": "2026-12-25 — 2026-12-31 · Theme: a chance to start anew (patience, repentance, health, work, people, the year in review)",
  "slots": [
   "06:30",
   "09:00",
@@ -21,86 +21,86 @@
      "title": "DUA FOR PATIENCE",
      "ar": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ",
      "tr": "Rabbana afrigh ʿalayna sabran wa tawaffana muslimin",
-     "text": "Our Lord, pour upon us patience and let us die as Muslims",
+     "text": "Our Lord, pour patience upon us and let us die as Muslims",
      "src": "Surah al-A‘raf, 7:126",
-     "caption": "☀️ Good morning!\n\nThis dua was said by Pharaoh's magicians when they came to believe and he threatened them with execution. They did not ask Allah to save them — they asked Him for patience.\n\nWhen things are hard, patience is the first thing worth asking for 🤍"
+     "caption": "☀️ Good morning!\n\nPharaoh's magicians said this dua after they came to believe, when Pharaoh threatened them with death. They did not ask Allah for rescue — they asked Him for patience.\n\nWhen hardship falls upon you, the first thing to ask for is patience 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w3d1_ayah",
-     "caption": "📖 Verse of the day\n\n«Indeed, the patient will be given their reward in full, without account.»\n📚 Surah az-Zumar, 39:10\n\nEvery good deed has its own measure of reward. Only patience has no measure.\n\nEvery day you endure without complaining to people is recorded. Without account 🤍"
+     "caption": "📖 Verse of the day\n\n«Indeed, the patient will be given their reward in full, without measure.»\n📚 Surah az-Zumar, 39:10\n\nThe reward of every good deed is given by measure. Only the reward of patience has no measure.\n\nEvery day you endure without complaining to people is being recorded. Without measure 🤍"
     },
     {
      "slot": "11:00",
      "type": "text",
      "id": "w3d1_jumua",
-     "caption": "🕌 Jumu'ah Mubarak!\n\nThe Prophet ﷺ said: «Whoever recites Surah „al-Kahf“ on Friday, a light will shine for him between the two Fridays.»\n📚 al-Hakim, 3392\n\nToday:\n✅ Ghusl before Jumu'ah prayer\n✅ Surah al-Kahf\n✅ Plenty of salawat:\nAllahumma salli ʿala Muhammadin wa ʿala ali Muhammad 🤍\n✅ Dua in the last hour before Maghrib — ask for what has long been weighing on your heart"
+     "caption": "🕌 Jumu'ah Mubarak!\n\nThe Prophet ﷺ said: «Whoever recites Surah „al-Kahf“ on Friday, a light will shine for him between the two Fridays.»\n📚 al-Hakim, 3392\n\nToday:\n✅ Ghusl before the Jumu'ah prayer\n✅ Reading Surah al-Kahf\n✅ Plenty of salawat:\nAllahumma salli ʿala Muhammadin wa ʿala ali Muhammad 🤍\n✅ Dua in the last hour before Maghrib — ask for the wish that has long been in your heart"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w3d1_evening",
-     "caption": "🌆 When the blow comes\n\nThe Prophet ﷺ passed by a woman who was weeping at a grave and said to her: «Fear Allah and be patient.» Not recognising him, she replied: «Leave me alone — you have not been struck by what has struck me.» Later she was told that it had been the Prophet ﷺ. She came to apologise, and he said: «Patience is at the first blow.»\n📚 al-Bukhari, 1283; Muslim, 926\n\nBad news, losing your job, a call from the bank… The most valuable patience is in the very first minute.\n\nSay: «Inna lillahi wa inna ilayhi rajiʿun» 🤍"
+     "caption": "🌆 The first moment of a calamity\n\nThe Prophet ﷺ passed by a woman weeping at a grave and said: «Fear Allah and be patient.» Not recognising him, she said: «Go away — the calamity that struck me has not struck you.» Later she was told that it had been the Prophet ﷺ. She came to him to apologise. Then he said: «Patience is at the first blow of a calamity.»\n📚 al-Bukhari, 1283; Muslim, 926\n\nBad news, losing your job, a call from the bank… The most precious patience is the patience of the first minutes.\n\nSay: «Inna lillahi wa inna ilayhi rajiʿun» 🤍"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w3d1_story",
-     "caption": "🌱 The dua of Umm Salamah\n\nUmm Salamah (may Allah be pleased with her) lost her husband Abu Salamah — a man she loved dearly. The Prophet ﷺ taught her the words to say in a calamity: «We belong to Allah and to Him we will return. O Allah, reward me in my calamity and give me something better in its place.»\n\nShe thought: «Who could be better than Abu Salamah?» But she said the words anyway. And Allah gave her in exchange the Messenger of Allah ﷺ himself — he took her as his wife.\n📚 Muslim, 918\n\nHave you lost something dear to you? Say these words, even if you can't yet believe that something better will come 🤍"
+     "caption": "🌱 The dua of Umm Salamah\n\nUmm Salamah (may Allah be pleased with her) lost her husband Abu Salamah, whom she loved dearly. The Prophet ﷺ taught her the words to say in a calamity: «We belong to Allah and to Him we will return. O Allah, reward me in my calamity and give me something better in its place.»\n\nShe thought to herself: «Could there be anyone better than Abu Salamah?» Even so, she said these words. And in return Allah gave her the Messenger of Allah ﷺ himself — he married her.\n📚 Muslim, 918\n\nHave you lost something dear to you? Say these words, even if right now you can't see how something better could come 🤍"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w3d1_night",
-     "title": "AT A TIME OF LOSS",
+     "title": "WHEN LOSS STRIKES",
      "ar": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
      "tr": "Inna lillahi wa inna ilayhi rajiʿun. Allahumma'jurni fi musibati wa akhlif li khayran minha",
      "text": "We belong to Allah and to Him we will return. O Allah, reward me in my calamity and give me something better in its place",
      "src": "Muslim, 918",
-     "caption": "🌙 Words for any loss\n\nThe Prophet ﷺ said: whoever says this in a calamity, Allah will reward him and give him something better in its place.\n\nMoney, work, health, a loved one — there is no loss that Allah cannot replace. Good night 🤍"
+     "caption": "🌙 Words to say at any loss\n\nThe Prophet ﷺ said: whoever says these words when a calamity strikes, Allah will reward him and give him something better in its place.\n\nMoney, work, health or a loved one — there is no loss that Allah cannot make up for. Good night 🤍"
     }
    ]
   },
   {
    "date": "2026-12-26",
    "weekday": "Saturday",
-   "theme": "Repentance and a second chance",
+   "theme": "Repentance and starting anew",
    "posts": [
     {
      "slot": "06:30",
      "type": "card",
      "id": "w3d2_morning",
-     "title": "THE DUA OF ADAM",
+     "title": "DUA OF ADAM (AS)",
      "ar": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
      "tr": "Rabbana zalamna anfusana, wa in lam taghfir lana wa tarhamna lanakunanna minal-khasirin",
      "text": "Our Lord, we have wronged ourselves. If You do not forgive us and have mercy on us, we will surely be among the losers",
      "src": "Surah al-A‘raf, 7:23",
-     "caption": "☀️ Good morning!\n\nThese are the first words of repentance in human history. Adam and Hawwa said them after they slipped.\n\nThey did not make excuses or blame others. They admitted it — and Allah forgave them 🤍"
+     "caption": "☀️ Good morning!\n\nThese are the first words of repentance in human history. Adam and Hawwa said them after they made a mistake.\n\nThey did not justify themselves or shift the blame onto someone else. They admitted their mistake — and Allah forgave them 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w3d2_ayah",
-     "caption": "📖 Verse of the day\n\n«…except for those who repent, believe and do righteous deeds. For them Allah will replace their evil deeds with good. And Allah is Forgiving, Merciful.»\n📚 Surah al-Furqan, 25:70\n\nAllah does not simply erase the past. He turns it into good.\n\nThere is no mistake after which you cannot start again 🤍"
+     "caption": "📖 Verse of the day\n\n«…except for those who repent, believe and do righteous deeds. For them Allah will replace their evil deeds with good ones. And Allah is Forgiving, Merciful.»\n📚 Surah al-Furqan, 25:70\n\nAllah does not simply erase the past — He turns it into good.\n\nThere is no mistake after which you cannot start again 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w3d2_hand",
-     "caption": "🤲 The door is open day and night\n\nThe Prophet ﷺ said: «Allah stretches out His hand at night so that the one who sinned during the day may repent, and stretches out His hand during the day so that the one who sinned at night may repent — until the sun rises from the west.»\n📚 Muslim, 2759\n\nThere is no need to wait for Monday, a new month or the New Year.\n\nRepentance is accepted right now 🤍"
+     "caption": "🤲 The door is open day and night\n\nThe Prophet ﷺ said: «Allah stretches out His hand at night so that the one who sinned during the day may repent, and He stretches out His hand during the day so that the one who sinned at night may repent. This continues until the sun rises from the west.»\n📚 Muslim, 2759\n\nTo repent, you don't need to wait for Monday, a new month or the New Year.\n\nRepentance is accepted right now 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w3d2_evening",
-     "caption": "🌆 The best of those who err\n\nThe Prophet ﷺ said: «All the children of Adam make mistakes, and the best of those who make mistakes are those who repent.»\n📚 al-Tirmidhi, 2499\n\nIslam does not demand that you be flawless. It asks you to keep coming back.\n\nYou slipped — come back. Slipped again — come back again 🤍"
+     "caption": "🌆 The best of those who err\n\nThe Prophet ﷺ said: «All the children of Adam make mistakes, and the best of those who make mistakes are those who repent.»\n📚 al-Tirmidhi, 2499\n\nIslam does not demand that you be flawless. What it asks is that you come back.\n\nMade a mistake? Come back. Made a mistake again? Come back again 🤍"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w3d2_story",
-     "caption": "🚶 The man who killed a hundred\n\nThere was a man who had killed 99 people. He asked a monk whether there was forgiveness for him. The monk said: «No» — and the man killed him too. Then he went to a scholar, who said: «Who can stand between you and repentance? Leave your land for another, where people worship Allah.»\n\nHe set out and died halfway there. Allah commanded the angels to measure the distance — he turned out to be closer to the land of the righteous, and he was forgiven.\n📚 al-Bukhari, 3470; Muslim, 2766\n\nSometimes repentance means changing your surroundings. Even one step in the right direction counts 🤍"
+     "caption": "🚶 The man who killed a hundred\n\nA man had killed 99 people. He asked a monk: «Is there repentance for me?» The monk said: «No» — and he killed the monk too. Then he went to a scholar. The scholar said: «Who could stand between you and repentance? Leave your land and go to another land, where people worship Allah.»\n\nHe set out and died halfway there. Allah commanded the angels to measure the distance. He turned out to be closer to the land of the righteous, and he was forgiven.\n📚 al-Bukhari, 3470; Muslim, 2766\n\nSometimes repentance means changing your surroundings. Even one step in the right direction counts 🤍"
     },
     {
      "slot": "22:30",
@@ -111,7 +111,7 @@
      "tr": "Rabbighfir li wa tub ʿalayya, innaka Antat-Tawwabur-Rahim",
      "text": "My Lord, forgive me and accept my repentance. Indeed, You are the Accepter of repentance, the Merciful",
      "src": "Abu Dawud, 1516",
-     "caption": "🌙 A hundred times in one sitting\n\nIbn Umar said: «We would count the Messenger of Allah ﷺ saying this a hundred times in a single sitting.»\n📚 Abu Dawud, 1516\n\nIf even the Prophet ﷺ asked for forgiveness so often — we need it all the more. Good night 🤍"
+     "caption": "🌙 A hundred times in one sitting\n\nIbn Umar used to say: «We would count the Messenger of Allah ﷺ saying this dua a hundred times in a single sitting.»\n📚 Abu Dawud, 1516\n\nIf the Prophet ﷺ sought forgiveness this often, we need it even more. Good night 🤍"
     }
    ]
   },
@@ -127,33 +127,33 @@
      "title": "DUA FOR HEALTH",
      "ar": "اللَّهُمَّ عَافِنِي فِي بَدَنِي اللَّهُمَّ عَافِنِي فِي سَمْعِي اللَّهُمَّ عَافِنِي فِي بَصَرِي لَا إِلَهَ إِلَّا أَنْتَ",
      "tr": "Allahumma ʿafini fi badani, Allahumma ʿafini fi samʿi, Allahumma ʿafini fi basari, la ilaha illa Ant",
-     "text": "O Allah, grant health to my body. O Allah, grant health to my hearing. O Allah, grant health to my sight. There is no god but You",
+     "text": "O Allah, grant well-being to my body. O Allah, grant well-being to my hearing. O Allah, grant well-being to my sight. There is no god but You",
      "src": "Abu Dawud, 5090",
-     "caption": "☀️ Good morning!\n\nAbu Bakrah (may Allah be pleased with him) would repeat this three times every morning and every evening. He said: «I heard the Messenger of Allah ﷺ supplicate with these words, and I love to follow his Sunnah.»\n\nHealth is something we only notice once we lose it 🤍"
+     "caption": "☀️ Good morning!\n\nAbu Bakrah (may Allah be pleased with him) would repeat this dua three times every morning and every evening. He used to say: «I heard the Messenger of Allah ﷺ make dua with these words, and I love to follow his Sunnah.»\n\nHealth is a blessing whose value we often realise only once we lose it 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w3d3_ayah",
-     "caption": "📖 Verse of the day\n\n«And when I fall ill, it is He who cures me.»\n📚 Surah ash-Shu‘ara, 26:80\n\nThese are the words of Ibrahim (peace be upon him). Notice: «I fall ill», but «He cures». He attributed the illness to himself, and the cure to Allah.\n\nGet treatment, see a doctor, take your medicine — but ask Him for the cure 🤍"
+     "caption": "📖 Verse of the day\n\n«And when I fall ill, it is He who cures me.»\n📚 Surah ash-Shu‘ara, 26:80\n\nThese are the words of Ibrahim (peace be upon him). Notice: he says «when I fall ill», but «He cures». He attributes the illness to himself, and the cure to Allah.\n\nGet treatment, see a doctor, take your medicine — but ask Him for the cure 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w3d3_two",
-     "caption": "⏳ Two blessings we lose\n\nThe Prophet ﷺ said: «There are two blessings in which many people are at a loss: health and free time.»\n📚 al-Bukhari, 6412\n\nAs long as you are healthy and have even a little free time — you are rich.\n\nToday, spend 10 minutes on something that will stay with you: the Qur'an, dhikr, a call to your parents 🤍"
+     "caption": "⏳ Two blessings whose value we forget\n\nThe Prophet ﷺ said: «There are two blessings in which many people are deceived: health and free time.»\n📚 al-Bukhari, 6412\n\nAs long as you are healthy and have even a little free time, you are rich.\n\nToday, spend 10 minutes on something whose reward will stay with you: the Qur'an, dhikr, a call to your parents 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w3d3_evening",
-     "caption": "🌆 If something hurts\n\nOne of the Companions complained to the Prophet ﷺ of pain in his body. He said: «Place your hand on the part that hurts and say „Bismillah“ three times, and then seven times: „Aʿudhu billahi wa qudratihi min sharri ma ajidu wa uhadhir“.»\n\n«I seek refuge in Allah and His power from the evil of what I feel and what I fear.»\n📚 Muslim, 2202\n\nDo it now if something hurts. And teach it to those around you who are ill 🤲"
+     "caption": "🌆 If something hurts\n\nA Companion complained to the Prophet ﷺ of pain in his body. He ﷺ said: «Place your hand on the place that hurts and say „Bismillah“ three times, then say seven times: „Aʿudhu billahi wa qudratihi min sharri ma ajidu wa uhadhir“.»\n\nMeaning: «I seek refuge in Allah and His power from the evil of what I feel and what I fear.»\n📚 Muslim, 2202\n\nIf something hurts right now, do this. And teach it to the sick people around you 🤲"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w3d3_hadith",
-     "caption": "🏥 Visit the sick\n\nThe Prophet ﷺ said: «A Muslim who visits his sick brother is in the gardens of Paradise until he returns.»\n📚 Muslim, 2568\n\nIs someone you know ill right now, in hospital or simply alone?\n\nIf you can't go — call. Five minutes of conversation — and for them it means a lot 🤍"
+     "caption": "🏥 Check on the sick\n\nThe Prophet ﷺ said: «When a Muslim visits his sick brother, he remains in the gardens of Paradise until he returns.»\n📚 Muslim, 2568\n\nIs someone you know ill right now, lying in hospital or simply left alone?\n\nIf you can't go — call. A five-minute conversation means a great deal to them 🤍"
     },
     {
      "slot": "22:30",
@@ -162,62 +162,62 @@
      "title": "DUA FOR THE SICK",
      "ar": "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَاسَ اشْفِ أَنْتَ الشَّافِي لَا شِفَاءَ إِلَّا شِفَاؤُكَ شِفَاءً لَا يُغَادِرُ سَقَمًا",
      "tr": "Allahumma Rabban-nas, adhhibil-ba's, ishfi Antash-Shafi, la shifa'a illa shifa'uk, shifa'an la yughadiru saqama",
-     "text": "O Allah, Lord of mankind, remove the illness and cure, for You are the Healer. There is no cure but Your cure — a cure that leaves no illness behind",
+     "text": "O Allah, Lord of mankind, remove the illness and cure, You are the Healer. There is no cure but Your cure. Grant a cure that leaves no illness behind",
      "src": "al-Bukhari, 5743",
-     "caption": "🌙 Dua for the sick\n\nThe Prophet ﷺ would recite this dua when visiting the sick, passing his right hand over them.\n📚 al-Bukhari, 5743; Muslim, 2191\n\nRecite it tonight for someone who is ill. Allah hears the dua made for someone who is absent. Good night 🤍"
+     "caption": "🌙 A dua to recite for the sick\n\nWhen the Prophet ﷺ visited the sick, he would wipe over them with his right hand and recite this dua.\n📚 al-Bukhari, 5743; Muslim, 2191\n\nTonight, recite this dua for a loved one who is unwell. Allah hears the dua made for your brother in his absence. Good night 🤍"
     }
    ]
   },
   {
    "date": "2026-12-28",
    "weekday": "Monday",
-   "theme": "Work and honest earnings",
+   "theme": "Work and halal provision",
    "posts": [
     {
      "slot": "06:30",
      "type": "card",
      "id": "w3d4_morning",
-     "title": "THE BARAKAH OF THE MORNING",
+     "title": "MORNING BARAKAH",
      "ar": "اللَّهُمَّ بَارِكْ لِأُمَّتِي فِي بُكُورِهَا",
      "tr": "Allahumma barik li-ummati fi bukuriha",
      "text": "O Allah, bless my Ummah in its early hours",
      "src": "al-Tirmidhi, 1212",
-     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ asked for blessing in the early hours of his Ummah. Sakhr al-Ghamidi, a merchant who narrated this hadith, would send out his goods early in the morning — and he became wealthy.\n📚 al-Tirmidhi, 1212; Abu Dawud, 2606\n\nThe most blessed work is early work 🤍"
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ asked for barakah in the early-morning work of his Ummah. Sakhr al-Ghamidi, the merchant who narrated this hadith, would send out his goods early in the morning — and he became rich.\n📚 al-Tirmidhi, 1212; Abu Dawud, 2606\n\nThe most blessed work is work started early 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w3d4_ayah",
-     "caption": "📖 Verse of the day\n\n«And when the prayer has been concluded, disperse in the land and seek from the bounty of Allah, and remember Allah often that you may succeed.»\n📚 Surah al-Jumu‘ah, 62:10\n\nWork is also a way of seeking Allah's bounty. And dhikr throughout the day is what gives it barakah.\n\nGo to work with «Bismillah» and don't forget Him between tasks 🤍"
+     "caption": "📖 Verse of the day\n\n«And when the prayer has been concluded, disperse in the land and seek from the bounty of Allah, and remember Allah often so that you may succeed.»\n📚 Surah al-Jumu‘ah, 62:10\n\nWork too is seeking Allah's bounty. And dhikr throughout the day gives it barakah.\n\nGo to work with «Bismillah», and don't forget Him between tasks either 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w3d4_hands",
-     "caption": "🛠 Bread earned with your own hands\n\nThe Prophet ﷺ said: «No one has ever eaten food better than what he earned by the work of his own hands. And the Prophet of Allah Dawud (peace be upon him) used to eat from the work of his own hands.»\n📚 al-Bukhari, 2072\n\nTaxi driver, loader, courier, builder, shop assistant — there is no shame in any honest work.\n\nThe only shame is in taking what belongs to others 🤍"
+     "caption": "🛠 Bread earned by the sweat of your brow\n\nThe Prophet ﷺ said: «No one has ever eaten food better than what he earned by the work of his own hands. And the Prophet of Allah Dawud (peace be upon him) used to eat from the work of his own hands.»\n📚 al-Bukhari, 2072\n\nTaxi driver, porter, courier, builder, shop assistant — no halal job is shameful.\n\nThe only shame is in consuming what is owed to others 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w3d4_evening",
-     "caption": "🌆 Better than begging\n\nThe Prophet ﷺ said: «For one of you to take a rope, bring a bundle of firewood on his back and sell it — and Allah preserves his dignity by it — is better for him than begging from people, who may give to him or refuse him.»\n📚 al-Bukhari, 1471\n\nIf there is no good job right now — take the one there is, and keep looking for a better one.\n\nHonest work protects your dignity 🤍"
+     "caption": "🌆 Better than holding out your hand\n\nThe Prophet ﷺ said: «For one of you to take his rope, carry a bundle of firewood on his back and sell it — and Allah preserves his dignity by it — is better for him than asking people, who may give to him or refuse him.»\n📚 al-Bukhari, 1471\n\nIf there is no job you would like right now, do the one there is, and don't stop looking for a better one.\n\nHalal work preserves a person's dignity 🤍"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w3d4_hadith",
-     "caption": "⚖️ Where barakah disappears\n\nThe Prophet ﷺ said: «The buyer and the seller have the right to cancel the deal as long as they have not parted. If they are truthful and make everything clear, their deal will be blessed. If they conceal and lie, the blessing of their deal will be wiped out.»\n📚 al-Bukhari, 2079; Muslim, 1532\n\nAn extra percent gained through deception brings money but takes away barakah.\n\nHonesty in trade and at work is not a loss — it is an investment 🤍"
+     "caption": "⚖️ Where barakah disappears\n\nThe Prophet ﷺ said: «The seller and the buyer have the right to cancel the deal as long as they have not parted. If they speak the truth and make everything clear, their deal will be blessed. If they conceal and lie, the blessing of their deal will be wiped out.»\n📚 al-Bukhari, 2079; Muslim, 1532\n\nExtra profit gained through deception brings money but takes away barakah.\n\nHonesty in trade and at work is not a loss — it is an investment 🤍"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w3d4_night",
-     "title": "THE DUA OF MUSA",
+     "title": "DUA OF MUSA (AS)",
      "ar": "رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
      "tr": "Rabbi inni lima anzalta ilayya min khayrin faqir",
      "text": "My Lord, I am truly in need of whatever good You send down to me",
      "src": "Surah al-Qasas, 28:24",
-     "caption": "🌙 The dua of Musa (peace be upon him)\n\nMusa fled Egypt — with no home, no work, no money. He sat down in the shade and said these words. That same day Allah gave him work, shelter and a family.\n📚 Surah al-Qasas, 28:24–27\n\nIf you are out of work right now — say this dua. Good night 🤍"
+     "caption": "🌙 The dua of Musa (peace be upon him)\n\nWhen Musa fled Egypt, he had no home, no work and no money. He sat down in the shade and said these words. That very same day Allah gave him work, shelter and a family.\n📚 Surah al-Qasas, 28:24–27\n\nIf you are out of work right now, say this dua. Good night 🤍"
     }
    ]
   },
@@ -235,42 +235,42 @@
      "tr": "Allahumma inni aʿudhu bika min munkaratil-akhlaqi wal-aʿmali wal-ahwa'",
      "text": "O Allah, I seek refuge in You from bad character, bad deeds and base desires",
      "src": "al-Tirmidhi, 3591",
-     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ asked Allah for protection from bad character.\n\nHardship makes us harsh. Ask that today not a single word of yours hurts the people close to you 🤍"
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ used to seek refuge in Allah from bad character.\n\nHardship can make a person harsh. Ask Allah that today you say not a single word that hurts the people close to you 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w3d5_ayah",
-     "caption": "📖 Verse of the day\n\n«Let them pardon and overlook. Would you not like Allah to forgive you?»\n📚 Surah an-Nur, 24:22\n\nThis verse was revealed when Abu Bakr swore he would no longer help a relative who had slandered his daughter. On hearing the verse, Abu Bakr said: «Of course I want Allah to forgive me» — and he started helping him again.\n\nBy forgiving people, you open the door of forgiveness for yourself 🤍"
+     "caption": "📖 Verse of the day\n\n«Let them pardon and overlook. Would you not like Allah to forgive you?»\n📚 Surah an-Nur, 24:22\n\nThis verse was revealed when Abu Bakr (may Allah be pleased with him) swore he would no longer help a relative who had slandered his daughter. On hearing the verse, Abu Bakr said: «Of course I want Allah to forgive me» — and he began helping him again.\n\nWhen you forgive people, you open the door of forgiveness for yourself 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w3d5_rizq",
-     "caption": "💰 How to widen your provision\n\nThe Prophet ﷺ said: «Whoever wishes for his provision to be increased and his life to be extended, let him maintain the ties of kinship.»\n📚 al-Bukhari, 5986; Muslim, 2557\n\nWe look for money in new side jobs, but the Prophet ﷺ pointed to our relatives.\n\nToday, call a relative you haven't spoken to for a long time 📞"
+     "caption": "💰 How provision grows\n\nThe Prophet ﷺ said: «Whoever wishes for his provision to be expanded and his life to be extended, let him keep the ties of kinship.»\n📚 al-Bukhari, 5986; Muslim, 2557\n\nWe look for money in extra jobs, but the Prophet ﷺ pointed to our relatives.\n\nToday, call a relative you haven't spoken to for a long time 📞"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w3d5_evening",
-     "caption": "🌆 Who truly keeps the ties of kinship\n\nThe Prophet ﷺ said: «The one who keeps the ties of kinship is not the one who merely reciprocates. The one who keeps them is the one who restores them when they have been cut off from him.»\n📚 al-Bukhari, 5991\n\nIt is easy to be kind to those who are kind to you. The reward is for taking the first step towards those who don't take it 🤍"
+     "caption": "🌆 True keeping of kinship ties\n\nThe Prophet ﷺ said: «The one who keeps the ties of kinship is not the one who merely returns good for good. The one who truly keeps them is the one who restores them when his relatives have cut them off.»\n📚 al-Bukhari, 5991\n\nIt is easy to be good to those who are good to you. The reward lies in being the first to step towards those who never take the first step themselves 🤍"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w3d5_hadith",
-     "caption": "🤝 No more than three days\n\nThe Prophet ﷺ said: «It is not permissible for a Muslim to shun his brother for more than three days, so that when they meet, this one turns away and that one turns away. The better of the two is the one who greets first.»\n📚 al-Bukhari, 6077; Muslim, 2560\n\nWho are you not speaking to right now?\n\nMessage them today, even just «Assalamu alaykum». That is already a victory over yourself 🤍"
+     "caption": "🤝 No more than three days\n\nThe Prophet ﷺ said: «It is not permissible for a Muslim to shun his brother for more than three days, so that when they meet, one turns this way and the other turns that way. The better of the two is the one who greets first.»\n📚 al-Bukhari, 6077; Muslim, 2560\n\nWho are you not speaking to right now?\n\nToday, write to them — even if it is just «Assalamu alaykum». That is a victory over your own ego 🤍"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w3d5_night",
-     "title": "A HEART FREE OF RANCOUR",
+     "title": "A GRUDGE-FREE HEART",
      "ar": "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا",
      "tr": "Rabbanaghfir lana wa li-ikhwaninal-ladhina sabaquna bil-iman, wa la tajʿal fi qulubina ghillal-lilladhina amanu",
      "text": "Our Lord, forgive us and our brothers who preceded us in faith, and put not in our hearts any rancour towards those who have believed",
      "src": "Surah al-Hashr, 59:10",
-     "caption": "🌙 A pure heart before sleep\n\nWith this dua the Qur'an teaches us to pray for those who came before us and to ask for a heart free of rancour.\n\nLet go of grudges before you sleep — it makes sleeping easier, and living too. Good night 🤍"
+     "caption": "🌙 A pure heart before sleep\n\nThrough this dua the Qur'an teaches us to pray for those who came before us and to ask for a heart cleansed of grudges.\n\nBefore you sleep, let go of the hurt in your heart — then both sleep and life become lighter. Good night 🤍"
     }
    ]
   },
@@ -288,42 +288,42 @@
      "tr": "Raditu billahi Rabban, wa bi-Muhammadin Rasulan, wa bil-Islami dina",
      "text": "I am pleased with Allah as my Lord, with Muhammad as my Messenger and with Islam as my religion",
      "src": "Muslim, 386",
-     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ said: whoever says these words on hearing the adhan, his sins will be forgiven.\n📚 Muslim, 386\n\nBefore looking back on the year — remember the most important things you have: Allah, Islam and the Prophet ﷺ. Everything else will follow 🤍"
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ said: whoever says these words on hearing the adhan, his sins will be forgiven.\n📚 Muslim, 386\n\nBefore reviewing the year, remember your greatest wealth: Allah, Islam and the Prophet ﷺ. Everything else follows from them 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w3d6_ayah",
-     "caption": "📖 Verse of the day\n\n«By time! Indeed, mankind is in loss, except for those who have believed, done righteous deeds, urged one another to the truth and urged one another to patience.»\n📚 Surah al-‘Asr, 103:1–3\n\nImam ash-Shafi'i said: if Allah had sent down to people only this surah, it would have been enough for them.\n\nFaith, deeds, truth, patience — four things that save a year from loss 🤍"
+     "caption": "📖 Verse of the day\n\n«By time! Indeed, mankind is in loss, except for those who have believed, done righteous deeds, urged one another to the truth and urged one another to patience.»\n📚 Surah al-‘Asr, 103:1–3\n\nImam ash-Shafi'i said: even if Allah had sent down to people only this surah, it would have been enough for them.\n\nFaith, righteous deeds, truth and patience — four things that save a year from loss 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w3d6_four",
-     "caption": "❓ Four questions\n\nThe Prophet ﷺ said: «The feet of a servant will not move on the Day of Judgement until he is asked about four things: about his life — how he spent it; about his knowledge — what he did with it; about his wealth — where he earned it and how he spent it; and about his body — how he wore it out.»\n📚 al-Tirmidhi, 2417\n\nThe year is almost over. Try to answer these four questions honestly for yourself.\n\nBetter to ask yourself now than to hear the question then 🤍"
+     "caption": "❓ Four questions\n\nThe Prophet ﷺ said: «On the Day of Resurrection, the feet of a servant will not move until he is asked about four things: his life — what he spent it on; his knowledge — what he did with it; his wealth — where he earned it and what he spent it on; and his body — in what way he wore it out.»\n📚 al-Tirmidhi, 2417\n\nThe year is almost over. Try to answer these four questions honestly to yourself.\n\nBetter to ask yourself today than to be asked on that Day 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w3d6_evening",
-     "caption": "🌆 Five before five\n\nThe Prophet ﷺ said: «Take advantage of five before five: your youth before your old age, your health before your illness, your wealth before your poverty, your free time before you become busy, and your life before your death.»\n📚 al-Hakim, 7846\n\nEven if things are hard right now — you have some of these five.\n\nWhat will you do with it tomorrow? 🤍"
+     "caption": "🌆 Five before five\n\nThe Prophet ﷺ said: «Take advantage of five before five: your youth before your old age, your health before your illness, your wealth before your poverty, your free time before you become busy, and your life before your death.»\n📚 al-Hakim, 7846\n\nEven if things are hard right now, you have something from these five.\n\nHow will you use it tomorrow? 🤍"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w3d6_muhasaba",
-     "caption": "📓 Take account of yourself\n\nUmar (may Allah be pleased with him) used to say: «Take account of yourselves before you are taken to account, and weigh yourselves before you are weighed.»\n📚 al-Tirmidhi, after hadith 2459\n\nFive questions for this evening:\n✅ Which prayer did I miss most often?\n✅ Whom did I hurt without asking their forgiveness?\n✅ Whose debt have I still not repaid?\n✅ Which sin do I want to leave behind this year?\n✅ What one good deed will I start tomorrow?\n\nWrite down your answers. This is not for people — it is for you 🤍"
+     "caption": "📓 Hold yourself to account\n\nUmar (may Allah be pleased with him) used to say: «Hold yourselves to account before you are held to account, and weigh yourselves before you are weighed.»\n📚 al-Tirmidhi, after hadith 2459\n\nFive questions for tonight:\n✅ Which prayer did I miss most often?\n✅ Whom did I hurt without asking their forgiveness?\n✅ Whose loan have I still not repaid?\n✅ Which sin do I want to leave this very year?\n✅ Which one good deed will I start tomorrow?\n\nWrite down your answers. Not for people — for yourself 🤍"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w3d6_night",
-     "title": "KEEPING ALLAH’S BLESSINGS",
+     "title": "KEEPING BLESSINGS",
      "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ",
      "tr": "Allahumma inni aʿudhu bika min zawali niʿmatik, wa tahawwuli ʿafiyatik, wa fuja'ati niqmatik, wa jamiʿi sakhatik",
      "text": "O Allah, I seek refuge in You from the loss of Your blessing, from the change of the well-being You granted, from Your sudden punishment and from all Your displeasure",
      "src": "Muslim, 2739",
-     "caption": "🌙 Keeping what you have\n\nThis is a dua of the Prophet ﷺ — a request not to lose the blessings already given.\n\nWe often ask for something new and forget to ask to keep what we already have: faith, health, family, a roof over our heads. Good night 🤍"
+     "caption": "🌙 Preserving what you have\n\nThis is a dua of the Prophet ﷺ: asking not to lose the blessings already given.\n\nWe often ask for something new and forget to ask that the blessings we have — faith, health, family, the roof over our heads — be preserved. Good night 🤍"
     }
    ]
   },
@@ -339,44 +339,44 @@
      "title": "DUA OF GRATITUDE",
      "ar": "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَى وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ",
      "tr": "Rabbi awziʿni an ashkura niʿmatakal-lati anʿamta ʿalayya wa ʿala walidayya wa an aʿmala salihan tardah",
-     "text": "My Lord, inspire me to be grateful for Your favour which You have bestowed upon me and upon my parents, and to do righteous deeds that please You",
+     "text": "My Lord, inspire me to be grateful for the favour You have bestowed upon me and my parents, and to do righteous deeds that please You",
      "src": "Surah an-Naml, 27:19",
-     "caption": "☀️ Good morning!\n\nThis is the dua of Sulayman (peace be upon him). He had a kingdom like no one else ever had — and he asked for only one thing: the ability to be grateful.\n\nBegin the last day of the year with gratitude 🤍"
+     "caption": "☀️ Good morning!\n\nThis is the dua of Sulayman (peace be upon him). He was given a kingdom like no one else was given — and still he asked for one thing: the ability to be grateful.\n\nBegin the last day of the year with gratitude 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w3d7_ayah",
-     "caption": "📖 Verse of the day\n\n«If you are grateful, I will surely give you more.»\n📚 Surah Ibrahim, 14:7\n\nGratitude is not the final note when everything is fine. It is a key that opens something new.\n\nToday, write down three blessings of this year that you are grateful to Allah for 🤍"
+     "caption": "📖 Verse of the day\n\n«If you are grateful, I will surely give you more.»\n📚 Surah Ibrahim, 14:7\n\nGratitude is not the full stop you put when everything is fine. It is a key that opens new doors.\n\nToday, write down three blessings of this year for which you thank Allah 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w3d7_people",
-     "caption": "🙏 Thank people\n\nThe Prophet ﷺ said: «Whoever does not thank people does not thank Allah.»\n📚 Abu Dawud, 4811; al-Tirmidhi, 1954\n\nWho helped you through this hard year? Lent you money, supported you with a kind word, gave you a place to stay, covered for you at work?\n\nToday, write to at least three people: «Thank you, may Allah reward you with good» — «Jazak-Allahu khayran» 🤍"
+     "caption": "🙏 Show gratitude to people\n\nThe Prophet ﷺ said: «Whoever does not thank people does not thank Allah.»\n📚 Abu Dawud, 4811; al-Tirmidhi, 1954\n\nWho reached out a helping hand to you in this hard year? Lent you money, encouraged you with a kind word, gave you shelter, covered for you at work?\n\nToday, write to at least three people: «Thank you, may Allah reward you with good» — «Jazak-Allahu khayran» 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w3d7_evening",
-     "caption": "🌆 Think well of Allah\n\nThe Prophet ﷺ conveyed that Allah said: «I am as My servant thinks of Me, and I am with him when he remembers Me.»\n📚 al-Bukhari, 7405; Muslim, 2675\n\nHow do you expect next year to be — empty and heavy, or full of Allah's mercy?\n\nExpect good from Him. He is as you think of Him 🤍"
+     "caption": "🌆 Think well of Allah\n\nThe Prophet ﷺ conveyed that Allah said: «I am as My servant thinks of Me. When he remembers Me, I am with him.»\n📚 al-Bukhari, 7405; Muslim, 2675\n\nHow are you expecting next year — do you think it will be empty and heavy, or do you see it as full of Allah's mercy?\n\nExpect good from Him. He is as His servant thinks of Him 🤍"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w3d7_friday",
-     "caption": "🌙 Tonight is the night of Friday\n\nThe Prophet ﷺ said: «The best day on which the sun has risen is Friday. On it Adam was created, on it he was admitted into Paradise and on it he was expelled from it. And the Hour will not be established except on a Friday.»\n📚 Muslim, 854\n\nTonight many people are celebrating the New Year. But for a Muslim this night is special for a different reason — it is the night of Friday.\n\n✅ Surah al-Kahf\n✅ Plenty of salawat upon the Prophet ﷺ\n✅ Dua for yourself, your family and those who are going through hardship right now 🤲"
+     "caption": "🌙 Tonight is the eve of Friday\n\nThe Prophet ﷺ said: «The best day on which the sun has risen is Friday. On it Adam was created, on it he was admitted into Paradise and on it he was sent out of it. And the Hour will be established only on a Friday.»\n📚 Muslim, 854\n\nTonight many people will see in the New Year. But for a Muslim this night is precious for a different reason — it is the eve of Friday.\n\n✅ Surah al-Kahf\n✅ Plenty of salawat upon the Prophet ﷺ\n✅ Dua for yourself, your family and those who are struggling right now 🤲"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w3d7_night",
-     "title": "THE BEST OF BOTH WORLDS",
+     "title": "GOOD IN BOTH WORLDS",
      "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
      "tr": "Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina ʿadhaban-nar",
      "text": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire",
      "src": "Surah al-Baqarah, 2:201",
-     "caption": "🌙 The Prophet's ﷺ most frequent dua\n\nAnas (may Allah be pleased with him) said that the Prophet ﷺ most often supplicated with exactly these words.\n📚 al-Bukhari, 6389\n\nAll the good of this world and the eternal one — in one short request. Let it be your last of this year. Good night 🤍"
+     "caption": "🌙 The dua the Prophet ﷺ made most often\n\nAnas (may Allah be pleased with him) used to say: the Prophet ﷺ most often made dua with exactly these words.\n📚 al-Bukhari, 6389\n\nAll the good of this world and the Hereafter — in one short plea. Let it be your last dua of this year. Good night 🤍"
     }
    ]
   }
