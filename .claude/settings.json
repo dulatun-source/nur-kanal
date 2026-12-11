@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git pull -q --ff-only origin main)",
+      "Bash(python3 post.py:*)",
+      "Bash(python3 post_audio.py:*)",
+      "Bash(python3 post_video.py:*)"
+    ]
+  }
+}
