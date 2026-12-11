@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Закреплённый пост-оглавление «Найдите нужную дуа».
+В оглавление попадают только хэштеги, у которых в канале УЖЕ есть хотя бы один пост
+(начиная с katalog.json → since, когда посты начали выходить с хэштегами).
+Запуск: python3 katalog.py [--dry]  — после каждой публикации его вызывает autopost.py."""
+import datetime, json, os, sys
+from zoneinfo import ZoneInfo
+ROOT = os.path.dirname(os.path.abspath(__file__))
+sys.argv = [sys.argv[0]] + [a for a in sys.argv[1:]]
+DRY = '--dry' in sys.argv
+import post, autopost
+T = json.load(open(os.path.join(ROOT, 'content', 'tags.json')))
+K = json.load(open(os.path.join(ROOT, 'content', 'katalog.json')))
+V = T['vocab']
+LAB={
+'muammo':('🆘',{'uz':'Muammoga — duo','ru':'Дуа от беды','kz':'Қиындыққа — дұға','qq':'Qıyınshılıqqa — duwa','tj':'Дуо барои мушкил','en':'A dua for your problem'}),
+'qarz':('💰',{'uz':'Qarz qiynasa','ru':'Если мучает долг','kz':'Қарыз қинаса','qq':'Qarız qıynasa','tj':'Агар қарз азоб диҳад','en':'When debt weighs on you'}),
+'rizq':('🍞',{'uz':'Rizq va baraka','ru':'Достаток и баракат','kz':'Ризық пен береке','qq':'Rizıq hám bereket','tj':'Ризқ ва баракат','en':'Provision and barakah'}),
+'ish':('💼',{'uz':'Ish va mehnat','ru':'Работа и труд','kz':'Жұмыс пен еңбек','qq':'Jumıs hám miynet','tj':'Кор ва меҳнат','en':'Work'}),
+'xavotir':('😟',{'uz':'Xavotir va qoʻrquv','ru':'Тревога и страх','kz':'Уайым мен қорқыныш','qq':'Qáwip hám qorqınısh','tj':'Ташвиш ва тарс','en':'Anxiety and fear'}),
+'gam':('😔',{'uz':'Gʻam va tushkunlik','ru':'Грусть и уныние','kz':'Қайғы мен мұң','qq':'Qayǵı hám muń','tj':'Ғаму андӯҳ','en':'Sadness and grief'}),
+'kasallik':('🤒',{'uz':'Kasallikda — shifo soʻrash','ru':'Болезнь — просьба об исцелении','kz':'Ауырғанда — шипа сұрау','qq':'Awırǵanda — shıpa soraw','tj':'Дар беморӣ — талаби шифо','en':'Illness — asking for healing'}),
+'oila':('🏡',{'uz':'Oila tinchligi','ru':'Мир в семье','kz':'Отбасы тыныштығы','qq':'Shańaraq tınıshlıǵı','tj':'Оромии оила','en':'Peace in the family'}),
+'farzand':('👶',{'uz':'Farzandlar','ru':'Дети','kz':'Балалар','qq':'Perzentler','tj':'Фарзандон','en':'Children'}),
+'uyqu':('🌙',{'uz':'Uyqu oldidan','ru':'Перед сном','kz':'Ұйқы алдында','qq':'Uyqı aldında','tj':'Пеш аз хоб','en':'Before sleep'}),
+'himoya':('🛡',{'uz':'Himoya','ru':'Защита','kz':'Қорғаныс','qq':'Qorǵanıw','tj':'Ҳимоя','en':'Protection'}),
+'tavba':('🤲',{'uz':'Tavba','ru':'Покаяние','kz':'Тәубе','qq':'Tawba','tj':'Тавба','en':'Repentance'}),
+'istigfor':('🕊',{'uz':'Istigʻfor','ru':'Истигфар','kz':'Истиғфар','qq':'Istiǵfar','tj':'Истиғфор','en':'Istighfar'}),
+'sabr':('⏳',{'uz':'Sabr','ru':'Терпение','kz':'Сабыр','qq':'Sabır','tj':'Сабр','en':'Patience'}),
+'shukr':('🌿',{'uz':'Shukr','ru':'Благодарность','kz':'Шүкір','qq':'Shúkir','tj':'Шукр','en':'Gratitude'}),
+'qalb':('❤️',{'uz':'Qalb xotirjamligi','ru':'Покой сердца','kz':'Жүрек тыныштығы','qq':'Júrek tınıshlıǵı','tj':'Оромии дил','en':'Peace of heart'}),
+'odob':('🌸',{'uz':'Odob va xulq','ru':'Нрав и поведение','kz':'Әдеп пен мінез','qq':'Ádep hám minez','tj':'Одоб ва ахлоқ','en':'Good character'}),
+'safar':('✈️',{'uz':'Safar','ru':'В дороге','kz':'Сапарда','qq':'Saparda','tj':'Дар сафар','en':'Travel'}),
+'ilm':('📚',{'uz':'Ilm va imtihon','ru':'Знание и экзамены','kz':'Білім мен емтихан','qq':'Bilim hám imtixan','tj':'Илм ва имтиҳон','en':'Knowledge and exams'}),
+'oxirat':('🌌',{'uz':'Oxirat','ru':'Ахират','kz':'Ақырет','qq':'Aqıret','tj':'Охират','en':'The Hereafter'}),
+'roza':('🌙',{'uz':'Roʻza','ru':'Пост','kz':'Ораза','qq':'Oraza','tj':'Рӯза','en':'Fasting'}),
+'salovot':('🌹',{'uz':'Salovot','ru':'Салават','kz':'Салауат','qq':'Salawat','tj':'Салавот','en':'Salawat'}),
+'tong':('☀️',{'uz':'Tonggi zikrlar','ru':'Утренние зикры','kz':'Таңғы зікірлер','qq':'Tańǵı zikirler','tj':'Зикрҳои субҳ','en':'Morning adhkar'}),
+'kech':('🌆',{'uz':'Kechki zikrlar','ru':'Вечерние зикры','kz':'Кешкі зікірлер','qq':'Keshki zikirler','tj':'Зикрҳои шом','en':'Evening adhkar'}),
+'juma':('🕌',{'uz':'Juma','ru':'Пятница','kz':'Жұма','qq':'Juma','tj':'Ҷумъа','en':'Jumuah'}),
+'oyat':('📖',{'uz':'Kun oyati','ru':'Аят дня','kz':'Күн аяты','qq':'Kún ayatı','tj':'Ояти рӯз','en':'Ayah of the day'}),
+'duokuchi':('💫',{'uz':'Duo kuchi haqida','ru':'О силе дуа','kz':'Дұға күші туралы','qq':'Duwa kúshi haqqında','tj':'Дар бораи қуввати дуо','en':'The power of dua'}),
+'qissa':('📜',{'uz':'Qissalar','ru':'Истории','kz':'Хикаялар','qq':'Qıssalar','tj':'Қиссаҳо','en':'Stories'}),
+}
+PROB=['qarz','rizq','ish','xavotir','gam','kasallik','oila','farzand','uyqu','himoya','tavba','istigfor','sabr','shukr','qalb','odob','safar','ilm','oxirat','roza','salovot']
+TYPE=['muammo','tong','kech','juma','oyat','duokuchi','qissa']
+HEAD={'uz':('📌 Kerakli duoni toping','Muammongizga mos tegni bosing — kanaldagi shu mavzudagi barcha duolar chiqadi:','Rukunlar:','Har kuni yangi duolar qoʻshilib boradi. Kanalni doʻstlaringizga ham ulashing 🤍'),
+'ru':('📌 Найдите нужную дуа','Нажмите на хэштег своей проблемы — появятся все дуа канала на эту тему:','Рубрики:','Каждый день добавляются новые дуа. Поделитесь каналом с близкими 🤍'),
+'kz':('📌 Қажетті дұғаны табыңыз','Мәселеңізге сай хэштегті басыңыз — арнадағы осы тақырыптағы барлық дұғалар шығады:','Айдарлар:','Күн сайын жаңа дұғалар қосылып отырады. Арнаны жақындарыңызбен бөлісіңіз 🤍'),
+'qq':('📌 Kerekli duwanı tabıń','Máselenizge sáykes heshtegti basıń — kanaldaǵı usı temadaǵı barlıq duwalar shıǵadı:','Rubrikalar:','Hár kúni jańa duwalar qosılıp baradı. Kanaldı jaqınlarıńız benen bólisiń 🤍'),
+'tj':('📌 Дуои лозимаро ёбед','Ба ҳэштеги мушкили худ пахш кунед — ҳамаи дуоҳои канал дар ин мавзӯъ пайдо мешаванд:','Рубрикаҳо:','Ҳар рӯз дуоҳои нав илова мешаванд. Каналро бо наздиконатон мубодила кунед 🤍'),
+'en':('📌 Find the dua you need','Tap the hashtag of your situation — all of the channel’s duas on that topic will appear:','Sections:','New duas are added every day. Share the channel with your loved ones 🤍')}
+EMPTY = {'uz': 'Duolar shu yerda mavzular boʻyicha yigʻilib boradi: har bir yangi mavzu chiqishi bilan bu roʻyxat toʻlib boradi 🤍',
+ 'ru': 'Здесь дуа собираются по темам: с каждым новым постом этот список пополняется 🤍',
+ 'kz': 'Мұнда дұғалар тақырып бойынша жиналып отырады: әр жаңа жазбамен бұл тізім толығып отырады 🤍',
+ 'qq': 'Bul jerde duwalar temalar boyınsha jıynalıp baradı: hár jańa jazba menen bul dizim tolıp baradı 🤍',
+ 'tj': 'Дар ин ҷо дуоҳо аз рӯи мавзӯъ ҷамъ мешаванд: бо ҳар паёми нав ин рӯйхат пур мешавад 🤍',
+ 'en': 'Duas are gathered here by topic: this list grows with every new post 🤍'}
+
+
+def published_keys(lang, now):
+    """Ключи тем у постов, которые уже вышли в канале с хэштегами."""
+    tz = ZoneInfo(post.CFG['channels'][lang].get('timezone', post.CFG['timezone']))
+    since = datetime.datetime.fromisoformat(K['since'])
+    videos = json.load(open(os.path.join(ROOT, 'video', 'schedule.json')))
+    keys, day = set(), since.astimezone(tz).date()
+    while day <= now.astimezone(tz).date():
+        d = day.isoformat()
+        times = [(t, None) for t in autopost.SLOTS] + [(autopost.AUDIO, 'audio')] + \
+                [(v['time'], 'video_' + v['name']) for v in videos if v['date'] == d]
+        for t, kind in times:
+            inst = datetime.datetime.fromisoformat(f'{d}T{t}').replace(tzinfo=tz)
+            if not (since <= inst <= now):
+                continue
+            if kind == 'audio':
+                pid = 'audio_' + str(day.weekday())
+            elif kind:
+                pid = kind
+            else:
+                p = post.find(lang, d, t)
+                pid = p and p['id']
+            keys.update(T['posts'].get(pid, []))
+        day += datetime.timedelta(days=1)
+    return keys
+
+
+def build(lang, used):
+    h = HEAD[lang]
+    a = [f"{LAB[k][0]} {LAB[k][1][lang]} — #{V[k][lang]}" for k in PROB if k in used]
+    b = [f"{LAB[k][0]} {LAB[k][1][lang]} — #{V[k][lang]}" for k in TYPE if k in used]
+    if not a and not b:
+        return f"{h[0]}\n\n{EMPTY[lang]}"
+    s = f"{h[0]}\n\n{h[1]}"
+    if a: s += "\n\n" + "\n".join(a)
+    if b: s += f"\n\n{h[2]}\n" + "\n".join(b)
+    return s + f"\n\n{h[3]}"
+
+
+def main():
+    now = datetime.datetime.now(datetime.timezone.utc)
+    for lang, mid in K['message_id'].items():
+        text = build(lang, published_keys(lang, now))
+        if DRY:
+            print(lang, len(text), text.count('#'), 'тегов'); continue
+        try:
+            r = post.api('editMessageText', {'chat_id': post.CFG['channels'][lang]['chat_id'], 'message_id': mid, 'text': text})
+            print(lang, 'оглавление обновлено' if r.get('ok') else r.get('description'))
+        except Exception as e:  # «message is not modified» и т. п. — не ошибка
+            print(lang, 'оглавление без изменений', str(e)[:60])
+
+
+if __name__ == '__main__':
+    main()
