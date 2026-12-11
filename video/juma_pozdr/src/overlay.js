@@ -5,6 +5,8 @@ const T = {
   kz: ['Жума', 'мүбәрак болсын!', '@nur_dua_kz'],
   qq: ['Juma', 'mubárek bolsın!', '@nur_dua_qq'],
   uz: ['Juma', 'muborak boʻlsin!', '@nur_dua_uz'],
+  tj: ['Ҷумъа', 'муборак бод!', '@nur_dua_tj'],
+  en: ['Jumu‘ah', 'Mubarak!', '@nur_dua_en'],
 };
 (async () => {
   const b = await chromium.launch();
