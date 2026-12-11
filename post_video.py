@@ -36,12 +36,22 @@ def send_video(chat, caption, path):
     except urllib.error.HTTPError as e:
         return json.load(e)
 
+def tz_skip(lang):
+    """Канал со своим часовым поясом публикуется только задачами с тем же --tz=..."""
+    want = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--tz=')), CFG['timezone'])
+    own = CFG['channels'][lang].get('timezone', CFG['timezone'])
+    if own != want:
+        print(lang, f'пропуск: у канала своё время ({own}), он публикуется отдельной задачей')
+        return True
+    return False
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     dry = '--dry' in sys.argv
     folder, name, langs = args[0], args[1], (args[2:] or ['ru', 'kz', 'qq', 'uz'])
     caps = json.load(open(os.path.join(ROOT, folder, 'captions.json')))
     for lang in langs:
+        if tz_skip(lang): continue
         path = os.path.join(ROOT, folder, f'{name}_{lang}.mp4')
         chat = CFG['channels'][lang]['chat_id']
         if not os.path.exists(path) or lang not in caps:

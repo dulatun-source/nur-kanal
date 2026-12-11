@@ -42,11 +42,21 @@ def find(lang, date, slot):
     if lang in rem:
         return {'slot': slot, 'type': 'text', 'id': 'rem_' + rem_slot.replace(':', ''), 'caption': rem[lang]}
 
+def tz_skip(lang):
+    """Канал со своим часовым поясом публикуется только задачами с тем же --tz=..."""
+    want = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--tz=')), CFG['timezone'])
+    own = CFG['channels'][lang].get('timezone', CFG['timezone'])
+    if own != want:
+        print(lang, f'пропуск: у канала своё время ({own}), он публикуется отдельной задачей')
+        return True
+    return False
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     dry = '--dry' in sys.argv
     date, slot, langs = args[0], args[1], (args[2:] or ['ru', 'kz', 'qq', 'uz'])
     for lang in langs:
+        if tz_skip(lang): continue
         p = find(lang, date, slot)
         if not p:
             print(f'{lang}: нет поста на {date} {slot}'); continue
