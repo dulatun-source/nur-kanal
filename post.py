@@ -55,6 +55,7 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     dry = '--dry' in sys.argv
     date, slot, langs = args[0], args[1], (args[2:] or ['ru', 'kz', 'qq', 'uz'])
+    follow = []
     for lang in langs:
         if tz_skip(lang): continue
         p = find(lang, date, slot)
@@ -68,14 +69,24 @@ def main():
             if dry: print(lang, 'ФОТО', img, len(p['caption'])); continue
             r = api('sendPhoto', {'chat_id': chat, 'caption': p['caption']}, img[0])
         else:
-            if dry: print(lang, 'ТЕКСТ', len(p['caption']), '+', [len(m) for m in p.get('more', [])]); continue
+            if dry:
+                print(lang, 'ТЕКСТ', len(p['caption']))
+                if p.get('more'): follow.append((lang, chat, p['more']))
+                continue
             r = api('sendMessage', {'chat_id': chat, 'text': p['caption']})
         print(lang, 'OK' if r.get('ok') else r)
-        # Длинные тексты (суры, аяты, зикры) уходят отдельными сообщениями сразу после поста
-        for i, m in enumerate(p.get('more', []), 1):
-            time.sleep(1)
-            r = api('sendMessage', {'chat_id': chat, 'text': m})
-            print(lang, f'+{i}', 'OK' if r.get('ok') else r)
+        if p.get('more'): follow.append((lang, chat, p['more']))
+    # Длинные тексты (суры, аяты, зикры) — отдельными сообщениями, не разом, а с паузой
+    # FOLLOWUP_GAP секунд между ними (по умолчанию 4 минуты); все языки идут одновременно.
+    gap = int(os.environ.get('FOLLOWUP_GAP', '240'))
+    for i in range(max((len(m) for _, _, m in follow), default=0)):
+        if dry:
+            print(f'+{i+1} через {gap*(i+1)//60} мин:', [(l, len(m[i])) for l, _, m in follow if i < len(m)]); continue
+        time.sleep(gap)
+        for lang, chat, more in follow:
+            if i < len(more):
+                r = api('sendMessage', {'chat_id': chat, 'text': more[i]})
+                print(lang, f'+{i+1}', 'OK' if r.get('ok') else r, flush=True)
 
 if __name__ == '__main__':
     main()
