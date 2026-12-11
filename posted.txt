@@ -3,3 +3,5 @@ Asia/Tashkent 2026-12-11 18:00
 Etc/GMT+2 2026-12-11 11:00
 Asia/Tashkent 2026-12-11 19:00
 Etc/GMT+2 2026-12-11 12:30
+Asia/Tashkent 2026-12-11 20:00
+Etc/GMT+2 2026-12-11 13:00
