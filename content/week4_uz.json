@@ -1,0 +1,396 @@
+{
+ "week": "2027-01-01 — 2027-01-07 · Mavzu: duo kuchi (duo — ibodat, ijobat paytlari, muammoga — duo, qoʻrquv va tavakkul)",
+ "slots": [
+  "06:30",
+  "09:00",
+  "13:00",
+  "16:30",
+  "20:00",
+  "22:30"
+ ],
+ "days": [
+  {
+   "date": "2027-01-01",
+   "weekday": "Juma",
+   "theme": "Duo — ibodatning oʻzi",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d1_morning",
+     "title": "QABUL DUOSI",
+     "ar": "رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ",
+     "tr": "Robbana taqabbal minna, innaka Antas-Samiʼul-ʼAlim",
+     "text": "Robbimiz, bizdan qabul et. Albatta, Sen eshituvchi, biluvchisan",
+     "src": "«Baqara» surasi, 2:127",
+     "caption": "☀️ Xayrli tong!\n\nIbrohim va Ismoil (alayhimassalom) Kaʼbaning poydevorini koʻtarar ekanlar, shu soʻzlarni aytdilar. Dunyodagi eng ulugʻ binoni qurayotgan boʻlsalar ham, faxrlanmadilar — faqat qabul boʻlishini soʻradilar.\n\nBugun koʻpchilik yangi yil hisobini boshlaydi. Musulmonning vaqti esa varaqlar bilan emas, amallar bilan oʻlchanadi. Eng muhimi — qancha qilganimiz emas, qabul boʻlgani 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d1_ayah",
+     "caption": "📖 Kun oyati\n\n«Ayting: „Agar duolaringiz boʻlmaganida, Robbim sizlarga parvo ham qilmas edi…“»\n📚 «Furqon» surasi, 25:77\n\nBandaning Alloh huzuridagi qadri — Unga yuzlanishida, Undan soʻrashida.\n\nSoʻrashdan uyalmang. Undan soʻramay qoʻyishdan qoʻrqing 🤍"
+    },
+    {
+     "slot": "11:00",
+     "type": "text",
+     "id": "w4d1_jumua",
+     "caption": "🕌 Juma muborak!\n\nPaygʻambarimiz ﷺ aytdilar: «Kim juma kuni gʻusl qilsa, imkon qadar poklansa, yogʻ surtsa yoki uyidagi xushboʻylikdan sepsa, soʻng masjidga chiqib, ikki kishining orasini ajratmasa, keyin unga yozilgancha namoz oʻqisa va imom xutba qilganda jim tursa, shu juma bilan keyingi juma orasidagi gunohlari kechiriladi».\n📚 Buxoriy, 883\n\nBugun:\n✅ Gʻusl va xushboʻylik\n✅ Masjidda odamlarning ustidan oshib oʻtmaslik\n✅ Xutbani telefonsiz, jim tinglash\n✅ Kun oxirida — duo. Koʻnglingizdagi muammoni Allohga ayting 🤲"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d1_evening",
+     "caption": "🌆 Duo — ibodatning oʻzi\n\nPaygʻambarimiz ﷺ aytdilar: «Duo — ibodatdir». Soʻng ushbu oyatni oʻqidilar: «Robbingiz dedi: „Menga duo qilingiz, sizlarga ijobat qilurman. Albatta, Menga ibodat qilishdan kibr qiladiganlar xor boʻlgan hollarida jahannamga kirurlar“».\n📚 Abu Dovud, 1479; Termiziy, 2969; «Gʻofir» surasi, 40:60\n\nDuo faqat boshga ish tushgandagina qilinadigan narsa emas. Har safar qoʻl koʻtarganingizda «Men ojizman, Sen qodirsan», deb ibodat qilasiz.\n\nShu haftadan kanalda yangi rubrika: «🆘 Muammoga — duo». Har birida — hayotiy bir muammo va unga oid sahih duo 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d1_story",
+     "caption": "🌙 Shoshilgan duo\n\nPaygʻambarimiz ﷺ bir kishining namozda duo qilayotganini eshitdilar. U Allohga hamd aytmadi, Paygʻambarga ﷺ salavot ham aytmadi. Shunda u zot: «Bu kishi shoshildi», dedilar. Soʻng uni chaqirib dedilar: «Sizlardan biringiz duo qilsa, avval Robbiga hamd va sano aytsin, soʻng Paygʻambarga salavot aytsin, keyin xohlaganini soʻrasin».\n📚 Abu Dovud, 1481; Termiziy, 3477\n\nDuo tartibi:\n1️⃣ Allohga hamd va sano\n2️⃣ Paygʻambarimizga ﷺ salavot\n3️⃣ Soʻng — hojatingiz\n\nBugun juma kuni. Salavotni koʻpaytiring va duoingizni shu tartibda qiling 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d1_night",
+     "title": "TOʻRT NARSADAN PANOH",
+     "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ وَمِنْ قَلْبٍ لَا يَخْشَعُ وَمِنْ نَفْسٍ لَا تَشْبَعُ وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا",
+     "tr": "Allohumma inniy aʼuzu bika min ʼilmin la yanfaʼ, va min qolbin la yaxshaʼ, va min nafsin la tashbaʼ, va min daʼvatin la yustajabu laha",
+     "text": "Allohim, foydasiz ilmdan, xushuʼsiz qalbdan, toʻymas nafsdan va ijobat qilinmaydigan duodan Sendan panoh tilayman",
+     "src": "Muslim, 2722",
+     "caption": "🌙 Ijobatsiz duodan panoh\n\nZayd ibn Arqam (roziyallohu anhu) rivoyat qiladi: Paygʻambarimiz ﷺ shu duoni oʻqir edilar.\n📚 Muslim, 2722\n\nEʼtibor bering: u zot ﷺ hatto qabul boʻlmaydigan duodan ham panoh soʻradilar. Duoning ijobat boʻlishi ham Allohning neʼmati. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Shanba",
+   "theme": "Xotirjam tun",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d2_morning",
+     "title": "TOʻRT KALIMA",
+     "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
+     "tr": "Subhanallohi va bihamdihi ʼadada xolqihi va rizo nafsihi va zinata ʼarshihi va midada kalimatih",
+     "text": "Allohni maxluqotlari sonicha, Oʻzi rozi boʻlgancha, Arshi vaznicha va soʻzlari siyohicha hamd bilan poklayman",
+     "src": "Muslim, 2726",
+     "caption": "☀️ Xayrli tong!\n\nPaygʻambarimiz ﷺ bir kuni erta tongda Juvayriya (roziyallohu anho)ning oldidan chiqdilar. U bomdoddan soʻng joynamozida zikr qilib oʻtirgan edi. Choshgohda qaytganlarida ham u oʻsha holda edi. U zot dedilar: «Sendan keyin toʻrt kalimani uch marta aytdim. Agar ular sen ertalabdan beri aytganlaring bilan tortilsa, ulardan ogʻir keladi».\n\nVaqtingiz oz boʻlsa ham, zikrsiz qolmang. Ertalab — uch marta 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d2_ayah",
+     "caption": "📖 Kun oyati\n\n«Kechasi va kunduzi uxlashingiz hamda Uning fazlidan (rizq) izlashingiz ham Uning oyatlaridandir. Albatta, bunda eshitadigan qavm uchun oyatlar bor».\n📚 «Rum» surasi, 30:23\n\nUyqu — oddiy narsa emas, Allohning oyati. Uning qadrini uyqusi qochgan odam yaxshi biladi.\n\nTunlari bezovta boʻlayotganlar uchun bugun 16:30 da foydali post bor 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w4d2_dream",
+     "caption": "🌘 Yomon tush koʻrsangiz\n\nPaygʻambarimiz ﷺ aytdilar: «Yaxshi tush Allohdan, yomon tush shaytondandir. Kim yoqtirmagan narsasini koʻrsa, chap tomoniga uch marta yengil tuflasin va uning yomonligidan Allohga panoh tilasin — shunda u unga zarar bermaydi».\n📚 Muslim, 2261, 2262\n\nNima qilish kerak:\n✅ Chap tomonga uch marta yengil tuflash\n✅ «Aʼuzu billahi minash-shaytonir-rojim» — uch marta\n✅ Yotgan yonboshni oʻzgartirish\n✅ Tushni hech kimga aytmaslik\n\nTush taʼbirchilariga yugurish, tushdan qoʻrqib yurish shart emas. Paygʻambarimiz ﷺ: «U sizga zarar bermaydi», dedilar 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d2_problem",
+     "caption": "🆘 Muammoga — duo\n\nMuammo: tunda qoʻrqib uygʻonasiz, yuragingiz gursillab uradi, vahima bosib qayta uxlay olmaysiz.\n\nPaygʻambarimiz ﷺ aytdilar: «Sizlardan biringiz uyqusida qoʻrqib ketsa, „Aʼuzu bikalimatillahit-tammati min gʻazobihi va ʼiqobihi va sharri ʼibadih, va min hamazatish-shayatini va an yahzurun“, desin — u unga zarar bermaydi».\n📚 Abu Dovud, 3893; Termiziy, 3528\n\nQachon va qanday:\n✅ Qoʻrqib uygʻonganda — darhol, shoshilmay\n✅ Qayta yotishdan oldin — yana bir bor\n✅ Uyquga ketguncha qalbingizda zikrni davom ettiring\n\nVahima tez-tez takrorlansa, shifokorga ham uchrang. Duo davolanishni inkor etmaydi 🤍\n\nDuoning toʻliq matni 👇",
+     "more": [
+      "🤲 Tungi qoʻrquvdan panoh\n\nأَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ غَضَبِهِ وَعِقَابِهِ وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ\n\nAʼuzu bikalimatillahit-tammati min gʻazobihi va ʼiqobihi va sharri ʼibadih, va min hamazatish-shayatini va an yahzurun\n\n«Allohning mukammal kalimalari bilan Uning gʻazabidan, jazosidan, bandalarining yomonligidan, shaytonlarning vasvasalaridan va ularning huzurimga kelishidan panoh tilayman»\n📚 Abu Dovud, 3893; Termiziy, 3528"
+     ]
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d2_hadith",
+     "caption": "🌌 Tunda uygʻonib ketsangiz\n\nPaygʻambarimiz ﷺ aytdilar: «Kim kechasi uygʻonib: „La ilaha illallohu vahdahu la sharika lah, lahul-mulku va lahul-hamd, va huva ʼala kulli shayʼin qodir. Alhamdu lillah, va subhanalloh, va la ilaha illalloh, vallohu akbar, va la havla va la quvvata illa billah“, desa, soʻng „Allohummagʻfir liy“ desa yoki duo qilsa — ijobat qilinadi. Agar tahorat qilib namoz oʻqisa, namozi qabul qilinadi».\n📚 Buxoriy, 1154\n\nUyqungiz qochib, qoʻlingiz telefonga choʻzildimi? Uning oʻrniga shu zikrni ayting va koʻnglingizdagi hojatni soʻrang.\n\nUyqusiz tun ijobat fursatiga aylanishi mumkin 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d2_night",
+     "title": "AFV DUOSI",
+     "ar": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+     "tr": "Allohumma innaka ʼAfuvvun tuhibbul-ʼafva faʼfu ʼanniy",
+     "text": "Allohim, albatta, Sen afv etuvchisan, afv etishni yaxshi koʻrasan, meni afv et",
+     "src": "Termiziy, 3513; Ibn Moja, 3850",
+     "caption": "🌙 Oisha (roziyallohu anho): «Ey Allohning Rasuli, agar Qadr kechasi ekanini bilsam, nima deyin?» deb soʻradi. U zot ﷺ shu duoni oʻrgatdilar.\n📚 Termiziy, 3513\n\nKun davomidagi xato va kamchiliklarni koʻnglingizda koʻtarib yurmang. Allohga topshiring va xotirjam uxlang. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Yakshanba",
+   "theme": "Sabr bilan qilingan duo",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d3_morning",
+     "title": "JANNAT DUOSI",
+     "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ",
+     "tr": "Allohumma inniy asʼalukal-jannata va aʼuzu bika minan-nar",
+     "text": "Allohim, Sendan jannatni soʻrayman va doʻzaxdan Sendan panoh tilayman",
+     "src": "Abu Dovud, 792",
+     "caption": "☀️ Xayrli tong!\n\nPaygʻambarimiz ﷺ bir kishidan: «Namozda nima deysan?» deb soʻradilar. U: «Tashahhudni oʻqiyman, soʻng: „Allohim, Sendan jannatni soʻrayman va doʻzaxdan panoh tilayman“, deyman. Sizning va Muozning uzun duolaringizni yaxshi bilmayman», dedi. U zot: «Biz ham shu atrofida duo qilamiz», dedilar.\n📚 Abu Dovud, 792\n\nChiroyli soʻzlarni bilmasangiz ham, duodan tortinmang. Alloh samimiyatga qaraydi 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d3_ayah",
+     "caption": "📖 Kun oyati\n\n«…Albatta, ular yaxshiliklarga shoshilar, Bizga umid va qoʻrquv bilan duo qilar va Bizga xushuʼ qiluvchi edilar».\n📚 «Anbiyo» surasi, 21:90\n\nBu oyat Zakariyo alayhissalom va uning oilasi haqida. Alloh ularga keksalik chogʻida farzand berdi va sababini aytdi: ular yaxshilikka shoshilar, umid va qoʻrquv bilan duo qilar edilar.\n\nDuoingizda umid ham, qoʻrquv ham boʻlsin 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w4d3_three",
+     "caption": "🎁 Hech bir duo bekor ketmaydi\n\nPaygʻambarimiz ﷺ aytdilar: «Gunoh yoki qarindoshlik aloqasini uzish boʻlmagan duo qilgan har bir musulmonga Alloh uch narsadan birini beradi: yo duosini tezda ijobat qiladi, yo uni oxiratda unga zaxira qilib qoʻyadi, yo undan shunga teng yomonlikni qaytaradi». Sahobalar: «Unday boʻlsa, koʻpaytiramiz», deyishdi. U zot: «Alloh (berishda) yanada koʻproqdir», dedilar.\n📚 Ahmad, 11133\n\nSoʻragan narsangiz hali kelmadimi? Balki u sizdan bir ofatni qaytargandir yoki oxirat uchun asrab qoʻyilgandir.\n\nSoʻrashda davom eting 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d3_evening",
+     "caption": "🌆 Shoshilmang\n\nPaygʻambarimiz ﷺ aytdilar: «Sizlardan har biringizning duosi, toki shoshilmas ekan, ijobat qilinadi: „Duo qildim, ammo ijobat boʻlmadi“, demas ekan».\n📚 Buxoriy, 6340; Muslim, 2735\n\nMuslimning rivoyatida shoshilish shunday izohlangan: «Duo qildim, duo qildim, ijobat boʻlganini koʻrmadim», deb charchab, duoni tark etish.\n\nZakariyo alayhissalom farzand soʻrab qariguncha duo qildi. Yaʼqub alayhissalom yillar davomida umidini uzmadi.\n\nTashlab qoʻygan duoingizni bugun qayta boshlang 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d3_power",
+     "caption": "💫 Duo kuchi\n\nAyyub alayhissalomning sinovi\n\nAlloh Ayyub alayhissalomga mol-mulk, oila va sogʻliq bergan edi. Soʻng uni ogʻir sinovga soldi: mufassirlar aytishicha, u molidan va farzandlaridan ayrildi, oʻzi esa uzoq yillar dardga chalinib yotdi. U sabr qildi, nolimadi.\n\nNihoyat Robbiga nido qildi: «Menga zarar yetdi. Sen esa rahm qiluvchilarning eng rahmlisisan».\n\nU shikoyat ham, talab ham qilmadi — holini aytib, Allohning rahmatini esladi. Javob keldi: «Bas, Biz uning duosini ijobat qildik, undagi zararni ketkazdik va unga ahlini hamda ular bilan birga yana shunchasini berdik — Oʻz huzurimizdan rahmat va ibodat qiluvchilar uchun eslatma sifatida».\n📚 «Anbiyo» surasi, 21:83–84\n\nAlloh unga yerni tepishni buyurdi — salqin suv chiqdi, u yuvinib, shifo topdi. Alloh u haqda: «Biz uni sabrli topdik. U naqadar yaxshi banda! Albatta, u Allohga qaytuvchi edi», dedi.\n📚 «Sod» surasi, 38:42–44\n\nSinov qancha choʻzilmasin, duo eshigi yopilmaydi 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d3_night",
+     "title": "AYYUB (A.S.) DUOSI",
+     "ar": "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ",
+     "tr": "Anniy massaniyaz-zurru va Anta arhamur-rohimin",
+     "text": "(Robbim,) menga zarar yetdi. Sen esa rahm qiluvchilarning eng rahmlisisan",
+     "src": "«Anbiyo» surasi, 21:83",
+     "caption": "🌙 Dardingizni Allohga ayting\n\nAyyub alayhissalom uzoq yillik dard va ayriliqdan soʻng Robbiga shu soʻzlar bilan iltijo qildi. Alloh duosini ijobat qildi.\n\nShikoyatni odamlarga emas, Allohga qiling. Kasal, holsiz yoki holi ogʻir boʻlsangiz, bu kecha shu soʻzlar bilan duo qiling. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "Dushanba",
+   "theme": "Ilm, imtihon va muhim ishlar",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d4_morning",
+     "title": "ILM DUOSI",
+     "ar": "اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي وَعَلِّمْنِي مَا يَنْفَعُنِي وَزِدْنِي عِلْمًا",
+     "tr": "Allohummanfaʼniy bima ʼallamtaniy, va ʼallimniy ma yanfaʼuniy, va zidniy ʼilma",
+     "text": "Allohim, menga oʻrgatganing bilan meni manfaatlantir, menga foydali narsani oʻrgat va ilmimni ziyoda qil",
+     "src": "Termiziy, 3599",
+     "caption": "☀️ Xayrli tong!\n\nPaygʻambarimiz ﷺ shu duoni oʻqir edilar.\n📚 Termiziy, 3599\n\nIlm — yodlangan maʼlumotlar soni emas, hayotga koʻchgan foyda. Yangi hafta: oʻqish, imtihon, yangi ish… Hammasini shu duo bilan boshlang 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d4_ayah",
+     "caption": "📖 Kun oyati\n\n«…Ayting: „Biladiganlar bilan bilmaydiganlar barobar boʻlurmi?“ Faqat aql egalarigina eslatma olurlar».\n📚 «Zumar» surasi, 39:9\n\nFoydali ilmning har biri — din ilmi ham, kasb-hunar ham — niyat toʻgʻri boʻlsa, Allohga yaqinlashtiradi.\n\nBugun bitta yangi foydali narsani oʻrganing 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w4d4_ilm",
+     "caption": "🎓 Jannat yoʻli\n\nPaygʻambarimiz ﷺ aytdilar: «Kim ilm izlab bir yoʻlga tushsa, Alloh u sababli unga jannatga yoʻlni oson qiladi».\n📚 Muslim, 2699\n\nDarsga tayyorlanayotgan talaba, kitob oʻqiyotgan ona, kasb oʻrganayotgan yigit, namoz oʻqishni oʻrganayotgan keksa — hammasi shu yoʻlda.\n\nYoshim oʻtib ketdi, demang. Bu yoʻlga kirish uchun kech emas 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d4_problem",
+     "caption": "🆘 Muammoga — duo\n\nMuammo: imtihon, ish suhbati yoki muhim uchrashuv oldidan hayajon bosadi. Til tutiladi, bilganingiz ham esdan chiqadi.\n\nAlloh Muso alayhissalomni Firʼavnning huzuriga yuborganida, u Robbidan toʻrt narsani soʻradi: koʻksi kengayishini, ishi osonlashishini, tilidagi tugun yechilishini va soʻzini odamlar tushunishini. Javob darhol keldi: «Ey Muso, soʻraganing senga berildi».\n📚 «Toha» surasi, 20:25–28, 36\n\nQachon va qanday:\n✅ Uydan chiqishdan oldin\n✅ Xonaga kirish oldidan — ichingizda\n✅ Yaxshi tayyorgarlik bilan birga: duo mehnatning oʻrnini bosmaydi, unga baraka beradi 🤍\n\nDuoning toʻliq matni 👇",
+     "more": [
+      "🤲 Ish oson boʻlishi uchun duo\n\nرَبِّ اشْرَحْ لِي صَدْرِي، وَيَسِّرْ لِي أَمْرِي، وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي، يَفْقَهُوا قَوْلِي\n\nRobbishroh liy sadriy, va yassir liy amriy, vahlul ʼuqdatan min lisaniy, yafqohu qavliy\n\n«Robbim, koʻksimni keng qil, ishimni oson qil, tilimdagi tugunni yech — soʻzimni tushunsinlar»\n📚 «Toha» surasi, 20:25–28"
+     ]
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d4_istikhara",
+     "caption": "🧭 Ikkilanib qolsangiz — istixora\n\nJobir (roziyallohu anhu) aytadi: Paygʻambarimiz ﷺ bizga barcha ishlarda istixorani xuddi Qurʼondan sura oʻrgatgandek oʻrgatar edilar. U zot aytardilar: «Sizlardan biringiz biror ishni qilmoqchi boʻlsa, farzdan boshqa ikki rakat namoz oʻqisin, soʻng shunday desin…»\n📚 Buxoriy, 1162\n\nIsh taklifi, oʻqishga topshirish, sovchilik, katta xarid — ikkilanganingizda istixora qiling.\n\nIstixora — tush koʻrishni kutish emas. Duo qilasiz-u, ishga kirishasiz: xayrli boʻlsa, Alloh uni oson qiladi; boʻlmasa, sizdan uzoqlashtiradi va sizni rozi qiladi 🤍\n\nDuoning toʻliq matni 👇",
+     "more": [
+      "🤲 Istixora duosi\n\nاللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ. اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ\n\nAllohumma inniy astaxiruka biʼilmik, va astaqdiruka biqudratik, va asʼaluka min fazlikal-ʼazim, fa innaka taqdiru va la aqdir, va taʼlamu va la aʼlam, va Anta ʼallamul-gʻuyub. Allohumma in kunta taʼlamu anna hazal-amra (ishingizni ayting) xoyrun liy fi diniy va maʼashiy va ʼaqibati amriy, faqdurhu liy va yassirhu liy, summa barik liy fih. Va in kunta taʼlamu anna hazal-amra sharrun liy fi diniy va maʼashiy va ʼaqibati amriy, fasrifhu ʼanniy vasrifniy ʼanh, vaqdur liyal-xoyra haysu kana, summa arziniy bih\n\n«Allohim, ilming bilan Sendan yaxshisini tanlab berishingni soʻrayman, qudrating bilan Sendan quvvat soʻrayman va ulugʻ fazlingdan soʻrayman. Albatta, Sen qodirsan, men qodir emasman; Sen bilasan, men bilmayman. Sen gʻaybni biluvchisan. Allohim, agar bu ish (ishingizni ayting) dinim, tirikchiligim va oqibatim uchun yaxshi ekanini bilsang, uni menga taqdir qil, oson qil, soʻng unda menga baraka ber. Agar bu ish dinim, tirikchiligim va oqibatim uchun yomon ekanini bilsang, uni mendan, meni undan uzoqlashtir, qayerda boʻlsa ham menga yaxshilikni taqdir qil, soʻng meni undan rozi qil»\n📚 Buxoriy, 1162"
+     ]
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d4_night",
+     "title": "ROSTLIK BILAN KIRISH",
+     "ar": "رَبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَاجْعَلْ لِي مِنْ لَدُنْكَ سُلْطَانًا نَصِيرًا",
+     "tr": "Robbi adxilniy mudxola sidqin va axrijniy muxroja sidqin vajʼal liy min ladunka sultonan nasiro",
+     "text": "Robbim, meni rostlik bilan kirgiz, rostlik bilan chiqar va menga Oʻz huzuringdan yordamchi quvvat ber",
+     "src": "«Isro» surasi, 17:80",
+     "caption": "🌙 Har qanday yangi ish oldidan\n\nAlloh bu duoni Paygʻambarimizga ﷺ «Ayting…» deb oʻrgatdi.\n\nYangi ish joyi, oʻqish, yangi shahar, yangi hamkorlik — har biriga halollik bilan kirib, halollik bilan chiqishni soʻrang. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Seshanba",
+   "theme": "Duo ijobat boʻladigan paytlar",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d5_morning",
+     "title": "HIDOYATDA SOBITLIK",
+     "ar": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الْوَهَّابُ",
+     "tr": "Robbana la tuzigʻ qulubana baʼda iz hadaytana va hab lana min ladunka rohmah, innaka Antal-Vahhab",
+     "text": "Robbimiz, bizni hidoyat qilganingdan soʻng qalblarimizni toydirma, bizga Oʻz huzuringdan rahmat ber. Sen Vahhobsan",
+     "src": "«Oli Imron» surasi, 3:8",
+     "caption": "☀️ Xayrli tong!\n\nQurʼon bu duoni ilmda chuqur boʻlganlarning soʻzi sifatida keltiradi.\n\nHidoyat bir marta topilib, choʻntakka solib qoʻyiladigan narsa emas. Uni har kuni saqlab qolishni Allohdan soʻrash kerak 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d5_ayah",
+     "caption": "📖 Kun oyati\n\n«Yoki nochor qolgan kishi duo qilganida unga ijobat qiladigan, yomonlikni ketkazadigan va sizlarni yer yuzining xalifalari qiladigan zot (yaxshimi)? Alloh bilan birga boshqa iloh bormi?!»\n📚 «Naml» surasi, 27:62\n\nHamma eshiklar yopilganda ham bitta eshik ochiq qoladi.\n\nNochorlikdan uyalmang — aynan shu holatdagi duo eshitiladi 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w4d5_times",
+     "caption": "⏰ Duo ijobat boʻladigan paytlar\n\n✅ Azon bilan iqomat orasida: «Azon bilan iqomat orasidagi duo rad etilmaydi».\n📚 Abu Dovud, 521; Termiziy, 212\n\n✅ Sajdada: «Banda Robbiga eng yaqin boʻladigan holat — sajda holatidir. Bas, duoni koʻpaytiringlar».\n📚 Muslim, 482\n\n✅ Tunning soʻnggi uchdan birida.\n📚 Buxoriy, 1145; Muslim, 758\n\n✅ Ota-onaning farzandi haqqiga, musofirning va mazlumning duosi: «Uch duo shubhasiz ijobat qilinadi».\n📚 Abu Dovud, 1536; Termiziy, 1905\n\nBugun shulardan bittasini tanlang va hojatingizni ayting 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d5_evening",
+     "caption": "🌆 Birodaringiz uchun yashirin duo\n\nPaygʻambarimiz ﷺ aytdilar: «Musulmonning birodari uchun u yoʻqligida qilgan duosi ijobat qilinadi. Uning boshida bir farishta vakil qilingan: u birodari uchun yaxshilik soʻraganida, farishta: „Omin, senga ham shunday boʻlsin“, deydi».\n📚 Muslim, 2733\n\nOʻzingiz uchun soʻraydigan narsani — ish, shifo, oilaviy tinchlik — avval qiynalayotgan doʻstingiz uchun soʻrang.\n\nFarishta sizga ham «Omin» deydi 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d5_hadith",
+     "caption": "⚖️ Mazlumning duosidan saqlaning\n\nPaygʻambarimiz ﷺ Muoz ibn Jabalni Yamanga yuborar ekanlar, unga shunday dedilar: «Mazlumning duosidan saqlan. Chunki u bilan Alloh orasida parda yoʻq».\n📚 Buxoriy, 1496; Muslim, 19\n\nIshchining haqini kechiktirish, kelinni xoʻrlash, qarzni tan olmaslik, ojizga baqirish… Biz buni zulm deb atamasligimiz mumkin. Ammo ezilgan odamning nidosi Allohga yetib boradi.\n\nKimningdir haqqi zimmangizda qolgan boʻlsa — qaytaring, uzr soʻrang 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d5_night",
+     "title": "NURIMIZNI TOʻLA QIL",
+     "ar": "رَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+     "tr": "Robbana atmim lana nurana vagʻfir lana, innaka ʼala kulli shayʼin qodir",
+     "text": "Robbimiz, nurimizni biz uchun toʻla qil va bizni magʻfirat et. Albatta, Sen har narsaga qodirsan",
+     "src": "«Tahrim» surasi, 66:8",
+     "caption": "🌙 Qiyomatdagi nur\n\nQiyomat kuni moʻminlarning nuri oldilarida va oʻng tomonlarida yugurib boradi. Ular shunda: «Robbimiz, nurimizni biz uchun toʻla qil…» deydilar.\n📚 «Tahrim» surasi, 66:8\n\nU kungi nur bugungi amallardan yigʻiladi. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Chorshanba",
+   "theme": "Qoʻrquv oʻrniga tavakkul",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d6_morning",
+     "title": "NAMOZDAN KEYIN",
+     "ar": "اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ وَلَا مُعْطِيَ لِمَا مَنَعْتَ وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+     "tr": "Allohumma la maniʼa lima aʼtayta, va la muʼtiya lima manaʼta, va la yanfaʼu zal-jaddi minkal-jadd",
+     "text": "Allohim, Sen bergan narsani toʻsuvchi yoʻq, Sen toʻsganni beruvchi yoʻq. Hech bir boylik egasini boyligi Sendan qutqarmas",
+     "src": "Buxoriy, 844",
+     "caption": "☀️ Xayrli tong!\n\nPaygʻambarimiz ﷺ har farz namozidan keyin «La ilaha illallohu vahdahu la sharika lah, lahul-mulku va lahul-hamd, va huva ʼala kulli shayʼin qodir», deb, soʻng shu soʻzlarni aytar edilar.\n📚 Buxoriy, 844\n\nBoshliq ham, amaldor ham, raqib ham Alloh sizga yozgan rizqni toʻsa olmaydi 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d6_ayah",
+     "caption": "📖 Kun oyati\n\n«(Alloh) dedi: „Qoʻrqmanglar! Albatta, Men sizlar bilan birgaman — eshitaman va koʻraman“».\n📚 «Toha» surasi, 20:46\n\nMuso va Horun alayhimassalom Firʼavnning zulmidan qoʻrqqanlarini aytganlarida, Alloh ularga shunday javob berdi.\n\nSizni nima qoʻrqitayotgan boʻlsa, Alloh uni ham eshitib, koʻrib turibdi 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w4d6_ibnabbas",
+     "caption": "🛡 Allohni muhofaza qiling\n\nPaygʻambarimiz ﷺ yosh Ibn Abbosga dedilar: «Ey bolakay! Allohni (Uning amrlarini) muhofaza qil — U seni muhofaza qiladi. Soʻrasang, Allohdan soʻra. Yordam tilasang, Allohdan tila. Bilginki, agar butun ummat senga biror foyda berish uchun jamlansa ham, faqat Alloh senga yozgan narsa bilangina foyda bera oladi. Agar senga biror zarar yetkazish uchun jamlansa ham, faqat Alloh senga yozgan narsa bilangina zarar yetkaza oladi. Qalamlar koʻtarildi, sahifalar qurib boʻldi».\n📚 Termiziy, 2516\n\nOdamlardan qoʻrqish qalbni ezadi. Allohga suyanish esa uni ozod qiladi 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d6_problem",
+     "caption": "🆘 Muammoga — duo\n\nMuammo: sizni qoʻrqitayotgan, tahdid qilayotgan yoki zulm qilayotgan odam bor — qoʻpol boshliq, nohaq talab qilayotgan kishi, janjalkash qoʻshni yoki xavfli uchrashuv.\n\nAbu Muso al-Ashʼariy (roziyallohu anhu) rivoyat qiladi: Paygʻambarimiz ﷺ biror qavmdan xavfsiraganlarida shunday der edilar: «Allohumma inna najʼaluka fi nuhurihim, va naʼuzu bika min shururihim».\n📚 Abu Dovud, 1537\n\nQachon va qanday:\n✅ Uchrashuv yoki suhbatdan oldin\n✅ Xavotir bosgan har qanday lahzada\n✅ Qalbingiz Allohga suyangan holda, xotirjam\n\nDuo bilan birga haqqingizni qonuniy yoʻl bilan himoya qilishdan ham tortinmang 🤍\n\nDuoning toʻliq matni 👇",
+     "more": [
+      "🤲 Xavf solgan odamlardan panoh\n\nاللَّهُمَّ إِنَّا نَجْعَلُكَ فِي نُحُورِهِمْ، وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ\n\nAllohumma inna najʼaluka fi nuhurihim, va naʼuzu bika min shururihim\n\n«Allohim, Seni ularning roʻparasiga qoʻyamiz (ularga qarshi Senga suyanamiz) va ularning yomonliklaridan Sendan panoh tilaymiz»\n📚 Abu Dovud, 1537"
+     ]
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d6_story",
+     "caption": "🕊 «Gʻamgin boʻlma, Alloh biz bilan»\n\nHijrat kechasi Paygʻambarimiz ﷺ va Abu Bakr (roziyallohu anhu) Savr gʻoriga yashirindilar. Mushriklar ularni izlab gʻor ogʻzigacha kelishdi. Abu Bakr aytadi: «Ey Allohning Rasuli, agar ulardan biri oyogʻi ostiga qarasa, bizni koʻrib qoladi». U zot ﷺ dedilar: «Ey Abu Bakr, uchinchisi Alloh boʻlgan ikki kishi haqida nima gumon qilasan?»\n📚 Buxoriy, 3653; Muslim, 2381\n\nQurʼon bu lahzani shunday eslaydi: «…U sherigiga: „Gʻamgin boʻlma, albatta, Alloh biz bilan“, der edi. Bas, Alloh unga xotirjamlik tushirdi…»\n📚 «Tavba» surasi, 9:40\n\nQoʻrquv kelganda yolgʻiz emasligingizni eslang 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d6_night",
+     "title": "ZULMDAN NAJOT",
+     "ar": "رَبِّ نَجِّنِي مِنَ الْقَوْمِ الظَّالِمِينَ",
+     "tr": "Robbi najjiniy minal-qavmiz-zolimin",
+     "text": "Robbim, meni zolim qavmdan qutqar",
+     "src": "«Qasas» surasi, 28:21",
+     "caption": "🌙 Muso alayhissalomning duosi\n\nMuso Misrdan qoʻrquv ichida, atrofga alanglab chiqib ketar ekan, shu soʻzlarni aytdi. Alloh uni qutqardi va Madyanga yetkazdi.\n📚 «Qasas» surasi, 28:21–22\n\nZulm koʻrayotgan boʻlsangiz, bu kecha shu duoni ayting. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Payshanba",
+   "theme": "Duo odobi va salavot",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d7_morning",
+     "title": "YUSUF (A.S.) DUOSI",
+     "ar": "فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ أَنْتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+     "tr": "Fatiros-samavati val-arz, Anta valiyyiy fid-dunya val-axiroh, tavaffaniy musliman va alhiqniy bis-solihin",
+     "text": "Ey osmonlar va yerning Yaratuvchisi! Dunyo va oxiratda valiyim Sensan. Meni musulmon holda vafot ettir va solihlarga qoʻsh",
+     "src": "«Yusuf» surasi, 12:101",
+     "caption": "☀️ Xayrli tong!\n\nYusuf alayhissalom quduq, qullik va zindondan oʻtib, Misr xazinasiga bosh boʻldi, ota-onasi bilan qayta koʻrishdi. Aynan shu choʻqqida u boylik ham, mansab ham emas — yaxshi xotima soʻradi.\n\nIshingiz yurishib turganda ham Allohni unutmang 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d7_ayah",
+     "caption": "📖 Kun oyati\n\n«Robbingizga yolvorib va maxfiy duo qilingiz. Albatta, U haddan oshuvchilarni sevmas».\n📚 «Aʼrof» surasi, 7:55\n\nDuoda baqirish, oʻzini koʻrsatish shart emas. Zakariyo alayhissalom ham Robbiga «maxfiy nido» qilgan edi («Maryam» surasi, 19:3).\n\nEng samimiy duo — faqat siz va Alloh biladigan duo 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w4d7_name",
+     "caption": "🔑 Duoni Allohning ulugʻ ismi bilan boshlang\n\nPaygʻambarimiz ﷺ bir kishining shunday duo qilayotganini eshitdilar: «Allohumma inniy asʼaluka bi-anniy ashhadu annaka Antallohu, la ilaha illa Antal-Ahadus-Somad, allaziy lam yalid va lam yulad va lam yakun lahu kufuvan ahad».\n\nMaʼnosi: «Allohim, Sendan soʻrayman: guvohlik beramanki, Sen Allohsan, Sendan oʻzga iloh yoʻq, Yagona va Behojatsan, tugʻmagan va tugʻilmagansan, hech kim Senga teng emas».\n\nU zot ﷺ dedilar: «U Allohdan Uning shunday ulugʻ ismi bilan soʻradiki, u bilan soʻralsa — beradi, u bilan duo qilinsa — ijobat qiladi».\n📚 Abu Dovud, 1493; Termiziy, 3475\n\nBugungi duoingizni shu soʻzlar bilan boshlang 🤲"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d7_evening",
+     "caption": "🌆 Duoda qatʼiy boʻling\n\nPaygʻambarimiz ﷺ aytdilar: «Sizlardan biringiz: „Allohim, xohlasang meni magʻfirat qil, xohlasang menga rahm qil“, demasin. Soʻrashda qatʼiy boʻlsin, chunki Allohni majburlovchi hech kim yoʻq».\n📚 Buxoriy, 6339; Muslim, 2679\n\nAlloh uchun katta-kichik hojat yoʻq. Ikkilanmasdan, toʻliq ishonch bilan soʻrang.\n\nSoʻrayotganingiz — barcha xazinalar Egasi 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d7_friday",
+     "caption": "🌙 Juma kechasi: salavot va duo\n\nUbay ibn Kaʼb (roziyallohu anhu) aytdi: «Ey Allohning Rasuli, men sizga koʻp salavot aytaman. Duoimning qanchasini sizga salavotga ajratay?» U zot: «Xohlaganingcha», dedilar. «Choragini?» — «Xohlaganingcha. Agar koʻpaytirsang, oʻzingga yaxshi». «Yarmini?» — «Xohlaganingcha. Agar koʻpaytirsang, oʻzingga yaxshi». «Unda duoimning hammasini sizga salavot qilaman». U zot dedilar: «Unda gʻam-tashvishingga kifoya qilinadi va gunohing kechiriladi».\n📚 Termiziy, 2457\n\nBu kecha — juma kechasi:\n✅ «Kahf» surasi\n✅ Koʻp salavot: Allohumma solli ʼala Muhammadin va ʼala ali Muhammad\n✅ Shu hafta oʻrgangan duolaringizni takrorlash 🤲"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d7_night",
+     "title": "NUH (A.S.) DUOSI",
+     "ar": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ",
+     "tr": "Robbigʻfir liy va li-volidayya va liman daxola baytiya muʼminan va lil-muʼminina val-muʼminat",
+     "text": "Robbim, meni, ota-onamni, uyimga moʻmin boʻlib kirganni hamda barcha moʻmin va moʻminalarni magʻfirat qil",
+     "src": "«Nuh» surasi, 71:28",
+     "caption": "🌙 Hammani qamrab olgan duo\n\nNuh alayhissalom asrlar davomida qavmini haqqa chaqirdi. Soʻnggi duosida esa oʻzini, ota-onasini va barcha moʻminlarni unutmadi.\n\nBu kecha duoingizga butun ummatni qoʻshing. Xayrli tun 🤍"
+    }
+   ]
+  }
+ ]
+}
