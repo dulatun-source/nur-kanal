@@ -110,7 +110,7 @@ svg.bg{position:absolute;inset:0}
  <div class="ar">${esc(c.ar)}</div>
  <div class="tr">${esc(c.tr).replace(/-/g, '‑')}</div>
  <div class="div"><i></i><b></b><i></i></div>
- <div class="tx">${esc(c.text)}</div>
+ <div class="tx">${esc(c.text).replace(/-/g, "‑")}</div>
  <div class="src">${esc(c.src)}</div>
 </div>
 <div class="brand">${esc(brand)}</div>

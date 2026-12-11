@@ -1,0 +1,286 @@
+{
+  "week": "Rajab 1448 — week 1",
+  "slots": ["06:30", "09:00", "13:00", "16:30", "20:00", "22:30"],
+  "days": [
+    {
+      "date": "2026-12-11",
+      "weekday": "Friday",
+      "posts": [
+        {
+          "slot": "06:30", "type": "card", "id": "d1_morning",
+          "title": "MORNING DHIKR",
+          "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+          "tr": "Alhamdu lillahil-ladhi ahyana baʿda ma amatana wa ilayhin-nushur",
+          "text": "All praise is for Allah, who gave us life after causing us to die, and to Him is the resurrection",
+          "src": "al-Bukhari, 6312",
+          "caption": "☀️ Good morning!\n\nYou woke up — let these be your first words.\n\nSleep is the younger brother of death. Every morning Allah returns your soul and gives you one more day. One more chance to repent, to do good, to say a kind word.\n\nDon't waste it 🤍"
+        },
+        {
+          "slot": "09:00", "type": "text", "id": "d1_ayah",
+          "caption": "📖 Verse of the day\n\n«Indeed, the number of months with Allah is twelve… Of these, four are sacred. So do not wrong yourselves during them.»\n📚 Surah at-Tawbah, 9:36\n\nRajab is one of these four sacred months. A sin in it weighs heavier, and a good deed weighs more.\n\n«Do not wrong yourselves» — do not ruin yourself with sins. The best time to stop is now 🌙"
+        },
+        {
+          "slot": "13:00", "type": "text", "id": "d1_jumua",
+          "caption": "🕌 Jumu'ah Mubarak!\n\nThe Prophet ﷺ said: «The best of your days is Friday. So send abundant blessings (salawat) upon me on this day, for your blessings are presented to me.»\n📚 Abu Dawud, 1047\n\nToday:\n✅ Ghusl before Jumu'ah prayer\n✅ Surah al-Kahf\n✅ Plenty of salawat:\nAllahumma salli ʿala Muhammadin wa ʿala ali Muhammad 🤍\n✅ Dua in the last hour before Maghrib"
+        },
+        {
+          "slot": "16:30", "type": "text", "id": "d1_evening",
+          "caption": "🌆 Time for the evening adhkar\n\nBetween Asr and Maghrib — five minutes:\n\n✅ Ayat al-Kursi — once\n✅ al-Ikhlas, al-Falaq, an-Nas — 3 times each\n✅ «Bismillahil-ladhi la yadurru maʿasmihi shay'un…» — 3 times\n✅ «SubhanAllahi wa bihamdihi» — 100 times\n\nClose your day with the shield Allah has given you 🛡"
+        },
+        {
+          "slot": "20:00", "type": "text", "id": "d1_story",
+          "caption": "🌌 What the Prophet ﷺ saw on the night of the Mi'raj\n\nThe Prophet ﷺ said: «When I was taken up to the heavens, I passed by people with nails of copper, scratching their faces and chests. I asked: „Who are these, O Jibril?“ He said: „These are the ones who ate the flesh of people and attacked their honour.“»\n📚 Abu Dawud, 4878\n\nEating people's flesh means talking about them behind their backs.\n\nIn this sacred month, let's guard our tongues 🤐"
+        },
+        {
+          "slot": "22:30", "type": "card", "id": "d1_night",
+          "title": "DUA BEFORE SLEEP",
+          "ar": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+          "tr": "Bismika Allahumma amutu wa ahya",
+          "text": "In Your name, O Allah, I die and I live",
+          "src": "al-Bukhari, 6324",
+          "caption": "🌙 Good night\n\nThe shortest dua before sleep — just four words.\n\nSleep is a small death. Fall asleep with the name of Allah, and if your soul does not return, let these be your last words 🤍"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "weekday": "Saturday",
+      "posts": [
+        {
+          "slot": "06:30", "type": "card", "id": "d2_morning",
+          "title": "PROTECTION FOR THE WHOLE DAY",
+          "ar": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+          "tr": "Bismillahil-ladhi la yadurru maʿasmihi shay'un fil-ardi wa la fis-sama', wa huwas-Samiʿul-ʿAlim",
+          "text": "In the name of Allah, with whose name nothing on earth or in the heavens can cause harm. He is the All-Hearing, the All-Knowing",
+          "src": "Abu Dawud, 5088; al-Tirmidhi, 3388",
+          "caption": "🛡 Three times in the morning — three times in the evening\n\nThe Prophet ﷺ said: «Whoever says this three times in the morning will not be struck by sudden calamity until evening. And whoever says it in the evening — until morning.»\n\nHalf a minute — and protection for the whole day 🤍"
+        },
+        {
+          "slot": "09:00", "type": "text", "id": "d2_ayah",
+          "caption": "📖 Verse of the day\n\n«Verily, in the remembrance of Allah do hearts find rest.»\n📚 Surah ar-Ra'd, 13:28\n\nAnxiety, emptiness, sleepless nights… We look for peace in our phones, in people, in entertainment. But Allah has shown us where the heart finds rest.\n\nToday, when it gets hard, just say: «SubhanAllah, Alhamdulillah, La ilaha illAllah, Allahu Akbar» 🤍"
+        },
+        {
+          "slot": "13:00", "type": "text", "id": "d2_gibat",
+          "caption": "❓ What is gheebah (backbiting)?\n\nThe Prophet ﷺ asked: «Do you know what gheebah is?» They said: «Allah and His Messenger know best.»\nHe ﷺ said: «It is to mention your brother with something he would dislike.»\nIt was asked: «What if what I say is true of him?»\nHe ﷺ said: «If it is true, you have backbitten him. And if it is not, you have slandered him.»\n📚 Muslim, 2589\n\n⚠️ «But it's the truth!» is not an excuse. It is exactly the truth that is called gheebah."
+        },
+        {
+          "slot": "16:30", "type": "text", "id": "d2_evening",
+          "caption": "🌆 Evening dhikr\n\nAllahumma bika amsayna, wa bika asbahna, wa bika nahya, wa bika namutu, wa ilaykal-masir.\n\n«O Allah, by You we reach the evening and by You we reach the morning, by You we live and by You we die, and to You is the final return.»\n📚 al-Tirmidhi, 3391\n\nEverything is from Him. And everything returns to Him 🤍"
+        },
+        {
+          "slot": "20:00", "type": "text", "id": "d2_hadith",
+          "caption": "🔑 Two things — and Paradise\n\nThe Prophet ﷺ said: «Whoever guarantees me what is between his jaws and what is between his legs, I guarantee him Paradise.»\n📚 al-Bukhari, 6474\n\nThe tongue and chastity.\nThe two hardest tests of our time — and the greatest reward.\n\nO Allah, protect our tongues and our honour 🤲"
+        },
+        {
+          "slot": "22:30", "type": "card", "id": "d2_night",
+          "title": "DUA BEFORE SLEEP",
+          "ar": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
+          "tr": "Allahumma qini ʿadhabaka yawma tabʿathu ʿibadak",
+          "text": "O Allah, protect me from Your punishment on the Day You resurrect Your servants",
+          "src": "Abu Dawud, 5045; al-Tirmidhi, 3398",
+          "caption": "🌙 When the Prophet ﷺ lay down to sleep, he placed his right hand under his cheek and said this dua three times.\n\nEvery night we lie down, and every morning we rise. One day we will rise like this on the Day of Resurrection.\n\nGood night 🤍"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "Sunday",
+      "posts": [
+        {
+          "slot": "06:30", "type": "card", "id": "d3_morning",
+          "title": "100 TIMES MORNING AND EVENING",
+          "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+          "tr": "SubhanAllahi wa bihamdihi",
+          "text": "Glory be to Allah, and praise be to Him",
+          "src": "Muslim, 2692",
+          "caption": "💎 Light on the tongue — heavy on the Scale\n\nThe Prophet ﷺ said: «Whoever says „SubhanAllahi wa bihamdihi“ a hundred times in the morning and in the evening, no one will come on the Day of Resurrection with anything better, except one who said the same or more.»\n\n⏱ That's two minutes. On the way, in a queue, in traffic."
+        },
+        {
+          "slot": "09:00", "type": "text", "id": "d3_ayah",
+          "caption": "📖 Verse of the day\n\n«So remember Me; I will remember you. And be grateful to Me and do not deny Me.»\n📚 Surah al-Baqarah, 2:152\n\nImagine: you remember Allah in the car, in the kitchen, before sleep. And He, the Lord of the worlds, remembers you.\n\nIs there any honour greater than this? 🤍"
+        },
+        {
+          "slot": "13:00", "type": "text", "id": "d3_gaze",
+          "caption": "👁 The first glance is for you, the second is against you\n\n«Tell the believing men to lower their gaze and guard their private parts. That is purer for them» (24:30). The next verse says the same to believing women (24:31).\n\nThe Prophet ﷺ said to Ali: «O Ali, do not follow a glance with another glance. The first is yours, but not the second.»\n📚 Abu Dawud, 2149; al-Tirmidhi, 2777\n\n📱 Today this is about the screen too. Scroll past. Close it. Delete it."
+        },
+        {
+          "slot": "16:30", "type": "text", "id": "d3_evening",
+          "caption": "📖 Three surahs that protect\n\nEvery morning and every evening — 3 times each:\n• al-Ikhlas\n• al-Falaq\n• an-Nas\n\nThe Prophet ﷺ said: «Recite them in the morning and evening three times — they will suffice you against everything.»\n📚 Abu Dawud, 5082; al-Tirmidhi, 3575\n\n🌙 Tomorrow is Monday — a day of Sunnah fasting. You can make the intention tonight."
+        },
+        {
+          "slot": "20:00", "type": "text", "id": "d3_story",
+          "caption": "🌸 Better than a servant\n\nFatimah (may Allah be pleased with her) was exhausted by housework and came to the Prophet ﷺ to ask for a servant. He ﷺ said to her and Ali:\n«Shall I not show you something better than a servant? When you go to bed, say „SubhanAllah“ 33 times, „Alhamdulillah“ 33 times and „Allahu Akbar“ 34 times. That is better for you than a servant.»\n📚 al-Bukhari, 3705; Muslim, 2727\n\nStrength for the body is in dhikr 🤍"
+        },
+        {
+          "slot": "22:30", "type": "card", "id": "d3_night",
+          "title": "BEFORE SLEEP",
+          "ar": "سُبْحَانَ اللَّهِ ٣٣ · الْحَمْدُ لِلَّهِ ٣٣ · اللَّهُ أَكْبَرُ ٣٤",
+          "tr": "SubhanAllah 33 · Alhamdulillah 33 · Allahu Akbar 34",
+          "text": "The Prophet's ﷺ gift to his daughter Fatimah — better than a servant",
+          "src": "al-Bukhari, 3705; Muslim, 2727",
+          "caption": "🌙 A hundred dhikr before sleep — one minute.\n\nTry it tonight and make it a habit.\n\nGood night 🤍"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "Monday",
+      "posts": [
+        {
+          "slot": "06:30", "type": "card", "id": "d4_morning",
+          "title": "MORNING DHIKR",
+          "ar": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
+          "tr": "Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu, wa ilaykan-nushur",
+          "text": "O Allah, by You we reach the morning and by You we reach the evening, by You we live and by You we die, and to You is the resurrection",
+          "src": "al-Tirmidhi, 3391",
+          "caption": "☀️ Start the week with Allah.\n\nToday is Monday. The Prophet ﷺ said: «Deeds are presented to Allah on Monday and Thursday, and I love for my deeds to be presented while I am fasting.»\n📚 al-Tirmidhi, 747\n\nHave a blessed day 🤍"
+        },
+        {
+          "slot": "09:00", "type": "text", "id": "d4_ayah",
+          "caption": "📖 Verse of the day\n\n«Say: „O My servants who have transgressed against themselves! Do not despair of the mercy of Allah. Indeed, Allah forgives all sins. He is the Forgiving, the Merciful.“»\n📚 Surah az-Zumar, 39:53\n\nNo matter how many mistakes you have made — the door of repentance is open until the soul reaches the throat and until the sun rises from the west.\n\nCome back. He is waiting 🤍"
+        },
+        {
+          "slot": "13:00", "type": "text", "id": "d4_speech",
+          "caption": "🤐 Speak good or stay silent\n\nThe Prophet ﷺ said: «Whoever believes in Allah and the Last Day, let him speak good or remain silent.»\n📚 al-Bukhari, 6018; Muslim, 47\n\nBefore you speak — three questions:\n1️⃣ Is it true?\n2️⃣ Is it needed?\n3️⃣ Would I say it in front of them?\n\nIf even one answer is «no» — stay silent."
+        },
+        {
+          "slot": "16:30", "type": "text", "id": "d4_evening",
+          "caption": "👑 The master of seeking forgiveness (Sayyid al-Istighfar)\n\nAllahumma Anta Rabbi, la ilaha illa Ant, khalaqtani wa ana ʿabduk, wa ana ʿala ʿahdika wa waʿdika mastataʿt. Aʿudhu bika min sharri ma sanaʿt, abu'u laka bi niʿmatika ʿalayya, wa abu'u bi dhanbi, faghfir li, fa innahu la yaghfirudh-dhunuba illa Ant.\n\n«O Allah, You are my Lord, there is no god but You. You created me and I am Your servant… I acknowledge Your favour upon me and I acknowledge my sin — so forgive me, for none forgives sins but You.»\n\nWhoever says it in the evening with conviction and dies before morning will enter Paradise.\n📚 al-Bukhari, 6306"
+        },
+        {
+          "slot": "20:00", "type": "text", "id": "d4_story",
+          "caption": "📜 The young man who asked permission for zina\n\nA young man came to the Prophet ﷺ: «O Messenger of Allah, permit me zina!» The people started to rebuke him. The Prophet ﷺ called him closer:\n— Would you like it for your mother?\n— No, by Allah!\n— Neither do people like it for their mothers.\nThen he asked about his daughter, his sister and his aunts. And each time the young man answered: «No!»\n\nThen the Prophet ﷺ placed his hand on him and said: «O Allah, forgive his sin, purify his heart and protect his chastity.»\nAfter that the young man never inclined towards it again.\n📚 Ahmad, 22211\n\n🤍 Wisdom, not shouting. Dua, not shaming."
+        },
+        {
+          "slot": "22:30", "type": "card", "id": "d4_night",
+          "title": "DUA FOR A PURE HEART",
+          "ar": "اللَّهُمَّ اغْفِرْ ذَنْبِي، وَطَهِّرْ قَلْبِي، وَحَصِّنْ فَرْجِي",
+          "tr": "Allahummaghfir dhanbi, wa tahhir qalbi, wa hassin farji",
+          "text": "O Allah, forgive my sin, purify my heart and protect my chastity",
+          "src": "from the hadith of Ahmad, 22211",
+          "caption": "🌙 The Prophet ﷺ made this dua for that young man. We can ask the same for ourselves and for our children.\n\nGood night 🤍"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "Tuesday",
+      "posts": [
+        {
+          "slot": "06:30", "type": "card", "id": "d5_morning",
+          "title": "A TREASURE OF PARADISE",
+          "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+          "tr": "La hawla wa la quwwata illa billah",
+          "text": "There is no might and no power except with Allah",
+          "src": "al-Bukhari, 6384; Muslim, 2704",
+          "caption": "💎 The Prophet ﷺ said to Abu Musa: «Shall I not show you one of the treasures of Paradise? „La hawla wa la quwwata illa billah.“»\n\nWhen there is a lot to do and little strength — these words remind you: your strength comes only from Allah.\n\nGood morning ☀️"
+        },
+        {
+          "slot": "09:00", "type": "text", "id": "d5_ayah",
+          "caption": "📖 Verse of the day\n\n«And when My servants ask you about Me — indeed I am near. I respond to the call of the caller when he calls upon Me.»\n📚 Surah al-Baqarah, 2:186\n\nAllah did not say «tell them that I am near». He said directly: «I am near.»\n\nThere is no intermediary between you and Him. Just ask 🤲"
+        },
+        {
+          "slot": "13:00", "type": "text", "id": "d5_senses",
+          "caption": "🛡 Dua for protecting the senses\n\nAllahumma inni aʿudhu bika min sharri samʿi, wa min sharri basari, wa min sharri lisani, wa min sharri qalbi, wa min sharri maniyyi.\n\n«O Allah, I seek refuge in You from the evil of my hearing, the evil of my sight, the evil of my tongue, the evil of my heart and the evil of my desire.»\n📚 Abu Dawud, 1551; al-Tirmidhi, 3492\n\nOne dua — protection from both zina and backbiting 🤍"
+        },
+        {
+          "slot": "16:30", "type": "text", "id": "d5_evening",
+          "caption": "🤲 The dua the Prophet ﷺ never left, morning or evening\n\nAllahumma inni as'alukal-ʿafwa wal-ʿafiyata fid-dunya wal-akhirah…\n\n«O Allah, I ask You for pardon and well-being in this world and the Hereafter. O Allah, I ask You for pardon and well-being in my religion, my worldly affairs, my family and my wealth. O Allah, cover my faults and calm my fears. O Allah, protect me from before me, behind me, on my right, on my left and from above me…»\n📚 Abu Dawud, 5074; Ibn Majah, 3871"
+        },
+        {
+          "slot": "20:00", "type": "text", "id": "d5_hadith",
+          "caption": "🛡 Can't stop the backbiting? At least don't stay silent.\n\nThe Prophet ﷺ said: «Whoever defends the honour of his brother (in his absence), Allah will protect his face from the Fire on the Day of Resurrection.»\n📚 al-Tirmidhi, 1931\n\nSay: «Let's not talk about him, he isn't here.» That is worship too 🤍"
+        },
+        {
+          "slot": "22:30", "type": "card", "id": "d5_night",
+          "title": "PROTECTION FOR THE NIGHT",
+          "ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+          "tr": "Aʿudhu bi kalimatillahit-tammati min sharri ma khalaq",
+          "text": "I seek refuge in the perfect words of Allah from the evil of what He has created",
+          "src": "Muslim, 2709",
+          "caption": "🌙 Three times in the evening.\n\nA man complained to the Prophet ﷺ that a scorpion had stung him. The Prophet ﷺ said: «Had you said these words in the evening, it would not have harmed you.»\n\nGood night 🤍"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "Wednesday",
+      "posts": [
+        {
+          "slot": "06:30", "type": "card", "id": "d6_morning",
+          "title": "ALLAH IS ENOUGH FOR US",
+          "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+          "tr": "Hasbunallahu wa niʿmal-Wakil",
+          "text": "Allah is sufficient for us, and He is the best Disposer of affairs",
+          "src": "Qur'an, 3:173; al-Bukhari, 4563",
+          "caption": "🔥 Ibrahim (peace be upon him) said these words when he was thrown into the fire. And the fire became cool and safe.\n\nThe Companions said the same words when they were told: «The people have gathered against you.»\n\nWhatever awaits you today — Allah is enough ☀️"
+        },
+        {
+          "slot": "09:00", "type": "text", "id": "d6_ayah",
+          "caption": "📖 Verse of the day\n\n«For indeed, with hardship comes ease. Indeed, with hardship comes ease.»\n📚 Surah ash-Sharh, 94:5–6\n\nAllah repeated it twice so that the heart would believe.\n\nYour hardship is not forever. Ease is already on its way 🤍"
+        },
+        {
+          "slot": "13:00", "type": "text", "id": "d6_anxiety",
+          "caption": "😔 When your heart feels heavy\n\nAllahumma inni aʿudhu bika minal-hammi wal-hazan, wal-ʿajzi wal-kasal, wal-bukhli wal-jubn, wa dalaʿid-dayni wa ghalabatir-rijal.\n\n«O Allah, I seek refuge in You from worry and grief, from weakness and laziness, from miserliness and cowardice, from the burden of debt and from being overpowered by men.»\n📚 al-Bukhari, 6369\n\nThe Prophet ﷺ repeated this dua often. Repeat it too 🤲"
+        },
+        {
+          "slot": "16:30", "type": "text", "id": "d6_evening",
+          "caption": "🌙 A guardian until morning\n\nThe Prophet ﷺ said: «When you go to bed, recite Ayat al-Kursi — a guardian from Allah will stay with you, and Shaytan will not come near you until morning.»\n📚 al-Bukhari, 2311\n\n📖 Ayat al-Kursi — Surah al-Baqarah, verse 255.\n\n🌙 Tomorrow is Thursday — a day of Sunnah fasting. Make the intention tonight."
+        },
+        {
+          "slot": "20:00", "type": "text", "id": "d6_hadith",
+          "caption": "💍 The Prophet's ﷺ advice to the young\n\n«O young people! Whoever among you is able to marry, let him marry, for it helps more in lowering the gaze and guarding chastity. And whoever is not able — let him fast, for fasting will be a shield for him.»\n📚 al-Bukhari, 5066; Muslim, 1400\n\nFasting on Mondays and Thursdays is a Sunnah that tames desire and purifies the heart 🌙"
+        },
+        {
+          "slot": "22:30", "type": "card", "id": "d6_night",
+          "title": "THE DUA OF YUNUS (PBUH)",
+          "ar": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+          "tr": "La ilaha illa Anta subhanaka inni kuntu minadh-dhalimin",
+          "text": "There is no god but You. Glory be to You! Indeed, I have been among the wrongdoers",
+          "src": "Qur'an, 21:87; al-Tirmidhi, 3505",
+          "caption": "🐋 The darkness of night, the darkness of the sea, the darkness of the whale's belly — and Yunus (peace be upon him) called out with these words. And Allah saved him.\n\nThe Prophet ﷺ said: «No Muslim calls upon Allah with this supplication for anything except that Allah answers him.»\n\nGood night 🤍"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "Thursday",
+      "posts": [
+        {
+          "slot": "06:30", "type": "card", "id": "d7_morning",
+          "title": "DUA FOR CHASTITY",
+          "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+          "tr": "Allahumma inni as'alukal-huda wat-tuqa wal-ʿafafa wal-ghina",
+          "text": "O Allah! I ask You for guidance, piety, chastity and self-sufficiency",
+          "src": "Muslim, 2721",
+          "caption": "🤲 Only eight words — and they hold everything a person needs:\n\n• guidance — for the mind\n• piety — for the heart\n• chastity — for the body\n• self-sufficiency — to depend on no one\n\nMake this dua part of every supplication ☀️"
+        },
+        {
+          "slot": "09:00", "type": "text", "id": "d7_ayah",
+          "caption": "📖 Verse of the day\n\n«And whoever fears Allah — He will make for him a way out and provide for him from where he does not expect. And whoever relies upon Allah — then He is sufficient for him.»\n📚 Surah at-Talaq, 65:2–3\n\nNo way out? Start with taqwa. The key to closed doors is fear of Allah and reliance on Him 🔑"
+        },
+        {
+          "slot": "13:00", "type": "text", "id": "d7_majlis",
+          "caption": "🔚 The expiation of a gathering\n\nAt the end of any conversation, meeting or chat:\n\nSubhanaka Allahumma wa bihamdik, ashhadu an la ilaha illa Ant, astaghfiruka wa atubu ilayk.\n\n«Glory be to You, O Allah, and praise be to You. I bear witness that there is no god but You. I seek Your forgiveness and repent to You.»\n📚 al-Tirmidhi, 3433\n\nWhoever says this when getting up from a gathering full of idle talk, what happened in that gathering will be forgiven."
+        },
+        {
+          "slot": "16:30", "type": "text", "id": "d7_evening",
+          "caption": "📖 Enough for the whole night\n\nThe Prophet ﷺ said: «Whoever recites the last two verses of Surah al-Baqarah at night, they will suffice him.»\n📚 al-Bukhari, 5009; Muslim, 807\n\n📖 Surah al-Baqarah, verses 285–286 («Amanar-rasulu…»)\n\n🕌 Tonight is the night of Friday. Increase your salawat 🤍"
+        },
+        {
+          "slot": "20:00", "type": "text", "id": "d7_hadith",
+          "caption": "🌌 The last third of the night\n\nThe Prophet ﷺ said: «Every night, when the last third remains, our Lord descends to the lowest heaven and says: „Who is calling upon Me, that I may answer him? Who is asking of Me, that I may give him? Who is seeking My forgiveness, that I may forgive him?“»\n📚 al-Bukhari, 1145; Muslim, 758\n\nℹ️ According to the creed of Imam al-Maturidi, this descent is understood without likening Allah to creation, without movement and without asking «how». It is the descent of His mercy and command.\n\nSet an alarm 20 minutes before Fajr. Two rak'ahs and a dua — while the whole world sleeps 🤍"
+        },
+        {
+          "slot": "22:30", "type": "card", "id": "d7_night",
+          "title": "A STEADFAST HEART",
+          "ar": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+          "tr": "Ya Muqallibal-qulub, thabbit qalbi ʿala dinik",
+          "text": "O Turner of hearts, keep my heart firm upon Your religion",
+          "src": "al-Tirmidhi, 2140",
+          "caption": "💚 This is the dua the Prophet ﷺ repeated most often.\n\nIf even he ﷺ asked for steadfastness — how much more do we need it?\n\nGood night 🤍"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-const { chromium } = require('playwright'); const z=require('/home/user/kanal/oformlenie/zakrep.json');
+const { chromium } = require('playwright'); const z=require(__dirname+'/zakrep.json');
 const html=([w,b])=>`<!DOCTYPE html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Noto+Serif:wght@600;700&display=block" rel="stylesheet">
 <style>*{margin:0}body{width:1280px;height:720px;background:radial-gradient(ellipse at 50% 40%,#21466b 0%,#0f2238 60%,#081422 100%);font-family:'Noto Serif';color:#f2d27a;position:relative;overflow:hidden}
@@ -10,5 +10,5 @@ const html=([w,b])=>`<!DOCTYPE html><html><head><meta charset="utf-8">
 </style></head><body><div class="f"></div><div class="f2"></div><div class="m"></div>
 <div class="c ar">السَّلَامُ عَلَيْكُمْ</div><div class="c w">${w}</div><div class="c b">${b}</div></body></html>`;
 (async()=>{const br=await chromium.launch();const p=await br.newPage({viewport:{width:1280,height:720}});
-for(const l of ['ru','kz','qq','uz']){await p.setContent(html(z[l].banner),{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
-await p.screenshot({path:`/home/user/kanal/oformlenie/zakrep_${l}.png`});}await br.close();})();
+for(const l of (process.argv.slice(2).length?process.argv.slice(2):['ru','kz','qq','uz','tj','en'])){await p.setContent(html(z[l].banner),{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
+await p.screenshot({path:__dirname+`/zakrep_${l}.png`});}await br.close();})();

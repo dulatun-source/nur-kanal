@@ -5,7 +5,7 @@ import json, os, sys, glob, urllib.request, uuid
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
-FILES = {l: f'week1_{l}.json' for l in ['ru', 'kz', 'qq', 'uz']}
+FILES = {l: f'week1_{l}.json' for l in ['ru', 'kz', 'qq', 'uz', 'tj', 'en']}
 
 def api(method, fields, photo=None):
     token = os.environ['TELEGRAM_BOT_TOKEN']
@@ -22,12 +22,17 @@ def api(method, fields, photo=None):
     return json.load(urllib.request.urlopen(req, timeout=60))
 
 def find(lang, date, slot):
-    data = json.load(open(os.path.join(ROOT, 'content', FILES[lang])))
-    for d in data['days']:
-        if d['date'] == date:
-            for p in d['posts']:
-                if p['slot'] == slot:
-                    return p
+    path = os.path.join(ROOT, 'content', FILES[lang])
+    if os.path.exists(path):
+        for d in json.load(open(path))['days']:
+            if d['date'] == date:
+                for p in d['posts']:
+                    if p['slot'] == slot:
+                        return p
+    # Ежедневные короткие напоминания (content/napominaniya.json)
+    rem = json.load(open(os.path.join(ROOT, 'content', 'napominaniya.json')))['slots'].get(slot, {})
+    if lang in rem:
+        return {'slot': slot, 'type': 'text', 'id': 'rem_' + slot.replace(':', ''), 'caption': rem[lang]}
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]

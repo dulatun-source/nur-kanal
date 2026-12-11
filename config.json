@@ -16,6 +16,14 @@
     "uz": {
       "brand": "NUR · DUO VA ZIKR",
       "chat_id": "@nur_dua_uz"
+    },
+    "tj": {
+      "brand": "НУР · ДУО ВА ЗИКР",
+      "chat_id": "@nur_dua_tj"
+    },
+    "en": {
+      "brand": "NUR · DUA & DHIKR",
+      "chat_id": "@nur_dua_en"
     }
   }
 }
