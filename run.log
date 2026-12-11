@@ -51,3 +51,7 @@ uz OK
 tj OK
 >> python3 post.py 2026-12-11 11:00 en --tz=Etc/GMT+2
 en OK
+=== 2026-12-11 13:18:07 UTC · push
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-11 08:00 UTC, опоздание 5:18:07.694245
+Asia/Tashkent 2026-12-11 13:00: уже опубликовано вручную — пропуск
