@@ -1,5 +1,5 @@
 {
- "week": "2026-12-18 — 2026-12-24 · Tema: qıyın bolǵanda (aqsha, qarızlar, turaq jay, shańaraq, tashwish)",
+ "week": "2026-12-18 — 2026-12-24 · Tema: qıyın kúnlerde (aqsha, qarız, turaq jay, shańaraq, tashwish)",
  "slots": [
   "06:30",
   "09:00",
@@ -12,42 +12,42 @@
   {
    "date": "2026-12-18",
    "weekday": "juma",
-   "theme": "Shıǵar jol hámme waqıt bar",
+   "theme": "Shıǵar jol álbette bar",
    "posts": [
     {
      "slot": "06:30",
      "type": "card",
      "id": "w2d1_morning",
-     "title": "SALAMATLIQ USHIN DUWA",
+     "title": "SALAMATLIQ DUWASI",
      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
      "tr": "Allahumma inni asʼalukal-ʼafwa wal-ʼafiya fid-dunya wal-axira",
-     "text": "Ey Alla, Sennen bul dúnyada hám aqırette keshirim hám salamatlıq sorayman",
+     "text": "Ey Alla, Sennen dúnya hám aqırette keshirim hám salamatlıq sorayman",
      "src": "Ibn Maja, 3871",
-     "caption": "☀️ Qayırlı tań!\n\nPayǵambarımız ﷺ aytqan: «Alladan Ol salamatlıqtan da jaqsı kóretuǵın hesh nárse soralmaǵan».\n📚 at-Tirmiziy, 3515\n\nQarız, jumıs, shańaraq, densawlıq — bulardıń bári bir sózge sıyadı: «ʼafiya». Búgin onı eń dáslep sora 🤍"
+     "caption": "☀️ Qayırlı tań!\n\nPayǵambarımız ﷺ aytqan: «Alladan soralatuǵın nárseler ishinde Oǵan salamatlıqtan da súyiklirek nárse joq».\n📚 at-Tirmiziy, 3515\n\nQarız da, jumıs ta, shańaraq ta, densawlıq ta — bári bir sózge sıyadı: «ʼafiya». Búgin duwańızdı usınnan baslań 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w2d1_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Kim Alladan qorıqsa, Ol oǵan shıǵar jol beredi hám oǵan kútpegen jerinen rızıq beredi. Al kim Allaǵa tawekel etse, Ol oǵan jetkilikli».\n📚 «At-Talaq» súresi, 65:2–3\n\nBarlıq esikler jabıq sıyaqlı ma? Alla sen hátte bilmeytuǵın esiklerdi ashadı.\n\nSeniń isiń — Onnan qorqıw hám Oǵan tawekel etiw. Shıǵar jol — Onıń qamqorlıǵı 🤍"
+     "caption": "📖 Kúnniń ayatı\n\n«Kim Alladan qorıqsa, Ol oǵan shıǵar jol beredi hám onı oylamaǵan tárepinen rızıqlandıradı. Kim Allaǵa tawekel etse, Ol oǵan jetkilikli».\n📚 «At-Talaq» súresi, 65:2–3\n\nBarlıq esikler jabılıp qalǵanday sezile me? Alla siz hátte oyıńızǵa da keltirmegen esiklerdi ashıp qoyadı.\n\nSizden — Onnan qorqıw hám Oǵan tawekel etiw. Al shıǵar jol — Onıń qolında 🤍"
     },
     {
      "slot": "11:00",
      "type": "text",
      "id": "w2d1_jumua",
-     "caption": "🕌 Juma múbárek!\n\nPayǵambarımız ﷺ juma kúni haqqında aytqan: «Onda bir saat bar: eger musılman bende onı namazda turǵan halında ushıratıp, Alladan bir nárse sorasa, Alla oǵan álbette beredi».\n📚 al-Buxariy, 935; Muslim, 852\n\nQarız, turaq jay, jumıs, shańaraqtaǵı tınıshlıq — búgin tileklerińdi jazıp al hám olardı kún boyı qaytala, ásirese Shom namazınan aldınǵı aqırǵı saatta.\n\n✅ Ǵusıl\n✅ «Al-Kahf» súresi\n✅ Payǵambarımızǵa ﷺ kóp salawat 🤍"
+     "caption": "🕌 Juma múbárek!\n\nPayǵambarımız ﷺ juma kúni haqqında bılay degen: «Onda bir saat bar: musılman bende dál sol saatta namazda turıp Alladan bir nárse sorasa, Alla oǵan álbette beredi».\n📚 al-Buxariy, 935; Muslim, 852\n\nQarız, turaq jay, jumıs, shańaraqtaǵı tınıshlıq — búgin soraytuǵınlarıńızdı jazıp qoyıń hám kún boyı qaytalap turıń, ásirese Shom aldınan, kúnniń aqırǵı saatında.\n\n✅ Ǵusıl\n✅ «Al-Kahf» súresi\n✅ Payǵambarımızǵa ﷺ kóp salawat 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w2d1_evening",
-     "caption": "🌆 Tashwish hám qarızdan qorǵanıw duwası\n\nPayǵambarımız ﷺ jiyi aytatuǵın edi:\n\nAllahumma inni aʼuzu bika minal-hammi wal-hazan, wal-ʼajzi wal-kasal, wal-buxli wal-jubn, wa dalaʼid-dayni wa ǵalabatir-rijal.\n\n«Ey Alla, tashwish hám qayǵıdan, álsizlik hám jalqawlıqtan, sarańlıq hám qorqaqlıqtan, qarız awırlıǵınan hám adamlardıń zulımınan Saǵan panalayman».\n📚 al-Buxariy, 6369\n\nSegiz bálé — bir duwada. Onı yadla 🤲"
+     "caption": "🌆 Ǵam-tashwish hám qarızdan pana tilew\n\nPayǵambarımız ﷺ bul duwanı jiyi oqıytuǵın edi:\n\nAllahumma inni aʼuzu bika minal-hammi wal-hazan, wal-ʼajzi wal-kasal, wal-buxli wal-jubn, wa dalaʼid-dayni wa ǵalabatir-rijal.\n\n«Ey Alla, ǵam hám qayǵıdan, álsizlik hám jalqawlıqtan, sarańlıq hám qorqaqlıqtan, qarız awırlıǵınan hám adamlardıń zulımınan Seniń panańa qashaman».\n📚 al-Buxariy, 6369\n\nSegiz bálége qarsı — bir duwa. Onı yadlap alıń 🤲"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w2d1_story",
-     "caption": "🪨 Úńgirdegi úsh adam\n\nÚsh adam úńgirge panalaǵanda, úlken tas úńgirdiń awzın jawıp qoydı. Shıǵar jol qalmadı.\nOlar: «Bizdi tek bir nárse qutqara aladı — eń ıqlaslı ámellerimiz húrmetine Allaǵa duwa eteyik», dedi.\n\nBirinshisi qartayǵan ata-anasına qalay xızmet etkenin esledi. Ekinshisi — múmkinshiligi bola tura gúnadan qalay tıyılǵanın. Úshinshisi — jumısshınıń haqısın qalay adal saqlap, kóbeytkenin.\nHár duwadan keyin tas jılısıp turdı — hám olar sırtqa shıqtı.\n📚 al-Buxariy, 2272\n\nTuyıqqa tirelseń — tek Alla ushın islegen jaqsı ámelińdi eslep, sol ámel húrmetine Onnan sora 🤲"
+     "caption": "🪨 Úńgirde qalǵan úsh adam\n\nÚsh adam úńgirge kirip panaladı. Sol waqıtta úlken bir tas úńgirdiń awzın jawıp qoydı. Shıǵıp ketiwdiń hesh ilajı qalmadı.\nSonda olar: «Bizdi tek bir nárse qutqaradı — Alla ushın shın ıqlas penen islegen ámellerimizdi wasıyla etip duwa eteyik», dedi.\n\nBirinshisi qartayǵan ata-anasına qalay xızmet etkenin esledi. Ekinshisi — múmkinshiligi bola tura gúnadan qalay tıyılǵanın. Úshinshisi — bir jumısshınıń haqısın qalay amanat saqlap, kóbeytip bergenin.\nHár duwadan keyin tas azǵana jılıstı — hám aqırı olar shıǵıp ketti.\n📚 al-Buxariy, 2272\n\nIslerińiz tuyıqqa tirelip qalsa — tek Allanıń razılıǵı ushın islegen jaqsı ámelińizdi eske alıń hám sol ámelińizdi wasıyla etip Onnan sorań 🤲"
     },
     {
      "slot": "22:30",
@@ -56,9 +56,9 @@
      "title": "QIYINSHILIQTAǴI DUWA",
      "ar": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
      "tr": "La ilaha illa Anta, subhanaka inni kuntu minaz-zalimin",
-     "text": "Sennen basqa iláh joq. Sen pákseń! Haqıyqatında, men zulım etiwshilerden boldım",
+     "text": "Sennen basqa iláh joq, Sen pákseń! Haqıyqatında, men zalımlardan boldım",
      "src": "«Al-Anbiya» súresi, 21:87",
-     "caption": "🌙 Yunustıń (oǵan sálem bolsın) duwası\n\nOl kittiń qarnınıń qarańǵılıǵında, teńizdiń qarańǵılıǵında hám túnniń qarańǵılıǵında duwa etti — hám Alla onı qutqardı.\n\nPayǵambarımız ﷺ aytqan: «Qaysı bir musılman usı duwa menen qanday da bir nárse sorasa, Alla oǵan álbette juwap beredi».\n📚 at-Tirmiziy, 3505\n\nQayırlı tún 🤍"
+     "caption": "🌙 Yunustıń (oǵan sálem bolsın) duwası\n\nOl balıq qarnınıń, teńizdiń hám túnniń qarańǵılıǵında Rabbına jalbarındı — hám Alla onı qutqardı.\n\nPayǵambarımız ﷺ aytqan: «Qaysı bir musılman usı duwa menen bir nárse sorasa, Alla álbette onıń duwasın qabıl etedi».\n📚 at-Tirmiziy, 3505\n\nQayırlı tún 🤍"
     }
    ]
   },
@@ -74,33 +74,33 @@
      "title": "TAŃǴI DUWA",
      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا",
      "tr": "Allahumma inni asʼaluka ʼilman nafiʼan, wa rizqan tayyiban, wa ʼamalan mutaqabbala",
-     "text": "Ey Alla, Sennen paydalı bilim, pák rızıq hám qabıl bolǵan ámeller sorayman",
+     "text": "Ey Alla, Sennen paydalı bilim, pák rızıq hám qabıl bolǵan ámel sorayman",
      "src": "Ibn Maja, 925",
-     "caption": "☀️ Qayırlı tań!\n\nBul duwanı Payǵambarımız ﷺ tańǵı namazdan keyin aytatuǵın edi.\n\nPútkil kún ushın úsh nárse: payda keltiretuǵın bilim, adal tabıs hám Alla qabıl etetuǵın ámeller.\n\nJumıs kúnińdi solardan basla 🤍"
+     "caption": "☀️ Qayırlı tań!\n\nPayǵambarımız ﷺ bamdat namazınan keyin usı duwanı oqıytuǵın edi.\n\nPútkil kún ushın úsh nárse: paydalı bilim, adal rızıq hám Alla qabıl etetuǵın ámel.\n\nJumıs kúnińizdi usı duwa menen baslań 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w2d2_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Biz sizlerdi álbette qorqınısh, ashlıq, mal-múlk, jan hám miywelerdiń kemeyiwi menen sınaymız. Sabırlılarǵa súyinshi ber: olarǵa bálé jetkende: „Haqıyqatında, biz Allanıkimiz hám Oǵan qaytıwshımız“, deydi».\n📚 «Al-Baqara» súresi, 2:155–156\n\nAqshanıń jetispewi — Allanıń seni taslap ketkeniniń belgisi emes. Bul — Ol aldınnan eskertken sınaw.\n\nAl sınawdan keyin — sabırlılarǵa quwanıshlı xabar 🤍"
+     "caption": "📖 Kúnniń ayatı\n\n«Haqıyqatında, Biz sizlerdi qorqınısh, ashlıq hám mal-múlk, jan hám miywelerdiń kemeyiwi menen sınaymız. Sabır etiwshilerge súyinshi ber! Olarǵa musıybet jetkende: „Haqıyqatında, biz Allanıkimiz hám haqıyqatında, biz Oǵan qaytıwshımız“, deydi».\n📚 «Al-Baqara» súresi, 2:155–156\n\nAqshanıń jetispewi Allanıń sizdi taslap qoyǵanın bildirmeydi. Bul — Ol aldınnan xabar bergen sınaw.\n\nAl sınawdıń artında sabır etkenlerge súyinshi bar 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w2d2_rich",
-     "caption": "💰 Kim haqıyqatında bay?\n\nPayǵambarımız ﷺ aytqan: «Baylıq — mal-múlktiń kópliginde emes. Baylıq — bul kewildiń baylıǵı».\n📚 al-Buxariy, 6446; Muslim, 1051\n\nJáne: «Ózlerińizden tómendegilerge qarańlar, ózlerińizden joqarıdaǵılarǵa qaramańlar — sonda Allanıń sizlerge bergen nıǵmetin kemsitpeysizler».\n📚 Muslim, 2963\n\nBúgin basqalardıń dabdabalı turmısı kórsetilgen lentanı jap ta, óz nıǵmetlerińdi sana. Olar oylaǵanıńnan kóp 🤍"
+     "caption": "💰 Haqıyqıy bay kim?\n\nPayǵambarımız ﷺ aytqan: «Baylıq mal-dúnyanıń kópliginde emes. Haqıyqıy baylıq — kewil baylıǵı».\n📚 al-Buxariy, 6446; Muslim, 1051\n\nJáne bir hadiyste: «Ózlerińizden tómendegilerge qarańlar, ózlerińizden joqarıdaǵılarǵa qaramańlar. Sonda Allanıń sizlerge bergen nıǵmetin kemsitpeysizler».\n📚 Muslim, 2963\n\nBúgin basqalardıń dabdabası kórinip turatuǵın lentanı jabıp qoyıń da, óz nıǵmetlerińizdi sanap shıǵıń. Olar oylaǵanıńızdan kóp 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w2d2_evening",
-     "caption": "🌆 Keshki duwa\n\nYa Hayyu, ya Qayyumu, birahmatika astaǵis, aslih li shaʼni kullahu, wa la takilni ila nafsi tarfata ʼayn.\n\n«Ey Tiri, ey Hámmeni basqarıp turıwshı! Seniń rahmetiń menen járdem sorayman: barlıq islerimdi ońla hám meni kóz ashıp-jumǵansha da óz-ózime taslap qoyma».\n📚 an-Nasaiy, «As-Sunan al-kubra», 10405; al-Hakim, 2000\n\nPayǵambarımız ﷺ Fatimaǵa (Alla onnan razı bolsın) bunı tańda hám keshte aytıwdı buyırǵan 🤲"
+     "caption": "🌆 Keshki duwa\n\nYa Hayyu, ya Qayyumu, birahmatika astaǵis, aslih li shaʼni kullahu, wa la takilni ila nafsi tarfata ʼayn.\n\n«Ey Tiri, ey Hámmeni basqarıp turıwshı! Rahmetińnen járdem sorayman: barlıq islerimdi ońlap qoy hám meni kóz ashıp-jumǵansha da óz nápsime taslap qoyma».\n📚 an-Nasaiy, «As-Sunan al-kubra», 10405; al-Hakim, 2000\n\nPayǵambarımız ﷺ Fatimaǵa (Alla onnan razı bolsın) bul duwanı tańda hám keshte oqıwdı tapsırǵan 🤲"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w2d2_story",
-     "caption": "🔥 Ot jaǵılmaǵan úy\n\nAyisha (Alla onnan razı bolsın) aytıp beretuǵın edi: «Eki ay ótetuǵın edi, al Allanıń Elshisiniń ﷺ úylerinde ot jaǵılmaytuǵın edi». Onnan: «Onda nemene menen kún kórdińizler?» dep soradı. Ol: «Qurma hám suw menen», dep juwap berdi.\n📚 al-Buxariy, 2567; Muslim, 2972\n\nAdamlardıń eń jaqsısı, Allaǵa eń súyiklisi usınday jarlılıqta jasadı.\n\nEger házir saǵan tar bolsa — sen Payǵambarımızdıń ﷺ jolı menen baratırsań. Bul — xorlıq emes 🤍"
+     "caption": "🔥 Ot jaǵılmaǵan úy\n\nAyisha (Alla onnan razı bolsın) aytqan edi: «Eki ay ótip ketetuǵın edi, al Allanıń Elshisiniń ﷺ úyinde ot jaǵılmaytuǵın edi». Onnan: «Onda nemene menen kún kórdińizler?» dep soradı. Ol: «Qurma hám suw menen», dedi.\n📚 al-Buxariy, 2567; Muslim, 2972\n\nAdamlardıń eń jaqsısı, Allanıń eń súyikli bendesi usılay jarlı jasaǵan.\n\nHázir qolıńız qısqa bolsa — siz Payǵambarımız ﷺ basıp ótken joldasız. Bunda hesh qanday xorlıq joq 🤍"
     },
     {
      "slot": "22:30",
@@ -111,14 +111,14 @@
      "tr": "Subhanallah ×33 · Álhamdulillah ×33 · Allahu Akbar ×34",
      "text": "Alla pák · Allaǵa hamd bolsın · Alla Ullı",
      "src": "al-Buxariy, 3113; Muslim, 2727",
-     "caption": "🌙 Xızmetshiden jaqsıraq\n\nFatima (Alla onnan razı bolsın) úydegi awır jumıslardan sharshap, ákesinen xızmetshi soradı. Payǵambarımız ﷺ juwap berdi: «Sizlerge xızmetshiden jaqsıraq nárseni kórsetpeyin be? Uyqıǵa jatqanıńızda 33 ret „Subhanallah“, 33 ret „Álhamdulillah“ hám 34 ret „Allahu Akbar“ deńler».\n📚 al-Buxariy, 3113\n\nKún boyı sharshadıń ba? Bul — seniń ertengi kúshiń. Qayırlı tún 🤍"
+     "caption": "🌙 Xızmetshiden de jaqsıraq\n\nFatima (Alla onnan razı bolsın) úydegi awır jumıslardan qıynalıp, ákesinen xızmetshi soradı. Payǵambarımız ﷺ ayttı: «Sizlerge xızmetshiden jaqsıraq nárseni aytayın ba? Tósekke jatqanıńızda 33 ret „Subhanallah“, 33 ret „Álhamdulillah“ hám 34 ret „Allahu Akbar“ deńler».\n📚 al-Buxariy, 3113\n\nKún boyı sharshadıńız ba? Mine usı — ertengi kúnińizdiń kúshi. Qayırlı tún 🤍"
     }
    ]
   },
   {
    "date": "2026-12-20",
    "weekday": "ekshembi",
-   "theme": "Qarızlar",
+   "theme": "Qarız",
    "posts": [
     {
      "slot": "06:30",
@@ -127,44 +127,44 @@
      "title": "BIZGE ALLA JETKILIKLI",
      "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
      "tr": "Hasbunallahu wa niʼmal-Wakil",
-     "text": "Bizge Alla jetkilikli, Ol qanday jaqsı Qamqorshı",
+     "text": "Bizge Alla jetkilikli hám Ol qanday jaqsı Qamqorshı",
      "src": "«Ali ʼImran» súresi, 3:173",
-     "caption": "☀️ Qayırlı tań!\n\nBul sózlerdi Ibrahim (oǵan sálem bolsın) otqa taslanıp atırǵanda ayttı. Olardı Payǵambarımız ﷺ hám onıń sahabaları da olarǵa: «Sizlerge qarsı úlken láshker jıynaldı», delingende aytqan.\n📚 al-Buxariy, 4563\n\nErtengi kún ushın qorqıp tursań — usı sózlerdi ayt hám qolıńnan kelgenin isle 🤍"
+     "caption": "☀️ Qayırlı tań!\n\nIbrahim (oǵan sálem bolsın) otqa taslanıp atırǵanda usı sózlerdi aytqan. Payǵambarımız ﷺ hám sahabalar da, olarǵa «Sizlerge qarsı úlken láshker jıynaldı» delingende, dál usı sózlerdi aytqan.\n📚 al-Buxariy, 4563\n\nErtengi kúnnen tashwishlanıp tursız ba? Usı sózlerdi aytıń da, qolıńızdan kelgenin isleń 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w2d3_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Eger qarızdar qıyınshılıqta bolsa, onıń jaǵdayı jeńillegenshe kútińler. Al eger qarızdı sadaqa retinde keshirseńler, bul sizler ushın jaqsıraq, eger bilseńler».\n📚 «Al-Baqara» súresi, 2:280\n\nEger birew saǵan qarızdar bolsa — múhlet ber. Eger qarızdar sen bolsań — jasırınba, qashan qaytara alatuǵınıńdı adal ayt.\n\nIslam ekewin de qorǵaydı 🤝"
+     "caption": "📖 Kúnniń ayatı\n\n«Eger (qarızdar) tar jaǵdayda bolsa, halı jeńillegenshe oǵan múhlet berińler. Eger (qarızdı) sadaqa etip keshirip jiberseńler, bilseńler, bul ózlerińiz ushın jaqsıraq».\n📚 «Al-Baqara» súresi, 2:280\n\nSizge qarızdar bolǵan adamǵa múhlet beriń. Ózińiz qarızdar bolsańız — adamlardan jasırınıp júrmeń, qashan qaytara alatuǵınıńızdı ras aytıń.\n\nIslam eki tárepiniń de haqın qorǵaydı 🤝"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w2d3_debt",
-     "caption": "📝 Qarızdı qalay alıw kerek\n\nPayǵambarımız ﷺ aytqan: «Kim adamlardıń malın qaytarıw niyeti menen alsa — Alla onıń ornına qaytaradı. Al kim onı ısırap etiw niyeti menen alsa — Alla onı nabıt etedi».\n📚 al-Buxariy, 2387\n\nHázirden-aq ne islew kerek:\n✅ Barlıq qarızlarıńdı jazıp qoy — Quran usılay buyıradı (2:282)\n✅ Hár birin qaytarıwǵa bekkem niyet et\n✅ Azlap bolsa da, turaqlı túrde qaytar\n✅ Bir qarızdı onnan da awırıraq basqa qarız benen jappa\n✅ Hár kúni Alladan sora\n\nQaytarıwǵa ıqlaslı niyet — Alla tárepinen keletuǵın járdemniń yarımı 🤲"
+     "caption": "📝 Qarızdı qalay alıw kerek\n\nPayǵambarımız ﷺ aytqan: «Kim adamlardıń malın qaytarıw niyeti menen alsa, Alla onıń ornına tólep beredi. Kim onı joq etip jiberiw niyeti menen alsa, Alla onı nabıt etedi».\n📚 al-Buxariy, 2387\n\nBúginnen-aq isleń:\n✅ Barlıq qarızlarıńızdı jazıp qoyıń — Quran usıǵan buyıradı (2:282)\n✅ Hár birin qaytarıwǵa bekkem niyet etiń\n✅ Azlap bolsa da, turaqlı qaytarıp barıń\n✅ Bir qarızdı onnan da awırıraq basqa qarız benen jappań\n✅ Hár kúni Alladan sorań\n\nQarızdı qaytarıwǵa shın niyet — Alla járdeminiń yarımı 🤲"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w2d3_evening",
-     "caption": "🌆 Payǵambarımız ﷺ qarızdan nege qorıqqan\n\nNamazda Payǵambarımız ﷺ jiyi aytatuǵın edi: «Allahumma inni aʼuzu bika minal-maʼsami wal-maǵram» — «Ey Alla, gúnadan hám qarızdan Saǵan panalayman».\n\nOnnan nege qarızdan sonsha jiyi panalaytuǵının soradı. Ol: «Adam qarızǵa batsa, sóylese — ótirik aytadı, wáde berse — buzadı», dep juwap berdi.\n📚 al-Buxariy, 832\n\nQarız tek ǵana qaltaǵa emes, iymanǵa da awır. Bul duwanı hár namazda sálem beriwden aldın ayt 🤲"
+     "caption": "🌆 Payǵambarımız ﷺ nege qarızdan pana tileytuǵın edi\n\nPayǵambarımız ﷺ namazda kóp duwa etetuǵın edi: «Allahumma inni aʼuzu bika minal-maʼsami wal-maǵram» — «Ey Alla, gúnadan hám qarızdan Seniń panańa qashaman».\n\nOnnan: «Qarızdan nege sonsha kóp pana tileysiz?» dep soradı. Ol ﷺ ayttı: «Adam qarızdar bolıp qalsa, sóylese — ótirik aytadı, wáde berse — wádesinde turmaydı».\n📚 al-Buxariy, 832\n\nQarız tek qaltanı emes, iymandı da ezedi. Bul duwanı hár namazda sálem beriwden aldın oqıń 🤲"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w2d3_hadith",
-     "caption": "☂️ Qıyamet kúnindegi saya\n\nPayǵambarımız ﷺ aytqan: «Kim qıyınshılıqtaǵı qarızdarǵa múhlet berse yamasa onıń qarızın keshirse, Alla onı Óziniń sayasınan basqa saya bolmaytuǵın Kúni Óz sayasında panalatadı».\n📚 Muslim, 3010\n\nJaqınlarıńnan birewiniń saǵan qarızı bar ma, al onıń házir jaǵdayı qıyın ba?\n\nMúmkin, bul — sol Kúni sayaǵa erisiwiń ushın seniń múmkinshiligiń 🤍"
+     "caption": "☂️ Qıyamet kúnindegi saya\n\nPayǵambarımız ﷺ aytqan: «Kim qıyınshılıqtaǵı qarızdarǵa múhlet berse yamasa onıń qarızın keshirip jiberse, Alla onı Óz sayasınan basqa saya bolmaytuǵın Kúni Óz sayasınıń astına aladı».\n📚 Muslim, 3010\n\nJaqınlarıńızdıń biri sizge qarızdar, al házir jaǵdayı awır ma?\n\nBálkim, bul — sol Kúni sayada bolıwıńız ushın berilgen múmkinshilik 🤍"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w2d3_night",
-     "title": "QARIZ HAQQINDA DUWA",
+     "title": "QARIZ USHIN DUWA",
      "ar": "اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ",
      "tr": "Iqdi ʼannad-dayna wa aǵnina minal-faqr",
-     "text": "Qarızımızdı ótep ber hám bizdi jarlılıqtan qutqar",
+     "text": "Qarızımızdı ótep, bizdi jarlılıqtan ǵárezsiz qıl",
      "src": "Muslim, 2713",
-     "caption": "🌙 Uyqı aldındaǵı duwa — qarız hám jarlılıq haqqında\n\nPayǵambarımız ﷺ uyqı aldında uzın duwa aytıwdı úyretken: «Ey Alla, aspanlardıń Rabbı, jerdiń Rabbı hám ullı Arshtıń Rabbı…». Ol usı sózler menen tamamlanadı.\n📚 Muslim, 2713\n\nUsı tilek penen uyıqla. Alla onı túnde de esitedi 🤍"
+     "caption": "🌙 Uyqı aldınan — qarız hám jarlılıqtan duwa\n\nPayǵambarımız ﷺ uyqı aldınan oqılatuǵın uzın bir duwanı úyretken: «Ey Alla, ey aspanlardıń Rabbı, jerdiń Rabbı hám ullı Arshtıń Rabbı…». Duwa usı sózler menen juwmaqlanadı.\n📚 Muslim, 2713\n\nUsı jalbarınıw menen uyqıǵa ketiń. Alla onı túnde de esitedi 🤍"
     }
    ]
   },
@@ -177,36 +177,36 @@
      "slot": "06:30",
      "type": "card",
      "id": "w2d4_morning",
-     "title": "ÚYDEN SHIQQANDA",
+     "title": "ÚYDEN SHIǴIP ATIRIP",
      "ar": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
      "tr": "Bismillahi, tawakkaltu ʼalallah, wa la hawla wa la quwwata illa billah",
-     "text": "Allanıń atı menen. Allaǵa tawekel ettim. Allanan basqa hesh kimde kúsh hám quwat joq",
+     "text": "Allanıń atı menen. Allaǵa tawekel ettim. Kúsh te, quwat ta tek Alla menen",
      "src": "Abu Dawud, 5095",
-     "caption": "☀️ Qayırlı tań!\n\nPayǵambarımız ﷺ aytqan: úyden shıǵıp baratırıp usı sózlerdi aytqan adamǵa: «Sen tuwrı jolǵa salındıń, saǵan jetkilikli boldı hám sen qorǵaldıń», delinedi — hám shayıtan onnan uzaqlasadı.\n📚 Abu Dawud, 5095; at-Tirmiziy, 3426\n\nJumısqa yamasa jay izlewge shıǵıp baratırsań — usı sózler menen shıq 🤍"
+     "caption": "☀️ Qayırlı tań!\n\nPayǵambarımız ﷺ aytqan: kim úyinen shıǵıp atırıp usı sózlerdi aytsa, oǵan: «Hidayat taptıń, saǵan jetkilikli boldı hám sen qorǵaldıń», delinedi hám shayıtan onnan uzaqlasadı.\n📚 Abu Dawud, 5095; at-Tirmiziy, 3426\n\nJumısqa baratırsız ba yamasa jay izlep shıǵıp atırsız ba — bosaǵadan usı sózler menen atlań 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w2d4_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Alla sizler ushın úylerińizdi tınıshlıq ornı etti».\n📚 «An-Nahl» súresi, 16:80\n\nÚydegi tınıshlıq — bólmelerdiń sanında da, kvartiranıń ózińdiki yamasa ijarada ekeninde de emes. Onı Alla beredi.\n\nQuran oqılatuǵın, tınısh sóylesetuǵın hám «Bismillah» dep birge awqatlanatuǵın úy — qanshelli kishkene bolsa da, berekeli úy 🏠"
+     "caption": "📖 Kúnniń ayatı\n\n«Alla úylerińizdi sizler ushın tınıshlıq ornı etti».\n📚 «An-Nahl» súresi, 16:80\n\nÚydegi tınıshlıq bólmelerdiń sanına da, úydiń ózińizdiki yamasa ijarada ekenine de baylanıslı emes. Onı Alla beredi.\n\nQuran oqılatuǵın, sóz-gápi tınısh bolatuǵın, dasturqanǵa «Bismillah» dep otırılatuǵın úy — qanshelli kishkene bolsa da, berekeli úy 🏠"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w2d4_world",
-     "caption": "🌍 Pútkil dúnya — seniń qolıńda\n\nPayǵambarımız ﷺ aytqan: «Sizlerden kim óz úyinde qáwipsiz, deni saw halda, sol kúnge azıq-awqatı bar bolıp oyansa — oǵan pútkil dúnya berilgendey».\n📚 at-Tirmiziy, 2346\n\nÚsh nárse:\n✅ qáwipsizlik\n✅ densawlıq\n✅ búgingi awqat\n\nEger olar sende bar bolsa — sen oylaǵanıńnan da baysań. Ayt: «Álhamdulillah» 🤍"
+     "caption": "🌍 Pútkil dúnya qolıńızda\n\nPayǵambarımız ﷺ aytqan: «Sizlerden kim óz ornında aman, denesi saw halda tańǵa shıqsa hám qasında bir kúnlik azıǵı bolsa, oǵan pútkil dúnya berilgendey».\n📚 at-Tirmiziy, 2346\n\nÚsh nıǵmet:\n✅ amanlıq\n✅ densawlıq\n✅ búgingi rızıq\n\nOlar sizde bolsa — oylaǵanıńızdan da baysız. «Álhamdulillah» deń 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w2d4_evening",
-     "caption": "🌆 Úyge kirgende\n\nPayǵambarımız ﷺ aytqan: «Adam óz úyine kirip, kirgende hám awqatlanǵanda Allanı eske alsa, shayıtan óz sheriklerine: „Bul jerde sizlerge túnep qalatuǵın orın da, keshki awqat ta joq“, deydi».\n📚 Muslim, 2018\n\nBúgin bosaǵadan atlaǵanda «Bismillah» de. Dasturqanǵa otırǵanda da.\n\nÚy usılay qorǵaladı, hátte ijaradaǵı úy bolsa da, hátte bir bólme bolsa da 🛡"
+     "caption": "🌆 Úyge kirgende\n\nPayǵambarımız ﷺ aytqan: «Adam úyine kirgende hám awqat jegende Allanı zikir etse, shayıtan sheriklerine: „Bul jerde sizlerge túneytuǵın orın da, keshki awqat ta joq“, deydi».\n📚 Muslim, 2018\n\nBúgin bosaǵadan atlaǵanda «Bismillah» deń. Dasturqanǵa otırǵanda da.\n\nÚy usılay qorǵaladı — ijarada bolsa da, bir bólmeli bolsa da 🛡"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w2d4_story",
-     "caption": "🏠 Payǵambarımızdıń ﷺ bólmesi\n\nAyisha (Alla onnan razı bolsın) aytıp beretuǵın edi: «Men Allanıń Elshisiniń ﷺ aldında uyıqlaytuǵın edim, ayaqlarım ol sájde etetuǵın jerde bolatuǵın edi. Ol sájde etkende maǵan tiyetuǵın edi, men ayaqlarımdı jıynap alatuǵın edim, al ol turǵanda — qayta sozatuǵın edim. Ol waqıtları úylerde shıraq joq edi».\n📚 al-Buxariy, 382\n\nBólme sonshelli kishkene ediki, onda zorǵa eki adam sıyatuǵın edi. Biraq usı bólmeden nur pútkil dúnyaǵa tarqaldı.\n\nÚydi metr menen emes, onda ne bolıp atırǵanı menen ólshe 🤍"
+     "caption": "🏠 Payǵambarımızdıń ﷺ hújireleri\n\nAyisha (Alla onnan razı bolsın) aytqan edi: «Men Allanıń Elshisiniń ﷺ aldında jatatuǵın edim, ayaqlarım ol sájde etetuǵın orında bolatuǵın edi. Sájdege barǵanında ayaǵıma tiyetuǵın edi, men ayaqlarımdı jıynap alatuǵın edim, turǵanında qayta sozatuǵın edim. Ol waqıtları úylerde shıraq joq edi».\n📚 al-Buxariy, 382\n\nHújire sonshelli tar ediki, oǵan eki adam zorǵa sıyatuǵın edi. Biraq dál usı hújireden tarqalǵan nur pútkil dúnyaǵa jetti.\n\nÚydi metr menen emes, onda ne bolıp atırǵanı menen ólsheń 🤍"
     },
     {
      "slot": "22:30",
@@ -215,9 +215,9 @@
      "title": "UYQI ALDINDAǴI DUWA",
      "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَكَفَانَا وَآوَانَا فَكَمْ مِمَّنْ لَا كَافِيَ لَهُ وَلَا مُؤْوِيَ",
      "tr": "Ál-hamdu lillahillazi atʼamana wa saqana wa kafana wa awana, fakam mimman la kafiya lahu wa la muʼwi",
-     "text": "Bizdi jegizgen, ishkizgen, mútajlıqtan qutqarǵan hám bizge baspana bergen Allaǵa hamd bolsın. Qanshama adamnıń mútajlıǵın ketiriwshisi de, baspana beriwshisi de joq!",
+     "text": "Bizdi jegizgen, ishkizgen, jetkilikli etken hám baspana bergen Allaǵa hamd bolsın. Qanshama adamnıń jetkilikli etiwshisi de, baspana beriwshisi de joq!",
      "src": "Muslim, 2715",
-     "caption": "🌙 Uyqı aldında — bas panası ushın shúkirlik\n\nPayǵambarımız ﷺ uyqıǵa jatqanda usı sózlerdi aytatuǵın edi.\n\nBúgin birew kóshede uyıqlap atır. Eger seniń jastıǵıń hám diywallarıń bolsa — Allaǵa shúkir et 🤍"
+     "caption": "🌙 Uyqı aldınan — basıńızdaǵı tóbe ushın shúkir\n\nPayǵambarımız ﷺ tósekke jatqanında usı sózlerdi aytatuǵın edi.\n\nBúgin kimdur kóshede túnep atır. Eger sizde jastıq hám tórt diywal bolsa — Allaǵa shúkir etiń 🤍"
     }
    ]
   },
@@ -235,31 +235,31 @@
      "tr": "Rabbijʼalni muqimas-salati wa min zurriyyati, Rabbana wa taqabbal duʼa",
      "text": "Rabbım, meni hám urpaǵımdı namazdı orınlawshılardan qıl. Rabbımız, duwamdı qabıl et",
      "src": "«Ibrahim» súresi, 14:40",
-     "caption": "☀️ Qayırlı tań!\n\nBul — Ibrahimniń (oǵan sálem bolsın) ózi hám balaları ushın etken duwası.\n\nShańaraq ushın soraytuǵın eń jaqsı nárse — olardıń namazda turıwı. Qalǵanı izinen keledi 🤍"
+     "caption": "☀️ Qayırlı tań!\n\nBul duwanı Ibrahim (oǵan sálem bolsın) ózi hám perzentleri haqqında etken.\n\nShańaraq ushın soralatuǵın eń jaqsı nárse — olardıń namazda bekkem bolıwı. Qalǵanı sonıń izinen keledi 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w2d5_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Onıń belgilerinen biri — Ol sizler ushın óz arańızdan juplar jarattı, sizler olarda tınıshlıq tabıwıńız ushın, hám arańızda muhabbat hám meyirim ornattı».\n📚 «Ar-Rum» súresi, 30:21\n\nMuhabbat kúshli bolıwı da, tınısh bolıwı da múmkin. Ol sharshaǵanda — meyirim qaladı.\n\nQıyın waqıtları úy dál sonıń arqasında turadı 🤍"
+     "caption": "📖 Kúnniń ayatı\n\n«Onıń ayatlarınan biri — sizler tınıshlıq tabıwıńız ushın ózlerińizden juplar jaratqanı hám arańızda muhabbat hám rahmet payda etkeni».\n📚 «Ar-Rum» súresi, 30:21\n\nMuhabbat geyde qızǵın, geyde tınısh boladı. Ol sharshaǵanda — meyir-shápáát qaladı.\n\nQıyın kúnlerde úy dál usıǵan súyenip turadı 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w2d5_best",
-     "caption": "👨‍👩‍👧 Sizlerdiń eń jaqsıńız\n\nPayǵambarımız ﷺ aytqan: «Sizlerdiń eń jaqsıńız — óz shańaraǵına eń jaqsı bolǵanıńız. Al men — sizlerdiń ishińizde óz shańaraǵıma eń jaqsısıman».\n📚 at-Tirmiziy, 3895\n\nAqsha az, al sabır onnan da az bolǵanda, eń aldı menen eń jaqın adamlar azap shegedi.\n\nBúgin:\n✅ Dawısıńdı kóterme\n✅ Hayalıńa / kúyewińe raxmet ayt\n✅ Ata-anańa qońıraw et\n✅ Balalarıńdı qushaqla\n\nBul tegin, biraq salmaǵı úlken 🤍"
+     "caption": "👨‍👩‍👧 Sizlerdiń eń jaqsıńız\n\nPayǵambarımız ﷺ aytqan: «Sizlerdiń eń jaqsıńız — shańaraǵına eń jaqsı bolǵanıńız. Al men shańaraǵıma sizlerdiń eń jaqsıńızman».\n📚 at-Tirmiziy, 3895\n\nAqsha az, júyke shıńalǵan kúnlerde birinshi bolıp eń jaqınlarımız azap kóredi.\n\nBúgin:\n✅ Dawısıńızdı kótermeń\n✅ Hayalıńızǵa / kúyewińizge raxmet aytıń\n✅ Ata-anańızǵa qońıraw etiń\n✅ Balalarıńızdı baǵrıńızǵa basıń\n\nBulardıń hesh biri aqsha talap etpeydi, biraq qádiri bahasız 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w2d5_evening",
-     "caption": "🌆 Ata-ana ushın duwa\n\nRabbirhamhuma kama rabbayani saǵira.\n\n«Rabbım, olar meni kishkeneligimde tárbiyalaǵanınday, Sen de olarǵa rahim et».\n📚 «Al-Isra» súresi, 17:24\n\nOlar tiri me yamasa dúnyadan ótti me — seniń duwań olarǵa jetedi.\n\nOnı házir ayt 🤲"
+     "caption": "🌆 Ata-ana haqqında duwa\n\nRabbirhamhuma kama rabbayani saǵira.\n\n«Rabbım, olar meni náreste waqtımda tárbiyalaǵanınday, Sen de olarǵa rahim et».\n📚 «Al-Isra» súresi, 17:24\n\nOlar tiri bolsın yamasa bul dúnyadan ótken bolsın — duwańız olarǵa jetip baradı.\n\nDál házir oqıń 🤲"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w2d5_hadith",
-     "caption": "💞 Eger shańaraqta urıs-janjal bolsa\n\nPayǵambarımız ﷺ aytqan: «Mómin erkek mómin hayalǵa óshpenlik saqlamasın: eger onıń bir minezi unamasa, basqası unaydı».\n📚 Muslim, 1469\n\nUrıs waqtında biz tek jamanın kóremiz. Islam úyretedi: jaqsısın da esle.\n\nHázir ókpelep júrgen adamıńnıń úsh jaqsı qásiyetin jazıp qoy. Ókpe jeńilleydi 🤍"
+     "caption": "💞 Shańaraqta kelispewshilik bolsa\n\nPayǵambarımız ﷺ aytqan: «Mómin erkek mómin hayaldı jek kórmesin: onıń bir minezi unamasa, basqa bir minezi unaydı».\n📚 Muslim, 1469\n\nUrıs waqtında tek jaman táreplerdi kóremiz. Al Islam jaqsı táreplerdi de eske alıwdı úyretedi.\n\nHázir ókpelep júrgen adamıńızdıń úsh jaqsı qásiyetin jazıp shıǵıń. Kewlińiz jumsaradı 🤍"
     },
     {
      "slot": "22:30",
@@ -268,51 +268,51 @@
      "title": "ZAKARIYA DUWASI",
      "ar": "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنْتَ خَيْرُ الْوَارِثِينَ",
      "tr": "Rabbi la tazarni fardan wa Anta xayrul-warisin",
-     "text": "Rabbım, meni jalǵız qaldırma, Sen — miyrasxorlardıń eń jaqsısısań",
+     "text": "Rabbım, meni jalǵız qaldırma. Sen miyrasxorlardıń eń jaqsısısań",
      "src": "«Al-Anbiya» súresi, 21:89",
-     "caption": "🌙 Jalǵız adamlar ushın\n\nZakariya (oǵan sálem bolsın) kóp jıllar perzentsiz júrdi hám usı sózler menen Allaǵa duwa etti. Alla oǵan juwap berip, Yahyanı sıyladı.\n\nEger sen jalǵız bolsań, perzent yamasa shańaraq kútip júrseń — sorawdı toqtatpa. Qayırlı tún 🤍"
+     "caption": "🌙 Jalǵızlıqtan qıynalıp júrgenler ushın\n\nZakariya (oǵan sálem bolsın) uzaq jıllar perzent kórmedi hám Allaǵa usı sózler menen jalbarındı. Alla onıń duwasın qabıl etip, oǵan Yahyanı sıyladı.\n\nJalǵız bolsańız, perzent yamasa shańaraq ármanında júrgen bolsańız — sorawdan toqtamań. Qayırlı tún 🤍"
     }
    ]
   },
   {
    "date": "2026-12-23",
    "weekday": "sárshembi",
-   "theme": "Tashwish hám qayǵı",
+   "theme": "Ǵam hám tashwish",
    "posts": [
     {
      "slot": "06:30",
      "type": "card",
      "id": "w2d6_morning",
-     "title": "BÁLÉ WAQTINDAǴI DUWA",
+     "title": "ǴAMLI ADAMNIŃ DUWASI",
      "ar": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ وَأَصْلِحْ لِي شَأْنِي كُلَّهُ لَا إِلَهَ إِلَّا أَنْتَ",
      "tr": "Allahumma rahmataka arju, fala takilni ila nafsi tarfata ʼayn, wa aslih li shaʼni kullahu, la ilaha illa Ant",
-     "text": "Ey Alla, Seniń rahmetińnen úmit etemen. Meni kóz ashıp-jumǵansha da óz-ózime taslap qoyma hám barlıq islerimdi ońla. Sennen basqa iláh joq",
+     "text": "Ey Alla, rahmetińnen úmitlimen. Meni kóz ashıp-jumǵansha da nápsime taslap qoyma, barlıq islerimdi ońla. Sennen basqa iláh joq",
      "src": "Abu Dawud, 5090",
-     "caption": "☀️ Qayırlı tań!\n\nPayǵambarımız ﷺ bul sózlerdi «bálé jetken adamnıń duwası» dep atadı.\n\nEger tańerteń turıw awır bolsa, tashwish tańǵı awqattan aldın-aq basıp tursa — solardan basla 🤍"
+     "caption": "☀️ Qayırlı tań!\n\nPayǵambarımız ﷺ bul sózlerdi «ǵamǵa batqan adamnıń duwası» dep atadı.\n\nTańerteń ornıńızdan turıw awır bolsa, tashwish tańǵı awqattan aldın-aq basıp kelse — kúnińizdi usı duwa menen baslań 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w2d6_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Haqıyqatında, qıyınshılıq penen birge — jeńillik bar. Haqıyqatında, qıyınshılıq penen birge — jeńillik bar».\n📚 «Ash-Sharh» súresi, 94:5–6\n\nAlla bunı eki ret qaytaladı. Ibn Abbas aytatuǵın edi: bir qıyınshılıq eki jeńillikti jeńe almaydı.\n\nHázir seni basıp turǵan nárse — máńgi emes 🤍"
+     "caption": "📖 Kúnniń ayatı\n\n«Haqıyqatında, qıyınshılıq penen birge jeńillik bar. Haqıyqatında, qıyınshılıq penen birge jeńillik bar».\n📚 «Ash-Sharh» súresi, 94:5–6\n\nAlla bunı eki ret qaytaladı. Ibn Abbas aytqan eken: bir qıyınshılıq eki jeńillikti hesh qashan jeńe almaydı.\n\nHázir sizdi ezip turǵan nárse máńgi emes 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w2d6_pain",
-     "caption": "🩹 Hesh bir kóz jas biykarǵa ketpeydi\n\nPayǵambarımız ﷺ aytqan: «Musılmanǵa ne jetse de — sharshaw, kesel, tashwish, qayǵı, ziyan yamasa ǵam, hátte tiken kirse de — Alla usınıń menen onıń gúnaların álbette óshiredi».\n📚 al-Buxariy, 5641; Muslim, 2573\n\nQarızlar sebepli uyqısız túnler, urıs-janjal sebepli tókken kóz jaslar, balalar ushın qorqınısh — bulardıń bári jazıladı, hesh nárse joǵalmaydı.\n\nSabır et hám sora. Alla kórip tur 🤍"
+     "caption": "🩹 Hesh bir kóz jas biykarǵa ketpeydi\n\nPayǵambarımız ﷺ aytqan: «Musılmanǵa jetetuǵın hár qanday sharshaw, kesel, tashwish, qayǵı, azar hám ǵam, hátte oǵan kirgen tiken de — Alla sol sebepli álbette onıń gúnaların óshiredi».\n📚 al-Buxariy, 5641; Muslim, 2573\n\nQarız dártinen uyqısız ótken tún, urıstan keyingi kóz jaslar, balalar ushın tashwish — bári jazılıp baradı, hesh biri biykarǵa ketpeydi.\n\nSabır etiń hám Onnan sorań. Alla kórip tur 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w2d6_evening",
-     "caption": "🌆 Qayǵıdan duwa\n\nPayǵambarımız ﷺ aytqan: kim tómendegi sózlerdi aytsa, Alla onıń qayǵısın ketirip, ornına quwanısh beredi:\n\nAllahumma inni ʼabduka, ibnu ʼabdika, ibnu amatik, nasiyati biyadik, madin fiyya hukmuk, ʼadlun fiyya qadaʼuk. Asʼaluka bikulli ismin huwa lak… an tajʼalal-Qurʼana rabiʼa qalbi, wa nura sadri, wa jalaʼa huzni, wa zahaba hammi.\n\n«Ey Alla, men Seniń bendeńmen, Seniń bendeńniń ulıman, Seniń kúńińniń ulıman. Taǵdirim Seniń qolıńda… Qurandı júregimniń báhári, kókiregimniń nurı, qayǵımnıń ketiwi hám tashwishimniń joǵalıwı qıl».\n📚 Ahmad, 3712\n\nKeminde aqırǵı bólimin yadla 🤲"
+     "caption": "🌆 Ǵam-qayǵını ketiretuǵın duwa\n\nPayǵambarımız ﷺ aytqan: kim tómendegi sózlerdi aytsa, Alla onıń ǵam-qayǵısın ketirip, ornına quwanısh beredi:\n\nAllahumma inni ʼabduka, ibnu ʼabdika, ibnu amatik, nasiyati biyadik, madin fiyya hukmuk, ʼadlun fiyya qadaʼuk. Asʼaluka bikulli ismin huwa lak… an tajʼalal-Qurʼana rabiʼa qalbi, wa nura sadri, wa jalaʼa huzni, wa zahaba hammi.\n\n«Ey Alla, men Seniń bendeńmen, bendeńniń ulıman, kúńińniń ulıman. Taǵdirim Seniń qolıńda… Qurandı júregimniń báhári, kókiregimniń nurı, qayǵımnıń ketiwine hám ǵamımnıń joǵalıwına sebep qıl».\n📚 Ahmad, 3712\n\nKeminde aqırǵı bólimin yadlap alıń 🤲"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w2d6_story",
-     "caption": "🌧 Yaqubtıń (oǵan sálem bolsın) kóz jasları\n\nYaqub Yusuftan, keyin ekinshi ulınan ayrıldı. Jılay-jılay kózleri kórmey qaldı. Biraq ol: «Men qayǵımdı hám muńımdı tek Allaǵa shaǵınaman», dedi. Al ullarına: «Allanıń rahmetinen úmitsiz bolmańlar», dedi.\n📚 «Yusuf» súresi, 12:86–87\n\nJılaw — álsizlik emes. Allaǵa shaǵınıw — gúna emes.\n\nÁlsizlik — bul úmitsizlik. Al Yaqub úmitin úzbedi hám Yusuf penen ushırasıwǵa jetti 🤍"
+     "caption": "🌧 Yaqub (oǵan sálem bolsın) hám kóz jaslar\n\nYaqub dáslep Yusuftan, keyin ekinshi ulınan ayrıldı. Jılay-jılay kózleri aǵarıp ketti. Biraq ol: «Men ǵam-qayǵımdı tek Allaǵa shaǵınaman», dedi. Al ullarına: «Allanıń rahmetinen úmitsiz bolmańlar», dedi.\n📚 «Yusuf» súresi, 12:86–87\n\nJılaw — álsizlik emes. Allaǵa dártińizdi aytıw — gúna emes.\n\nHaqıyqıy álsizlik — úmitsizlik. Al Yaqub úmitin úzbedi hám Yusuf penen diydarlastı 🤍"
     },
     {
      "slot": "22:30",
@@ -321,16 +321,16 @@
      "title": "MAǴAN ALLA JETKILIKLI",
      "ar": "حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
      "tr": "Hasbiyallahu, la ilaha illa huwa, ʼalayhi tawakkaltu, wa huwa Rabbul-ʼarshil-ʼazim",
-     "text": "Maǵan Alla jetkilikli. Onnan basqa iláh joq. Men Oǵan tawekel ettim, Ol — ullı Arshtıń Rabbı",
+     "text": "Maǵan Alla jetkilikli. Onnan basqa iláh joq. Oǵan tawekel ettim. Ol — ullı Arshtıń Rabbı",
      "src": "«At-Tawba» súresi, 9:129",
-     "caption": "🌙 Uyqı aldında\n\nAdamlar Payǵambarımızdan ﷺ júz burǵanda, Alla oǵan usı sózlerdi aytıwdı buyırdı.\n\nSen súyenetuǵın Zat — ullı Arshtıń Rabbı. Tınısh uyıqla 🤍"
+     "caption": "🌙 Uyqı aldınan\n\nAdamlar Payǵambarımızdan ﷺ júz burǵanda, Alla oǵan usı sózlerdi aytıwdı buyırdı.\n\nSiz súyengen Zat — ullı Arshtıń Rabbı. Tınısh uyıqlań 🤍"
     }
    ]
   },
   {
    "date": "2026-12-24",
    "weekday": "piyshembi",
-   "theme": "Tawekel hám shúkirlik",
+   "theme": "Tawekel hám shúkir",
    "posts": [
     {
      "slot": "06:30",
@@ -339,33 +339,33 @@
      "title": "HÁR NAMAZDAN KEYIN",
      "ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
      "tr": "Allahumma aʼinni ʼala zikrika wa shukrika wa husni ʼibadatik",
-     "text": "Ey Alla, Seni eske alıwǵa, Saǵan shúkir etiwge hám Saǵan gózzal ibadat etiwge járdem ber",
+     "text": "Ey Alla, Seni zikir etiwime, Saǵan shúkir etiwime hám gózzal ibadat etiwime járdem ber",
      "src": "Abu Dawud, 1522",
-     "caption": "☀️ Qayırlı tań!\n\nPayǵambarımız ﷺ Muʼazdıń qolınan uslap: «Ey Muʼaz, Allaǵa ant etemen, men seni jaqsı kóremen. Hár namazdan keyin usı sózlerdi aytıwdı taslama», dedi.\n📚 Abu Dawud, 1522\n\nAllanı eske alıw hám Oǵan shúkir etiw ushın da Allanıń járdemi kerek 🤍"
+     "caption": "☀️ Qayırlı tań!\n\nPayǵambarımız ﷺ Muʼazdıń qolınan uslap: «Ey Muʼaz, Allaǵa ant etemen, men seni jaqsı kóremen. Hár namazdan keyin usı sózlerdi aytıwdı taslama», dedi.\n📚 Abu Dawud, 1522\n\nHátte Allanı zikir etiw hám Oǵan shúkir aytıw ushın da Onıń Óziniń járdemi kerek 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w2d7_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Ayt: „Ey óz-ózlerine zulım etip, shekten shıqqan bendelerim! Allanıń rahmetinen úmitsiz bolmańlar. Haqıyqatında, Alla barlıq gúnalardı keshiredi“».\n📚 «Az-Zumar» súresi, 39:53\n\nJolıń qanshelli awır bolsa da, qanshelli qátelesseń de — esik ashıq.\n\nOnı haqıyqatında jabatuǵın jalǵız nárse — úmitsizlik 🤍"
+     "caption": "📖 Kúnniń ayatı\n\n«Aytıń: „Ey óz-ózlerine (gúna menen) zulım etip, shekten shıqqan bendelerim! Allanıń rahmetinen úmitsiz bolmańlar! Haqıyqatında, Alla barlıq gúnalardı keshiredi“».\n📚 «Az-Zumar» súresi, 39:53\n\nJolıńız qanshelli qıyın bolsa da, qansha qáte islegen bolsańız da — esik ashıq.\n\nOnı haqıyqatında jabıp qoyatuǵın jalǵız nárse — úmitsizlik 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w2d7_birds",
-     "caption": "🕊 Quslar sıyaqlı\n\nPayǵambarımız ﷺ aytqan: «Eger sizler Allaǵa tiyisli dárejede tawekel etkenińizde, Ol sizlerge quslarǵa rızıq bergenindey rızıq berer edi: olar tańerteń ash ushıp ketip, keshte toq qaytadı».\n📚 at-Tirmiziy, 2344\n\nDıqqat et: qus uyada otırmaydı. Ol ushıp shıǵadı.\n\nTawekel — bul qolıńnan kelgenniń bárin islep, júregiń menen aylıqqa, baslıqqa yamasa bankke emes, Allaǵa súyeniw 🤍"
+     "caption": "🕊 Quslar sıyaqlı\n\nPayǵambarımız ﷺ aytqan: «Eger Allaǵa haqıyqıy tawekel etseńler, Ol sizlerdi quslardı rızıqlandırǵanınday rızıqlandırar edi: olar tańda ash halda ushıp ketip, keshte qarnı toq qaytadı».\n📚 at-Tirmiziy, 2344\n\nDıqqat etiń: qus uyasında otırıp qalmaydı. Ol ushıp shıǵadı.\n\nTawekel — qolıńızdan kelgenin islep, júregińiz benen aylıqqa da, baslıqqa da, bankke de emes, tek Allaǵa súyeniw 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w2d7_evening",
-     "caption": "🌆 Mómin ushın hámmesi — jaqsılıq\n\nPayǵambarımız ﷺ aytqan: «Móminniń jaǵdayı tańlanarlı: onıń ushın hámmesi jaqsılıq, bul tek móminde ǵana boladı. Eger oǵan quwanısh jetse, shúkir etedi — bul onıń ushın jaqsılıq. Eger oǵan bálé jetse, sabır etedi — bul da onıń ushın jaqsılıq».\n📚 Muslim, 2999\n\nMóminniń «jaman» kúnleri bolmaydı. Shúkirlik kúnleri hám sabır kúnleri boladı 🤍"
+     "caption": "🌆 Mómin ushın hámme nárse jaqsılıq\n\nPayǵambarımız ﷺ aytqan: «Móminniń isi tańlanarlı: onıń hár bir isi ózi ushın jaqsılıq. Bul tek móminge tán. Oǵan quwanısh jetse, shúkir etedi — bul oǵan jaqsılıq boladı. Musıybet jetse, sabır etedi — bul da oǵan jaqsılıq boladı».\n📚 Muslim, 2999\n\nMóminniń «jaman» kúni bolmaydı. Onıń shúkir kúnleri hám sabır kúnleri bar 🤍"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w2d7_friday",
-     "caption": "🌙 Juma túni kirip kiyatır\n\nPayǵambarımız ﷺ aytqan: «Juma kúni hám juma túni maǵan salawattı kóbeytińler».\n📚 al-Bayhaqiy, «As-Sunan al-kubra», 5994\n\nErteń juma:\n✅ Kiyimińdi tayarla hám ǵusılǵa niyet et\n✅ «Al-Kahf» súresi — búgin keshten juma kúni quyash batqanǵa shekem\n✅ Sol saat ushın tileklerińdi jazıp qoy\n\nAllahumma salli ʼala Muhammadin wa ʼala ali Muhammad 🤍"
+     "caption": "🌙 Juma túni kirip kiyatır\n\nPayǵambarımız ﷺ aytqan: «Juma kúni hám juma túni maǵan kóp salawat aytıńlar».\n📚 al-Bayhaqiy, «As-Sunan al-kubra», 5994\n\nErteń juma:\n✅ Kiyimińizdi tayarlap qoyıń, ǵusıl etiwge niyet etiń\n✅ «Al-Kahf» súresi — búgin keshten juma kúni quyash batqansha\n✅ Sol qabıl bolatuǵın saat ushın soraytuǵınlarıńızdı jazıp qoyıń\n\nAllahumma salli ʼala Muhammadin wa ʼala ali Muhammad 🤍"
     },
     {
      "slot": "22:30",
@@ -374,9 +374,9 @@
      "title": "JÁNNET ǴÁZIYNESI",
      "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
      "tr": "La hawla wa la quwwata illa billah",
-     "text": "Allanan basqa hesh kimde kúsh hám quwat joq",
+     "text": "Kúsh te, quwat ta tek Alla menen",
      "src": "al-Buxariy, 6384",
-     "caption": "🌙 Jánnet ǵáziynesi\n\nPayǵambarımız ﷺ aytqan: «Saǵan jánnet ǵáziynelerinen birin kórsetpeyin be? Bul — „La hawla wa la quwwata illa billah“ sózleri».\n📚 al-Buxariy, 6384; Muslim, 2704\n\nKúshiń qalmaǵanda — bunı Allaǵa moyınla. Onıń kúshi seniń kúshiń asha almaytuǵın nárseni ashadı. Qayırlı tún 🤍"
+     "caption": "🌙 Jánnet ǵáziynesi\n\nPayǵambarımız ﷺ ayttı: «Saǵan Jánnet ǵáziynelerinen birin aytayın ba? Ol — „La hawla wa la quwwata illa billah“ sózleri».\n📚 al-Buxariy, 6384; Muslim, 2704\n\nHálińiz qalmaǵanda bunı Allaǵa moyınlań. Sizdiń kúshińiz asha almaǵan nárseni Onıń qúdireti ashadı. Qayırlı tún 🤍"
     }
    ]
   }
