@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Публикация: python3 post.py 2026-12-11 06:30 [ru kz qq] [--dry]
 Токен бота берётся из переменной окружения TELEGRAM_BOT_TOKEN."""
-import json, os, sys, glob, urllib.request, uuid
+import datetime, json, os, sys, glob, urllib.request, uuid
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
@@ -21,7 +21,7 @@ def api(method, fields, photo=None):
     req = urllib.request.Request(url, body, {'Content-Type': f'multipart/form-data; boundary={b}'})
     return json.load(urllib.request.urlopen(req, timeout=60))
 
-def find(lang, date, slot):
+def week_post(lang, date, slot):
     path = os.path.join(ROOT, 'content', FILES[lang])
     if os.path.exists(path):
         for d in json.load(open(path))['days']:
@@ -29,10 +29,19 @@ def find(lang, date, slot):
                 for p in d['posts']:
                     if p['slot'] == slot:
                         return p
+
+def find(lang, date, slot):
+    p = week_post(lang, date, slot)
+    if p:
+        return p
+    # Пятница: в 11:00 выходит пост о джуме, а напоминание 11:00 переезжает на свободный слот 13:00
+    rem_slot = slot
+    if slot == '13:00' and datetime.date.fromisoformat(date).weekday() == 4 and week_post(lang, date, '11:00'):
+        rem_slot = '11:00'
     # Ежедневные короткие напоминания (content/napominaniya.json)
-    rem = json.load(open(os.path.join(ROOT, 'content', 'napominaniya.json')))['slots'].get(slot, {})
+    rem = json.load(open(os.path.join(ROOT, 'content', 'napominaniya.json')))['slots'].get(rem_slot, {})
     if lang in rem:
-        return {'slot': slot, 'type': 'text', 'id': 'rem_' + slot.replace(':', ''), 'caption': rem[lang]}
+        return {'slot': slot, 'type': 'text', 'id': 'rem_' + rem_slot.replace(':', ''), 'caption': rem[lang]}
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
