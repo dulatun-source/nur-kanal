@@ -5,7 +5,6 @@ import datetime, json, os, sys, glob, urllib.request, uuid
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
-FILES = {l: f'week1_{l}.json' for l in ['ru', 'kz', 'qq', 'uz', 'tj', 'en']}
 
 def api(method, fields, photo=None):
     token = os.environ['TELEGRAM_BOT_TOKEN']
@@ -22,8 +21,8 @@ def api(method, fields, photo=None):
     return json.load(urllib.request.urlopen(req, timeout=60))
 
 def week_post(lang, date, slot):
-    path = os.path.join(ROOT, 'content', FILES[lang])
-    if os.path.exists(path):
+    # Ищем во всех неделях: content/week1_ru.json, content/week2_ru.json, ...
+    for path in sorted(glob.glob(os.path.join(ROOT, 'content', f'week*_{lang}.json'))):
         for d in json.load(open(path))['days']:
             if d['date'] == date:
                 for p in d['posts']:
@@ -54,6 +53,8 @@ def main():
         chat = CFG['channels'][lang]['chat_id']
         if p['type'] == 'card':
             img = glob.glob(os.path.join(ROOT, 'out', lang, f"{date}_{slot.replace(':','')}_{p['id']}.png"))
+            if not img:
+                print(f'{lang}: нет поста на {date} {slot} (нет картинки карточки)'); continue
             if dry: print(lang, 'ФОТО', img, len(p['caption'])); continue
             r = api('sendPhoto', {'chat_id': chat, 'caption': p['caption']}, img[0])
         else:
