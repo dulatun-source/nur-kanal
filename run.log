@@ -25,3 +25,12 @@ Asia/Tashkent 2026-12-11 13:00: уже опубликовано вручную �
 Токен: OK @NurDuaZikr_bot
 Слот 2026-12-11 11:00 UTC, опоздание 0:10:06.597131
 Etc/GMT+2 2026-12-11 09:00: уже опубликовано вручную — пропуск
+=== 2026-12-11 11:30:41 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-11 11:30 UTC, опоздание 0:00:42.120551
+>> python3 post.py 2026-12-11 16:30 ru kz qq uz tj --tz=Asia/Tashkent
+ru OK
+kz OK
+qq OK
+uz OK
+tj OK
