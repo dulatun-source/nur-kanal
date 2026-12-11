@@ -9,12 +9,12 @@ on:
   workflow_dispatch:
     inputs:
       at:
-        description: 'Время слота по UTC, HH:MM (Ташкент минус 5 ч)'
-        required: true
+        description: 'now — ближайший слот (так вызывает cron-job.org), или HH:MM по UTC'
+        default: 'now'
       dry:
         description: 'Только проверка, без отправки'
         type: boolean
-        default: true
+        default: false
   push:
     branches: [main]
     paths: ['.github/workflows/autopost.yml', 'autopost.py']
@@ -32,9 +32,17 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: Журнал выполненных слотов
+        run: |
+          if git fetch -q --depth=1 origin autopost-log; then
+            git show FETCH_HEAD:posted.txt > /tmp/posted.txt 2>/dev/null || : > /tmp/posted.txt
+          else
+            : > /tmp/posted.txt
+          fi
       - name: Публикация
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          POSTED_FILE: /tmp/posted.txt
         run: |
           set -o pipefail
           {
@@ -46,7 +54,7 @@ jobs:
             fi
             case "${{ github.event_name }}" in
               schedule) python3 autopost.py "${{ github.event.schedule }}" ;;
-              workflow_dispatch) python3 autopost.py "${{ inputs.at }}" ${{ inputs.dry && '--dry' || '' }} ;;
+              workflow_dispatch) python3 autopost.py "${{ inputs.at || 'now' }}" ${{ inputs.dry && '--dry' || '' }} ;;
               push) python3 autopost.py 08:00 --dry ;;
             esac
           } 2>&1 | tee run.log
@@ -61,4 +69,5 @@ jobs:
             git worktree add -q --orphan -b autopost-log /tmp/log
           fi
           cat run.log >> /tmp/log/run.log 2>/dev/null || echo "нет run.log" >> /tmp/log/run.log
-          cd /tmp/log && git add run.log && git commit -qm "Журнал $(date -u '+%F %H:%M')" && git push -q origin autopost-log
+          cp /tmp/posted.txt /tmp/log/posted.txt 2>/dev/null || true
+          cd /tmp/log && git add run.log posted.txt && git commit -qm "Журнал $(date -u '+%F %H:%M')" && git push -q origin autopost-log
