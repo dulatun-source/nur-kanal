@@ -1,0 +1,384 @@
+{
+ "week": "2026-12-18 — 2026-12-24 · Theme: when life is hard (money, debts, housing, family, anxiety)",
+ "slots": [
+  "06:30",
+  "09:00",
+  "13:00",
+  "16:30",
+  "20:00",
+  "22:30"
+ ],
+ "days": [
+  {
+   "date": "2026-12-18",
+   "weekday": "Friday",
+   "theme": "There is always a way out",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w2d1_morning",
+     "title": "DUA FOR WELL-BEING",
+     "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+     "tr": "Allahumma inni as'alukal-ʿafwa wal-ʿafiyata fid-dunya wal-akhirah",
+     "text": "O Allah, I ask You for pardon and well-being in this world and the Hereafter",
+     "src": "Ibn Majah, 3871",
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ said: «Allah has not been asked for anything more beloved to Him than well-being (ʿafiyah).»\n📚 al-Tirmidhi, 3515\n\nDebts, work, family, health — all of it fits into one word: «ʿafiyah». Ask for it first thing today 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w2d1_ayah",
+     "caption": "📖 Verse of the day\n\n«And whoever fears Allah — He will make for him a way out and provide for him from where he does not expect. And whoever relies upon Allah — then He is sufficient for him.»\n📚 Surah at-Talaq, 65:2–3\n\nFeels like every door is closed? Allah opens doors you don't even know exist.\n\nYour part is to fear Him and rely on Him. The way out is His concern 🤍"
+    },
+    {
+     "slot": "11:00",
+     "type": "text",
+     "id": "w2d1_jumua",
+     "caption": "🕌 Jumu'ah Mubarak!\n\nThe Prophet ﷺ said about Friday: «There is an hour in it: if a Muslim servant happens upon it while standing in prayer and asks Allah for something, Allah will surely give it to him.»\n📚 al-Bukhari, 935; Muslim, 852\n\nA debt, housing, work, peace in the family — write down your requests today and repeat them all day, especially in the last hour before Maghrib.\n\n✅ Ghusl\n✅ Surah al-Kahf\n✅ Plenty of salawat upon the Prophet ﷺ 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w2d1_evening",
+     "caption": "🌆 Dua against anxiety and debt\n\nThe Prophet ﷺ would often say:\n\nAllahumma inni aʿudhu bika minal-hammi wal-hazan, wal-ʿajzi wal-kasal, wal-bukhli wal-jubn, wa dalaʿid-dayni wa ghalabatir-rijal.\n\n«O Allah, I seek refuge in You from anxiety and sorrow, from helplessness and laziness, from miserliness and cowardice, from the burden of debt and from being overpowered by people.»\n📚 al-Bukhari, 6369\n\nEight hardships — in one dua. Learn it 🤲"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w2d1_story",
+     "caption": "🪨 Three men in the cave\n\nThree men took shelter in a cave, and a huge rock blocked the entrance. There was no way out.\nThey said: «Only one thing can save us — let us ask Allah by our most sincere deeds.»\n\nThe first remembered how he cared for his elderly parents. The second — how he held back from a sin even though he could have committed it. The third — how he honestly kept a worker's wages and made them grow.\nAfter each supplication the rock moved — and they walked out.\n📚 al-Bukhari, 2272\n\nWhen you're at a dead end, remember a good deed you did purely for Allah, and ask Him by it 🤲"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w2d1_night",
+     "title": "DUA IN HARDSHIP",
+     "ar": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+     "tr": "La ilaha illa Anta, subhanaka inni kuntu minaz-zalimin",
+     "text": "There is no god but You. Glory be to You! Indeed, I have been of the wrongdoers",
+     "src": "Surah al-Anbiya, 21:87",
+     "caption": "🌙 The dua of Yunus (peace be upon him)\n\nHe called out in the darkness of the whale's belly, the darkness of the sea and the darkness of the night — and Allah saved him.\n\nThe Prophet ﷺ said: «No Muslim calls upon Allah with it for anything except that Allah answers him.»\n📚 al-Tirmidhi, 3505\n\nGood night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Saturday",
+   "theme": "Money and provision",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w2d2_morning",
+     "title": "MORNING DUA",
+     "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا",
+     "tr": "Allahumma inni as'aluka ʿilman nafiʿan, wa rizqan tayyiban, wa ʿamalan mutaqabbala",
+     "text": "O Allah, I ask You for beneficial knowledge, good provision and accepted deeds",
+     "src": "Ibn Majah, 925",
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ would say this dua after the morning prayer.\n\nThree things for the whole day: knowledge that benefits, pure earnings and deeds that Allah accepts.\n\nStart your working day with them 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w2d2_ayah",
+     "caption": "📖 Verse of the day\n\n«And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits. But give good tidings to the patient, who, when disaster strikes them, say: „Indeed we belong to Allah, and indeed to Him we will return.“»\n📚 Surah al-Baqarah, 2:155–156\n\nA shortage of money is not a sign that Allah has abandoned you. It is a test He warned us about in advance.\n\nAnd after the test — good news for the patient 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w2d2_rich",
+     "caption": "💰 Who is truly rich?\n\nThe Prophet ﷺ said: «Richness is not having many possessions. Richness is the richness of the soul.»\n📚 al-Bukhari, 6446; Muslim, 1051\n\nAnd also: «Look at those below you and do not look at those above you — that way you will not belittle Allah's favour upon you.»\n📚 Muslim, 2963\n\nToday, close the feed full of other people's luxury and count your blessings. There are more of them than it seems 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w2d2_evening",
+     "caption": "🌆 Evening dua\n\nYa Hayyu, ya Qayyum, bi rahmatika astaghith, aslih li sha'ni kullahu, wa la takilni ila nafsi tarfata ʿayn.\n\n«O Ever-Living, O Sustainer of all! By Your mercy I seek help: set right all my affairs and do not leave me to myself even for the blink of an eye.»\n📚 an-Nasa'i, «as-Sunan al-Kubra», 10405; al-Hakim, 2000\n\nThe Prophet ﷺ told Fatimah (may Allah be pleased with her) to say this morning and evening 🤲"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w2d2_story",
+     "caption": "🔥 The house where no fire was lit\n\nAisha (may Allah be pleased with her) said: «Two months would pass, and no fire would be lit in the houses of the Messenger of Allah ﷺ.» She was asked: «Then what did you live on?» She said: «Dates and water.»\n📚 al-Bukhari, 2567; Muslim, 2972\n\nThe best of people, the most beloved to Allah, lived in such poverty.\n\nIf things are tight for you right now, you are walking the path of the Prophet ﷺ. There is no humiliation in it 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w2d2_night",
+     "title": "BEFORE SLEEP",
+     "ar": "سُبْحَانَ اللَّهِ ٣٣ · الْحَمْدُ لِلَّهِ ٣٣ · اللَّهُ أَكْبَرُ ٣٤",
+     "tr": "SubhanAllah ×33 · Alhamdulillah ×33 · Allahu Akbar ×34",
+     "text": "Glory be to Allah · All praise is for Allah · Allah is the Greatest",
+     "src": "al-Bukhari, 3113; Muslim, 2727",
+     "caption": "🌙 Better than a servant\n\nFatimah (may Allah be pleased with her) was worn out by hard housework and asked her father for a servant. The Prophet ﷺ replied: «Shall I not show you something better than a servant? When you go to bed, say „SubhanAllah“ 33 times, „Alhamdulillah“ 33 times and „Allahu Akbar“ 34 times.»\n📚 al-Bukhari, 3113\n\nTired after the day? This is your strength for tomorrow. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Sunday",
+   "theme": "Debts",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w2d3_morning",
+     "title": "ALLAH IS ENOUGH FOR US",
+     "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+     "tr": "Hasbunallahu wa niʿmal-wakil",
+     "text": "Allah is sufficient for us, and He is the best Disposer of affairs",
+     "src": "Surah Al ʿImran, 3:173",
+     "caption": "☀️ Good morning!\n\nIbrahim (peace be upon him) said these words when he was being thrown into the fire. And the Prophet ﷺ and his Companions said them too when they were told: «A huge army has gathered against you.»\n📚 al-Bukhari, 4563\n\nWhen you are afraid of tomorrow, say them — and do what is within your power 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w2d3_ayah",
+     "caption": "📖 Verse of the day\n\n«And if someone is in hardship, then let there be postponement until a time of ease. But if you remit it as charity, it is better for you, if only you knew.»\n📚 Surah al-Baqarah, 2:280\n\nIf someone owes you, give them time. If you are the one who owes, don't hide — honestly tell them when you will be able to pay it back.\n\nIslam protects both 🤝"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w2d3_debt",
+     "caption": "📝 How to borrow\n\nThe Prophet ﷺ said: «Whoever takes people's wealth intending to repay it, Allah will repay it for him. And whoever takes it intending to squander it, Allah will ruin him.»\n📚 al-Bukhari, 2387\n\nWhat to do right now:\n✅ Write down all your debts — the Qur'an commands this (2:282)\n✅ Make a firm intention to repay each one\n✅ Repay little by little, but regularly\n✅ Don't pay off one debt with another, even heavier one\n✅ Ask Allah every day\n\nA sincere intention to repay is already half of Allah's help 🤲"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w2d3_evening",
+     "caption": "🌆 Why the Prophet ﷺ feared debt\n\nIn his prayer the Prophet ﷺ would often say: «Allahumma inni aʿudhu bika minal-ma'thami wal-maghram» — «O Allah, I seek refuge in You from sin and from debt.»\n\nHe was asked why he so often sought refuge from debt. He replied: «When a man falls into debt, he speaks and lies, he promises and breaks his promise.»\n📚 al-Bukhari, 832\n\nDebt is heavy not only on the wallet but on faith too. Say this dua in every prayer before the salam 🤲"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w2d3_hadith",
+     "caption": "☂️ Shade on the Day of Judgement\n\nThe Prophet ﷺ said: «Whoever gives respite to a debtor in hardship, or forgives his debt, Allah will shade him in His shade on the Day when there is no shade but His.»\n📚 Muslim, 3010\n\nDoes someone close to you owe you, and they are going through a hard time right now?\n\nPerhaps this is your chance for shade on that Day 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w2d3_night",
+     "title": "DUA FOR DEBT",
+     "ar": "اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ",
+     "tr": "Iqdi ʿannad-dayna wa aghnina minal-faqr",
+     "text": "Settle our debt for us and free us from poverty",
+     "src": "Muslim, 2713",
+     "caption": "🌙 Dua before sleep — for debt and poverty\n\nThe Prophet ﷺ taught a long dua to say before sleep: «O Allah, Lord of the heavens, Lord of the earth and Lord of the Mighty Throne…». It ends with these words.\n📚 Muslim, 2713\n\nFall asleep with this request. Allah hears it at night too 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Monday",
+   "theme": "Housing and home",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w2d4_morning",
+     "title": "LEAVING THE HOUSE",
+     "ar": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+     "tr": "Bismillah, tawakkaltu ʿalallah, wa la hawla wa la quwwata illa billah",
+     "text": "In the name of Allah. I put my trust in Allah. There is no might and no power except with Allah",
+     "src": "Abu Dawud, 5095",
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ said that whoever says these words when leaving his house, it will be said to him: «You are guided, you are sufficed and you are protected», and the shaytan will turn away from him.\n📚 Abu Dawud, 5095; al-Tirmidhi, 3426\n\nHeading out to work or to look for a place to live? Go out with these words 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w2d4_ayah",
+     "caption": "📖 Verse of the day\n\n«And Allah has made for you your homes a place of rest.»\n📚 Surah an-Nahl, 16:80\n\nPeace in a home is not about the number of rooms, or whether the flat is yours or rented. It is Allah who gives it.\n\nA home where the Qur'an is recited, where people speak kindly and eat together with «Bismillah» is already a blessed home, however small it may be 🏠"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w2d4_world",
+     "caption": "🌍 The whole world in your hands\n\nThe Prophet ﷺ said: «Whoever among you wakes up secure in his home, healthy in his body, with food for the day — it is as if the whole world has been given to him.»\n📚 al-Tirmidhi, 2346\n\nThree things:\n✅ safety\n✅ health\n✅ food for today\n\nIf you have them, you are richer than you think. Say: «Alhamdulillah» 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w2d4_evening",
+     "caption": "🌆 When you come home\n\nThe Prophet ﷺ said: «When a man enters his house and remembers Allah as he enters and when he eats, the shaytan says to his companions: „There is no place for you to spend the night here and no dinner.“»\n📚 Muslim, 2018\n\nToday, as you step over the threshold, say «Bismillah». And when you sit down to eat — too.\n\nThis is how a home is protected, even a rented one, even a single room 🛡"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w2d4_story",
+     "caption": "🏠 The room of the Prophet ﷺ\n\nAisha (may Allah be pleased with her) said: «I used to sleep in front of the Messenger of Allah ﷺ with my legs where he prostrated. When he prostrated, he would touch me and I would draw up my legs, and when he stood up, I would stretch them out. And in those days the houses had no lamps.»\n📚 al-Bukhari, 382\n\nThe room was so small that two people barely fit in it. Yet from that room the light reached the whole world.\n\nMeasure a home not in square metres, but by what happens inside it 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w2d4_night",
+     "title": "DUA BEFORE SLEEP",
+     "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَكَفَانَا وَآوَانَا فَكَمْ مِمَّنْ لَا كَافِيَ لَهُ وَلَا مُؤْوِيَ",
+     "tr": "Alhamdu lillahil-ladhi atʿamana wa saqana wa kafana wa awana, fa kam mimman la kafiya lahu wa la mu'wi",
+     "text": "All praise is for Allah, who fed us, gave us drink, sufficed us and gave us shelter. How many there are who have no one to suffice them and no one to shelter them!",
+     "src": "Muslim, 2715",
+     "caption": "🌙 Before sleep — gratitude for a roof over your head\n\nWhen lying down to sleep, the Prophet ﷺ would say these words.\n\nTonight someone is falling asleep on the street. If you have a pillow and walls around you, thank Allah 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "theme": "Family",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w2d5_morning",
+     "title": "DUA FOR THE FAMILY",
+     "ar": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
+     "tr": "Rabbij-ʿalni muqimas-salati wa min dhurriyyati, Rabbana wa taqabbal duʿa'",
+     "text": "My Lord, make me an establisher of prayer, and from my descendants. Our Lord, and accept my supplication",
+     "src": "Surah Ibrahim, 14:40",
+     "caption": "☀️ Good morning!\n\nThis is the dua of Ibrahim (peace be upon him) — for himself and for his children.\n\nThe best thing you can ask for your family is that they stand in prayer. Everything else will follow 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w2d5_ayah",
+     "caption": "📖 Verse of the day\n\n«And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy.»\n📚 Surah ar-Rum, 30:21\n\nLove can be strong, and it can be quiet. When it grows tired, mercy remains.\n\nIn hard times, it is mercy that holds a home together 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w2d5_best",
+     "caption": "👨‍👩‍👧 The best of you\n\nThe Prophet ﷺ said: «The best of you is the one who is best to his family. And I am the best of you to my family.»\n📚 al-Tirmidhi, 3895\n\nWhen money is short and nerves are even shorter, the people closest to us suffer first.\n\nToday:\n✅ Don't raise your voice\n✅ Say thank you to your wife / husband\n✅ Call your parents\n✅ Hug your children\n\nIt costs nothing, but it means a lot 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w2d5_evening",
+     "caption": "🌆 Dua for parents\n\nRabbir-hamhuma kama rabbayani saghira.\n\n«My Lord, have mercy upon them as they brought me up when I was small.»\n📚 Surah al-Isra', 17:24\n\nWhether they are alive or have already passed away, your dua reaches them.\n\nSay it now 🤲"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w2d5_hadith",
+     "caption": "💞 If there is a quarrel in the family\n\nThe Prophet ﷺ said: «Let a believing man not hate a believing woman: if he dislikes one of her traits, he will be pleased with another.»\n📚 Muslim, 1469\n\nIn a quarrel we see only the bad. Islam teaches: remember the good as well.\n\nWrite down three good qualities of the person you are hurt by right now. The hurt will become lighter 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w2d5_night",
+     "title": "THE DUA OF ZAKARIYYA",
+     "ar": "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنْتَ خَيْرُ الْوَارِثِينَ",
+     "tr": "Rabbi la tadharni fardan wa Anta khayrul-warithin",
+     "text": "My Lord, do not leave me alone, and You are the best of inheritors",
+     "src": "Surah al-Anbiya, 21:89",
+     "caption": "🌙 For those who are alone\n\nZakariyya (peace be upon him) was without children for many years, and he turned to Allah with these words. Allah answered him and granted him Yahya.\n\nIf you are alone, or waiting for children or a family, don't stop asking. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Wednesday",
+   "theme": "Anxiety and sorrow",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w2d6_morning",
+     "title": "DUA IN DISTRESS",
+     "ar": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ وَأَصْلِحْ لِي شَأْنِي كُلَّهُ لَا إِلَهَ إِلَّا أَنْتَ",
+     "tr": "Allahumma rahmataka arju, fa la takilni ila nafsi tarfata ʿayn, wa aslih li sha'ni kullahu, la ilaha illa Ant",
+     "text": "O Allah, it is Your mercy that I hope for. Do not leave me to myself even for the blink of an eye, and set right all my affairs. There is no god but You",
+     "src": "Abu Dawud, 5090",
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ called these words «the dua of the one in distress».\n\nIf it's hard to get up in the morning and anxiety weighs on you even before breakfast, start with them 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w2d6_ayah",
+     "caption": "📖 Verse of the day\n\n«For indeed, with hardship comes ease. Indeed, with hardship comes ease.»\n📚 Surah ash-Sharh, 94:5–6\n\nAllah repeated it twice. Ibn ʿAbbas said: one hardship will not overcome two eases.\n\nWhat weighs on you now is not forever 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w2d6_pain",
+     "caption": "🩹 Not a single tear is wasted\n\nThe Prophet ﷺ said: «No fatigue, illness, anxiety, sorrow, harm or grief befalls a Muslim — not even the prick of a thorn — except that Allah wipes away his sins by it.»\n📚 al-Bukhari, 5641; Muslim, 2573\n\nA sleepless night over debts, tears after a quarrel, fear for your children — all of it is recorded, and nothing is lost.\n\nBe patient and keep asking. Allah sees 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w2d6_evening",
+     "caption": "🌆 Dua against sorrow\n\nThe Prophet ﷺ said that Allah will remove the sorrow and replace it with joy for whoever says:\n\nAllahumma inni ʿabduk, ibnu ʿabdik, ibnu amatik, nasiyati bi yadik, madin fiyya hukmuk, ʿadlun fiyya qada'uk. As'aluka bi kullismin huwa lak… an tajʿalal-Qur'ana rabiʿa qalbi, wa nura sadri, wa jala'a huzni, wa dhahaba hammi.\n\n«O Allah, I am Your servant, son of Your male servant and son of Your female servant. My forelock is in Your hand… Make the Qur'an the spring of my heart, the light of my chest, the removal of my sorrow and the departure of my anxiety.»\n📚 Ahmad, 3712\n\nLearn at least the last part 🤲"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w2d6_story",
+     "caption": "🌧 The tears of Yaʿqub (peace be upon him)\n\nYaʿqub lost Yusuf, and then a second son. He wept until he went blind. But he said: «I only complain of my grief and sorrow to Allah.» And to his sons: «Do not despair of the mercy of Allah.»\n📚 Surah Yusuf, 12:86–87\n\nCrying is not weakness. Complaining to Allah is not a sin.\n\nWeakness is despair. And Yaʿqub did not despair — he lived to be reunited with Yusuf 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w2d6_night",
+     "title": "ALLAH IS ENOUGH FOR ME",
+     "ar": "حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+     "tr": "Hasbiyallahu, la ilaha illa huwa, ʿalayhi tawakkaltu, wa huwa Rabbul-ʿArshil-ʿAzim",
+     "text": "Allah is sufficient for me. There is no god but He. Upon Him I rely, and He is the Lord of the Mighty Throne",
+     "src": "Surah at-Tawbah, 9:129",
+     "caption": "🌙 Before sleep\n\nAllah commanded the Prophet ﷺ to say these words when people turned away from him.\n\nThe One you lean on is the Lord of the Mighty Throne. Sleep in peace 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "theme": "Reliance and gratitude",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w2d7_morning",
+     "title": "AFTER EVERY PRAYER",
+     "ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+     "tr": "Allahumma aʿinni ʿala dhikrika wa shukrika wa husni ʿibadatik",
+     "text": "O Allah, help me to remember You, to thank You and to worship You in the best way",
+     "src": "Abu Dawud, 1522",
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ took Muʿadh by the hand and said: «O Muʿadh, by Allah, I love you. Do not leave these words after every prayer.»\n📚 Abu Dawud, 1522\n\nEven to remember Allah and thank Him, we need His help 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w2d7_ayah",
+     "caption": "📖 Verse of the day\n\n«Say: „O My servants who have transgressed against themselves! Do not despair of the mercy of Allah. Indeed, Allah forgives all sins.“»\n📚 Surah az-Zumar, 39:53\n\nNo matter how hard your path has been and how many mistakes you have made — the door is open.\n\nDespair is the only thing that truly closes it 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w2d7_birds",
+     "caption": "🕊 Like the birds\n\nThe Prophet ﷺ said: «If you were to rely upon Allah as He truly deserves, He would provide for you as He provides for the birds: they go out hungry in the morning and return full in the evening.»\n📚 al-Tirmidhi, 2344\n\nNotice: the bird does not sit in its nest. It flies out.\n\nReliance (tawakkul) means doing everything you can while your heart relies on Allah — not on your salary, your boss or the bank 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w2d7_evening",
+     "caption": "🌆 Everything is good for the believer\n\nThe Prophet ﷺ said: «How amazing is the affair of the believer: all of it is good for him, and this is so for no one but the believer. If something good happens to him, he is grateful — and that is good for him. If hardship befalls him, he is patient — and that is good for him.»\n📚 Muslim, 2999\n\nA believer has no «bad» days. There are days of gratitude and days of patience 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w2d7_friday",
+     "caption": "🌙 The night of Friday is coming\n\nThe Prophet ﷺ said: «Send abundant blessings upon me on Friday and on the night of Friday.»\n📚 al-Bayhaqi, «as-Sunan al-Kubra», 5994\n\nTomorrow is Jumu'ah:\n✅ Prepare your clothes and the intention for ghusl\n✅ Surah al-Kahf — from this evening until sunset on Friday\n✅ Write down your requests for that special hour\n\nAllahumma salli ʿala Muhammadin wa ʿala ali Muhammad 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w2d7_night",
+     "title": "A TREASURE OF PARADISE",
+     "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+     "tr": "La hawla wa la quwwata illa billah",
+     "text": "There is no might and no power except with Allah",
+     "src": "al-Bukhari, 6384",
+     "caption": "🌙 A treasure of Paradise\n\nThe Prophet ﷺ said: «Shall I not point you to one of the treasures of Paradise? It is the words „La hawla wa la quwwata illa billah“.»\n📚 al-Bukhari, 6384; Muslim, 2704\n\nWhen you have no strength left, admit it to Allah. His strength will open what yours cannot. Good night 🤍"
+    }
+   ]
+  }
+ ]
+}
