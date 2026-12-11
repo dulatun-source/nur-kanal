@@ -1,0 +1,396 @@
+{
+ "week": "2027-01-01 — 2027-01-07 · Theme: the power of dua (dua is worship, times when dua is answered, a dua for your problem, fear and tawakkul)",
+ "slots": [
+  "06:30",
+  "09:00",
+  "13:00",
+  "16:30",
+  "20:00",
+  "22:30"
+ ],
+ "days": [
+  {
+   "date": "2027-01-01",
+   "weekday": "Friday",
+   "theme": "Dua is worship itself",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d1_morning",
+     "title": "DUA OF ACCEPTANCE",
+     "ar": "رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ",
+     "tr": "Rabbana taqabbal minna, innaka Antas-Samiʿul-ʿAlim",
+     "text": "Our Lord, accept from us. Indeed, You are the All-Hearing, the All-Knowing",
+     "src": "Surah al-Baqarah, 2:127",
+     "caption": "☀️ Good morning!\n\nIbrahim and Ismaʿil (peace be upon them) said these words as they raised the foundations of the Kaʿbah. Though they were building the greatest house on earth, they did not boast — they only asked that it be accepted.\n\nToday many people start counting a new year. But a Muslim's time is measured not by calendar pages, but by deeds. What matters most is not how much we did, but whether it was accepted 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d1_ayah",
+     "caption": "📖 Verse of the day\n\n«Say: „My Lord would not care for you, were it not for your supplication…“»\n📚 Surah al-Furqan, 25:77\n\nA servant's worth with Allah lies in turning to Him and asking of Him.\n\nDon't be shy to ask. Be afraid of ever stopping asking Him 🤍"
+    },
+    {
+     "slot": "11:00",
+     "type": "text",
+     "id": "w4d1_jumua",
+     "caption": "🕌 Jumu'ah Mubarak!\n\nThe Prophet ﷺ said: «Whoever takes a bath (ghusl) on Friday, purifies himself as much as he can, applies oil or puts on whatever perfume he has at home, then goes out to the mosque and does not separate two people, then prays whatever has been written for him, and keeps silent while the imam delivers the khutbah — his sins between that Friday and the next will be forgiven.»\n📚 al-Bukhari, 883\n\nToday:\n✅ Ghusl and perfume\n✅ Not stepping over people in the mosque\n✅ Listening to the khutbah in silence, without your phone\n✅ At the end of the day — dua. Tell Allah about the problem on your heart 🤲"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d1_evening",
+     "caption": "🌆 Dua is worship itself\n\nThe Prophet ﷺ said: «Dua is worship.» Then he recited this verse: «Your Lord has said: „Call upon Me, and I will answer you. Indeed, those who are too proud to worship Me will enter Hell, humiliated.“»\n📚 Abu Dawud, 1479; al-Tirmidhi, 2969; Surah Ghafir, 40:60\n\nDua is not only for when trouble strikes. Every time you raise your hands, you worship Him, saying: «I am weak, and You are All-Powerful.»\n\nStarting this week, a new series on the channel: «🆘 A dua for your problem». Each post — a real-life problem and an authentic dua for it 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d1_story",
+     "caption": "🌙 The hasty dua\n\nThe Prophet ﷺ heard a man making dua in his prayer. He did not praise Allah, nor did he send salawat upon the Prophet ﷺ. So he said: «This man has been hasty.» Then he called him and said: «When one of you makes dua, let him begin by praising and glorifying his Lord, then send salawat upon the Prophet, and then ask for whatever he wishes.»\n📚 Abu Dawud, 1481; al-Tirmidhi, 3477\n\nThe order of dua:\n1️⃣ Praise and glorify Allah\n2️⃣ Salawat upon the Prophet ﷺ\n3️⃣ Then — your need\n\nToday is Friday. Send plenty of salawat and make your dua in this order 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d1_night",
+     "title": "REFUGE FROM FOUR",
+     "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ وَمِنْ قَلْبٍ لَا يَخْشَعُ وَمِنْ نَفْسٍ لَا تَشْبَعُ وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا",
+     "tr": "Allahumma inni aʿudhu bika min ʿilmin la yanfaʿ, wa min qalbin la yakhshaʿ, wa min nafsin la tashbaʿ, wa min daʿwatin la yustajabu laha",
+     "text": "O Allah, I seek refuge in You from useless knowledge, a heart without humility, a soul never satisfied and a dua not answered",
+     "src": "Muslim, 2722",
+     "caption": "🌙 Refuge from an unanswered dua\n\nZayd ibn Arqam (may Allah be pleased with him) narrated that the Prophet ﷺ used to say this dua.\n📚 Muslim, 2722\n\nNotice: he ﷺ sought refuge even from a dua that is not answered. Having your dua answered is also a blessing from Allah. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Saturday",
+   "theme": "A peaceful night",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d2_morning",
+     "title": "FOUR PHRASES",
+     "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
+     "tr": "SubhanAllahi wa bihamdihi ʿadada khalqihi wa rida nafsihi wa zinata ʿarshihi wa midada kalimatih",
+     "text": "Glory and praise be to Allah, as many as His creation, as much as pleases Him, the weight of His Throne and the ink of His words",
+     "src": "Muslim, 2726",
+     "caption": "☀️ Good morning!\n\nOne day the Prophet ﷺ left Juwayriyah (may Allah be pleased with her) early in the morning. After Fajr she was sitting on her prayer mat doing dhikr. When he came back in the late morning, she was still sitting the same way. He said: «After I left you, I said four phrases three times. If they were weighed against all you have said since morning, they would outweigh it.»\n\nEven if you have little time, don't go without dhikr. In the morning — three times 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d2_ayah",
+     "caption": "📖 Verse of the day\n\n«And among His signs is your sleep by night and by day, and your seeking of His bounty. Indeed, in that are signs for people who listen.»\n📚 Surah ar-Rum, 30:23\n\nSleep is not something ordinary — it is a sign of Allah. Those who have lost their sleep know its value best.\n\nFor those whose nights are restless, there is a helpful post today at 16:30 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w4d2_dream",
+     "caption": "🌘 If you have a bad dream\n\nThe Prophet ﷺ said: «A good dream is from Allah, and a bad dream is from Shaytan. Whoever sees something he dislikes, let him spit lightly to his left three times and seek refuge with Allah from its evil — then it will not harm him.»\n📚 Muslim, 2261, 2262\n\nWhat to do:\n✅ Spit lightly to your left three times\n✅ «Aʿudhu billahi minash-shaytanir-rajim» — three times\n✅ Turn over onto your other side\n✅ Don't tell anyone about the dream\n\nThere is no need to run to dream interpreters or to live in fear of a dream. The Prophet ﷺ said: «It will not harm you» 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d2_problem",
+     "caption": "🆘 A dua for your problem\n\nThe problem: you wake up at night in fear, your heart is pounding, and panic keeps you from falling asleep again.\n\nThe Prophet ﷺ said: «When one of you is frightened in his sleep, let him say: „Aʿudhu bi kalimatillahit-tammati min ghadabihi wa ʿiqabihi wa sharri ʿibadih, wa min hamazatish-shayatini wa an yahdurun“ — and it will not harm him.»\n📚 Abu Dawud, 3893; al-Tirmidhi, 3528\n\nWhen and how:\n✅ When you wake up frightened — right away, without rushing\n✅ Before lying down again — once more\n✅ Keep up the dhikr in your heart until you fall asleep\n\nIf the panic keeps coming back, see a doctor as well. Dua does not rule out treatment 🤍\n\nThe full text of the dua 👇",
+     "more": [
+      "🤲 Refuge from fear at night\n\nأَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ غَضَبِهِ وَعِقَابِهِ وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ\n\nAʿudhu bi kalimatillahit-tammati min ghadabihi wa ʿiqabihi wa sharri ʿibadih, wa min hamazatish-shayatini wa an yahdurun\n\n«I seek refuge in the perfect words of Allah from His anger and His punishment, from the evil of His servants, from the whisperings of the devils, and from their coming to me»\n📚 Abu Dawud, 3893; al-Tirmidhi, 3528"
+     ]
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d2_hadith",
+     "caption": "🌌 If you wake up at night\n\nThe Prophet ﷺ said: «Whoever wakes up at night and says: „La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shay'in qadir. Alhamdu lillah, wa subhanallah, wa la ilaha illallah, wallahu akbar, wa la hawla wa la quwwata illa billah“, and then says „Allahummaghfir li“ or makes dua — he will be answered. And if he makes wudu and prays, his prayer will be accepted.»\n📚 al-Bukhari, 1154\n\nCan't sleep, and your hand is reaching for your phone? Instead, say this dhikr and ask for the need on your heart.\n\nA sleepless night can become a moment when your dua is answered 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d2_night",
+     "title": "DUA FOR PARDON",
+     "ar": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+     "tr": "Allahumma innaka ʿAfuwwun tuhibbul-ʿafwa faʿfu ʿanni",
+     "text": "O Allah, indeed You are the One who pardons, You love to pardon, so pardon me",
+     "src": "al-Tirmidhi, 3513; Ibn Majah, 3850",
+     "caption": "🌙 Aisha (may Allah be pleased with her) asked: «O Messenger of Allah, if I know which night is Laylat al-Qadr, what should I say?» He ﷺ taught her this dua.\n📚 al-Tirmidhi, 3513\n\nDon't carry the day's mistakes and shortcomings around in your heart. Hand them over to Allah and sleep in peace. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Sunday",
+   "theme": "Dua made with patience",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d3_morning",
+     "title": "DUA FOR PARADISE",
+     "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ",
+     "tr": "Allahumma inni as'alukal-jannata wa aʿudhu bika minan-nar",
+     "text": "O Allah, I ask You for Paradise and I seek refuge in You from the Fire",
+     "src": "Abu Dawud, 792",
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ asked a man: «What do you say in your prayer?» He said: «I recite the tashahhud, then I say: „O Allah, I ask You for Paradise and I seek refuge in You from the Fire.“ I don't know your long duas well, nor those of Muʿadh.» He said: «Our duas also revolve around this.»\n📚 Abu Dawud, 792\n\nEven if you don't know beautiful words, don't hold back from dua. Allah looks at sincerity 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d3_ayah",
+     "caption": "📖 Verse of the day\n\n«…Indeed, they used to hasten to good deeds and call upon Us in hope and fear, and they were humble before Us.»\n📚 Surah al-Anbiya, 21:90\n\nThis verse is about Zakariyya (peace be upon him) and his family. Allah gave him a child in his old age and named the reason: they hastened to good and called upon Him in hope and fear.\n\nLet your dua hold both hope and fear 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w4d3_three",
+     "caption": "🎁 No dua is ever wasted\n\nThe Prophet ﷺ said: «Any Muslim who makes a dua that contains no sin and no cutting of family ties, Allah gives him one of three things: either He answers his dua quickly, or He stores it up for him in the Hereafter, or He turns away from him an equal amount of evil.» The Companions said: «Then we will make plenty of dua.» He said: «Allah gives even more.»\n📚 Ahmad, 11133\n\nHas what you asked for not come yet? Perhaps it has turned a calamity away from you, or it is being kept for you in the Hereafter.\n\nKeep asking 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d3_evening",
+     "caption": "🌆 Don't be hasty\n\nThe Prophet ﷺ said: «The dua of each of you is answered as long as he is not hasty and does not say: „I made dua, but it was not answered.“»\n📚 al-Bukhari, 6340; Muslim, 2735\n\nIn the narration of Muslim, haste is explained as saying «I made dua and made dua, but I didn't see it answered», then growing tired and giving up dua.\n\nZakariyya (peace be upon him) asked for a child until he grew old. Yaʿqub (peace be upon him) did not lose hope for years.\n\nThe dua you gave up on — start it again today 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d3_power",
+     "caption": "💫 The power of dua\n\nThe trial of Ayyub (peace be upon him)\n\nAllah had given Ayyub (peace be upon him) wealth, family and health. Then He put him through a severe trial: according to the scholars of tafsir, he lost his wealth and his children, and he himself lay ill for many long years. He was patient and did not complain.\n\nAt last he called out to his Lord: «Harm has touched me, and You are the Most Merciful of the merciful.»\n\nHe neither complained nor demanded — he simply told of his state and remembered Allah's mercy. The answer came: «So We answered him, removed the harm that was upon him, and gave him back his family, and the like of them along with them — as a mercy from Us and a reminder for those who worship.»\n📚 Surah al-Anbiya, 21:83–84\n\nAllah told him to strike the ground with his foot — cool water gushed out, he washed in it and was healed. Allah said of him: «We found him patient. What an excellent servant! Indeed, he constantly turned to Allah.»\n📚 Surah Sad, 38:42–44\n\nHowever long the trial lasts, the door of dua never closes 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d3_night",
+     "title": "DUA OF AYYUB (AS)",
+     "ar": "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ",
+     "tr": "Anni massaniyad-durru wa Anta arhamur-rahimin",
+     "text": "(My Lord,) harm has touched me, and You are the Most Merciful of the merciful",
+     "src": "Surah al-Anbiya, 21:83",
+     "caption": "🌙 Tell Allah about your pain\n\nAfter long years of illness and loss, Ayyub (peace be upon him) called upon his Lord with these words. Allah answered his dua.\n\nComplain to Allah, not to people. If you are ill, exhausted or going through a hard time, make dua with these words tonight. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "Monday",
+   "theme": "Knowledge, exams and important tasks",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d4_morning",
+     "title": "DUA FOR KNOWLEDGE",
+     "ar": "اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي وَعَلِّمْنِي مَا يَنْفَعُنِي وَزِدْنِي عِلْمًا",
+     "tr": "Allahummanfaʿni bima ʿallamtani, wa ʿallimni ma yanfaʿuni, wa zidni ʿilma",
+     "text": "O Allah, benefit me through what You have taught me, teach me what will benefit me, and increase me in knowledge",
+     "src": "al-Tirmidhi, 3599",
+     "caption": "☀️ Good morning!\n\nThe Prophet ﷺ used to say this dua.\n📚 al-Tirmidhi, 3599\n\nKnowledge is not the amount of facts you have memorised, but the benefit that becomes part of your life. A new week: studies, exams, a new job… Begin it all with this dua 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d4_ayah",
+     "caption": "📖 Verse of the day\n\n«…Say: „Are those who know equal to those who do not know?“ Only people of understanding take heed.»\n📚 Surah az-Zumar, 39:9\n\nAll beneficial knowledge — religious knowledge and a trade alike — brings you closer to Allah when the intention is right.\n\nToday, learn one new useful thing 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w4d4_ilm",
+     "caption": "🎓 The path to Paradise\n\nThe Prophet ﷺ said: «Whoever sets out on a path seeking knowledge, Allah makes easy for him, through it, a path to Paradise.»\n📚 Muslim, 2699\n\nA student preparing for class, a mother reading a book, a young man learning a trade, an elderly person learning to pray — all of them are on this path.\n\nDon't say «I'm too old for this». It's never too late to set out on this path 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d4_problem",
+     "caption": "🆘 A dua for your problem\n\nThe problem: before an exam, a job interview or an important meeting, nerves take over. Your tongue gets tied, and even what you know slips your mind.\n\nWhen Allah sent Musa (peace be upon him) to Pharaoh, he asked his Lord for four things: that his chest be expanded, his task made easy, the knot in his tongue untied, and his words understood by people. The answer came at once: «You have been granted what you asked for, O Musa.»\n📚 Surah Ta-Ha, 20:25–28, 36\n\nWhen and how:\n✅ Before leaving home\n✅ Before entering the room — silently, to yourself\n✅ Together with good preparation: dua does not replace hard work, it brings blessing to it 🤍\n\nThe full text of the dua 👇",
+     "more": [
+      "🤲 A dua for making things easy\n\nرَبِّ اشْرَحْ لِي صَدْرِي، وَيَسِّرْ لِي أَمْرِي، وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي، يَفْقَهُوا قَوْلِي\n\nRabbishrah li sadri, wa yassir li amri, wahlul ʿuqdatam-min lisani, yafqahu qawli\n\n«My Lord, expand my chest for me, make my task easy for me, and untie the knot from my tongue, so that they may understand my speech»\n📚 Surah Ta-Ha, 20:25–28"
+     ]
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d4_istikhara",
+     "caption": "🧭 When you can't decide — istikhara\n\nJabir (may Allah be pleased with him) said: the Prophet ﷺ used to teach us istikhara in all our affairs just as he would teach us a surah of the Qur'an. He would say: «When one of you intends to do something, let him pray two rak'ahs other than the obligatory prayer, and then say…»\n📚 al-Bukhari, 1162\n\nA job offer, applying to study, a marriage proposal, a big purchase — when you are torn, pray istikhara.\n\nIstikhara is not waiting for a dream. You make the dua and get on with it: if it is good for you, Allah will make it easy; if not, He will turn it away from you and make you content 🤍\n\nThe full text of the dua 👇",
+     "more": [
+      "🤲 The dua of istikhara\n\nاللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ. اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ\n\nAllahumma inni astakhiruka bi ʿilmik, wa astaqdiruka bi qudratik, wa as'aluka min fadlikal-ʿazim, fa innaka taqdiru wa la aqdir, wa taʿlamu wa la aʿlam, wa Anta ʿallamul-ghuyub. Allahumma in kunta taʿlamu anna hadhal-amra (name your matter) khayrun li fi dini wa maʿashi wa ʿaqibati amri, faqdurhu li wa yassirhu li, thumma barik li fih. Wa in kunta taʿlamu anna hadhal-amra sharrun li fi dini wa maʿashi wa ʿaqibati amri, fasrifhu ʿanni wasrifni ʿanh, waqdur liyal-khayra haythu kan, thumma ardini bih\n\n«O Allah, I ask You to guide me to what is best by Your knowledge, I ask You for strength by Your power, and I ask You of Your immense bounty. For You are able and I am not; You know and I do not; and You are the Knower of the unseen. O Allah, if You know that this matter (name your matter) is good for me in my religion, my livelihood and the outcome of my affairs, then decree it for me, make it easy for me, and then bless it for me. And if You know that this matter is bad for me in my religion, my livelihood and the outcome of my affairs, then turn it away from me and turn me away from it, decree for me what is good wherever it may be, and then make me content with it»\n📚 al-Bukhari, 1162"
+     ]
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d4_night",
+     "title": "ENTERING IN TRUTH",
+     "ar": "رَبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَاجْعَلْ لِي مِنْ لَدُنْكَ سُلْطَانًا نَصِيرًا",
+     "tr": "Rabbi adkhilni mudkhala sidqin wa akhrijni mukhraja sidqin wajʿal li mil-ladunka sultanan nasira",
+     "text": "My Lord, let me enter in truth and let me leave in truth, and grant me from Yourself a helping power",
+     "src": "Surah al-Isra', 17:80",
+     "caption": "🌙 Before anything new\n\nAllah taught this dua to the Prophet ﷺ, beginning with «Say…».\n\nA new job, studies, a new city, a new partnership — ask to enter each of them honestly and to leave honestly. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tuesday",
+   "theme": "Times when dua is answered",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d5_morning",
+     "title": "STEADFAST IN GUIDANCE",
+     "ar": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الْوَهَّابُ",
+     "tr": "Rabbana la tuzigh qulubana baʿda idh hadaytana wa hab lana mil-ladunka rahmah, innaka Antal-Wahhab",
+     "text": "Our Lord, let not our hearts deviate after You have guided us, and grant us mercy from Yourself. You are the Bestower",
+     "src": "Surah Al ‘Imran, 3:8",
+     "caption": "☀️ Good morning!\n\nThe Qur'an gives this dua as the words of those firmly grounded in knowledge.\n\nGuidance is not something you find once and put in your pocket. You need to ask Allah every day to keep you on it 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d5_ayah",
+     "caption": "📖 Verse of the day\n\n«Or (is better) He who answers the one in distress when he calls upon Him, removes the evil and makes you successors on the earth? Is there any god besides Allah?!»\n📚 Surah an-Naml, 27:62\n\nEven when every door is shut, one door stays open.\n\nDon't be ashamed of feeling helpless — it is exactly the dua made in that state that is heard 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w4d5_times",
+     "caption": "⏰ Times when dua is answered\n\n✅ Between the adhan and the iqamah: «The dua made between the adhan and the iqamah is not rejected.»\n📚 Abu Dawud, 521; al-Tirmidhi, 212\n\n✅ In sujud: «The closest a servant is to his Lord is when he is in prostration. So make plenty of dua.»\n📚 Muslim, 482\n\n✅ In the last third of the night.\n📚 al-Bukhari, 1145; Muslim, 758\n\n✅ The dua of a parent for their child, the dua of the traveller and of the oppressed: «Three duas are answered without doubt.»\n📚 Abu Dawud, 1536; al-Tirmidhi, 1905\n\nToday, choose one of these and tell Allah your need 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d5_evening",
+     "caption": "🌆 A secret dua for your brother\n\nThe Prophet ﷺ said: «The dua a Muslim makes for his brother in his absence is answered. At his head there is an angel appointed: whenever he asks good for his brother, the angel says: „Amin, and the same for you.“»\n📚 Muslim, 2733\n\nWhat you would ask for yourself — work, healing, peace at home — ask for it first for a friend who is struggling.\n\nThe angel will say «Amin» for you too 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d5_hadith",
+     "caption": "⚖️ Beware the dua of the oppressed\n\nWhen the Prophet ﷺ sent Muʿadh ibn Jabal to Yemen, he said to him: «Beware the dua of the oppressed, for there is no barrier between it and Allah.»\n📚 al-Bukhari, 1496; Muslim, 19\n\nDelaying a worker's pay, humiliating a daughter-in-law, denying a debt, shouting at someone weaker… We may not call this oppression. But the cry of a wronged person reaches Allah.\n\nIf you still owe someone what is theirs — give it back and ask their forgiveness 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d5_night",
+     "title": "PERFECT OUR LIGHT",
+     "ar": "رَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+     "tr": "Rabbana atmim lana nurana waghfir lana, innaka ʿala kulli shay'in qadir",
+     "text": "Our Lord, perfect our light for us and forgive us. Indeed, You have power over all things",
+     "src": "Surah at-Tahrim, 66:8",
+     "caption": "🌙 Light on the Day of Judgement\n\nOn the Day of Judgement the light of the believers will run before them and on their right. Then they will say: «Our Lord, perfect our light for us…»\n📚 Surah at-Tahrim, 66:8\n\nThe light of that Day is gathered from the deeds of today. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Wednesday",
+   "theme": "Tawakkul instead of fear",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d6_morning",
+     "title": "AFTER THE PRAYER",
+     "ar": "اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ وَلَا مُعْطِيَ لِمَا مَنَعْتَ وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+     "tr": "Allahumma la maniʿa lima aʿtayt, wa la muʿtiya lima manaʿt, wa la yanfaʿu dhal-jaddi minkal-jadd",
+     "text": "O Allah, none can withhold what You give, and none can give what You withhold. No one's wealth can save him from You",
+     "src": "al-Bukhari, 844",
+     "caption": "☀️ Good morning!\n\nAfter every obligatory prayer, the Prophet ﷺ would say «La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shay'in qadir», and then say these words.\n📚 al-Bukhari, 844\n\nNo boss, no official, no rival can block the provision Allah has written for you 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d6_ayah",
+     "caption": "📖 Verse of the day\n\n«(Allah) said: „Do not fear! Indeed, I am with you both — I hear and I see.“»\n📚 Surah Ta-Ha, 20:46\n\nThis is how Allah answered Musa and Harun (peace be upon them) when they told Him they feared Pharaoh's tyranny.\n\nWhatever is frightening you, Allah hears it and sees it too 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w4d6_ibnabbas",
+     "caption": "🛡 Be mindful of Allah\n\nThe Prophet ﷺ said to the young Ibn ʿAbbas: «O boy! Be mindful of Allah (of His commands), and He will protect you. When you ask, ask Allah. When you seek help, seek help from Allah. Know that if the whole nation gathered together to benefit you with something, they could only benefit you with what Allah has already written for you. And if they gathered together to harm you with something, they could only harm you with what Allah has already written for you. The pens have been lifted and the pages have dried.»\n📚 al-Tirmidhi, 2516\n\nFear of people crushes the heart. Relying on Allah sets it free 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d6_problem",
+     "caption": "🆘 A dua for your problem\n\nThe problem: there is someone who frightens you, threatens you or treats you unjustly — a harsh boss, a person making unfair demands, a quarrelsome neighbour, or a meeting that feels dangerous.\n\nAbu Musa al-Ashʿari (may Allah be pleased with him) narrated that whenever the Prophet ﷺ feared a group of people, he would say: «Allahumma inna najʿaluka fi nuhurihim, wa naʿudhu bika min shururihim».\n📚 Abu Dawud, 1537\n\nWhen and how:\n✅ Before a meeting or a conversation\n✅ At any moment when anxiety takes hold\n✅ Calmly, with your heart relying on Allah\n\nAlongside dua, don't hesitate to defend your rights through lawful means as well 🤍\n\nThe full text of the dua 👇",
+     "more": [
+      "🤲 Refuge from people who threaten you\n\nاللَّهُمَّ إِنَّا نَجْعَلُكَ فِي نُحُورِهِمْ، وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ\n\nAllahumma inna najʿaluka fi nuhurihim, wa naʿudhu bika min shururihim\n\n«O Allah, we place You before them (we rely on You against them), and we seek refuge in You from their evil»\n📚 Abu Dawud, 1537"
+     ]
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d6_story",
+     "caption": "🕊 «Do not grieve, Allah is with us»\n\nOn the night of the Hijrah, the Prophet ﷺ and Abu Bakr (may Allah be pleased with him) hid in the cave of Thawr. The idolaters searched for them and came right up to the mouth of the cave. Abu Bakr said: «O Messenger of Allah, if one of them looked down at his feet, he would see us.» He ﷺ said: «O Abu Bakr, what do you think of two when Allah is their third?»\n📚 al-Bukhari, 3653; Muslim, 2381\n\nThe Qur'an recalls this moment: «…when he said to his companion: „Do not grieve, indeed Allah is with us.“ So Allah sent down His tranquillity upon him…»\n📚 Surah at-Tawbah, 9:40\n\nWhen fear comes, remember that you are not alone 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d6_night",
+     "title": "SAVED FROM TYRANNY",
+     "ar": "رَبِّ نَجِّنِي مِنَ الْقَوْمِ الظَّالِمِينَ",
+     "tr": "Rabbi najjini minal-qawmiz-zalimin",
+     "text": "My Lord, save me from the wrongdoing people",
+     "src": "Surah al-Qasas, 28:21",
+     "caption": "🌙 The dua of Musa (peace be upon him)\n\nMusa said these words as he left Egypt in fear, looking around him. Allah saved him and brought him safely to Madyan.\n📚 Surah al-Qasas, 28:21–22\n\nIf you are suffering injustice, say this dua tonight. Good night 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Thursday",
+   "theme": "The etiquette of dua and salawat",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w4d7_morning",
+     "title": "DUA OF YUSUF (AS)",
+     "ar": "فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ أَنْتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+     "tr": "Fatiras-samawati wal-ard, Anta waliyyi fid-dunya wal-akhirah, tawaffani musliman wa alhiqni bis-salihin",
+     "text": "Creator of the heavens and earth! You are my Protector in this world and the next. Let me die a Muslim, join me with the righteous",
+     "src": "Surah Yusuf, 12:101",
+     "caption": "☀️ Good morning!\n\nYusuf (peace be upon him) went through the well, slavery and prison, was put in charge of Egypt's treasury, and was reunited with his parents. At this very peak he asked not for wealth or position — but for a good ending.\n\nDon't forget Allah even when things are going well for you 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w4d7_ayah",
+     "caption": "📖 Verse of the day\n\n«Call upon your Lord humbly and in secret. Indeed, He does not love the transgressors.»\n📚 Surah al-A‘raf, 7:55\n\nThere is no need to shout or show off in dua. Zakariyya (peace be upon him) also called upon his Lord «in a secret call» (Surah Maryam, 19:3).\n\nThe most sincere dua is the one only you and Allah know about 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w4d7_name",
+     "caption": "🔑 Begin your dua with Allah's greatest name\n\nThe Prophet ﷺ heard a man making dua like this: «Allahumma inni as'aluka bi-anni ashhadu annaka Antallah, la ilaha illa Antal-Ahadus-Samad, alladhi lam yalid wa lam yulad wa lam yakun lahu kufuwan ahad».\n\nIts meaning: «O Allah, I ask You, for I bear witness that You are Allah, there is no god but You, the One, the Self-Sufficient, who neither begets nor is begotten, and there is none equal to You.»\n\nHe ﷺ said: «He has asked Allah by His greatest name — when He is asked by it, He gives, and when He is called upon by it, He answers.»\n📚 Abu Dawud, 1493; al-Tirmidhi, 3475\n\nBegin today's dua with these words 🤲"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w4d7_evening",
+     "caption": "🌆 Be firm in your dua\n\nThe Prophet ﷺ said: «Let none of you say: „O Allah, forgive me if You wish, have mercy on me if You wish.“ Let him be firm in his asking, for no one can compel Allah.»\n📚 al-Bukhari, 6339; Muslim, 2679\n\nFor Allah, no need is too big or too small. Ask without hesitation, with complete conviction.\n\nThe One you are asking is the Owner of all treasures 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w4d7_friday",
+     "caption": "🌙 The night before Friday: salawat and dua\n\nUbayy ibn Kaʿb (may Allah be pleased with him) said: «O Messenger of Allah, I send a lot of salawat upon you. How much of my dua should I give to salawat upon you?» He said: «As much as you wish.» «A quarter?» — «As much as you wish. If you add more, it is better for you.» «Half?» — «As much as you wish. If you add more, it is better for you.» «Then I will make all of my dua salawat upon you.» He said: «Then your worries will be taken care of and your sins will be forgiven.»\n📚 al-Tirmidhi, 2457\n\nTonight is the night before Friday:\n✅ Surah al-Kahf\n✅ Plenty of salawat: Allahumma salli ʿala Muhammadin wa ʿala ali Muhammad\n✅ Go over the duas you learned this week 🤲"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w4d7_night",
+     "title": "DUA OF NUH (AS)",
+     "ar": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ",
+     "tr": "Rabbighfir li wa li-walidayya wa liman dakhala baytiya mu'minan wa lil-mu'minina wal-mu'minat",
+     "text": "My Lord, forgive me, my parents, whoever enters my house as a believer, and all believing men and women",
+     "src": "Surah Nuh, 71:28",
+     "caption": "🌙 A dua that embraces everyone\n\nFor centuries Nuh (peace be upon him) called his people to the truth. Yet in his final dua he did not forget himself, his parents or all the believers.\n\nTonight, include the whole ummah in your dua. Good night 🤍"
+    }
+   ]
+  }
+ ]
+}
