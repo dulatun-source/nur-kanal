@@ -1,8 +1,8 @@
-// Надписи для ролика-дуа: node overlay.js <папка_проекта> → ov_<lang>_<n>.png (1080×1920, прозрачный фон)
+// Надписи для ролика-дуа: [TEXTS=путь/texts.json] node overlay.js <папка_проекта> → ov_<lang>_<n>.png (1080×1920, прозрачный фон)
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const dir = process.argv[2] || __dirname;
-const T = JSON.parse(fs.readFileSync(path.join(__dirname, 'texts.json')));
+const T = JSON.parse(fs.readFileSync(process.env.TEXTS || path.join(__dirname, 'texts.json')));
 const HANDLE = { ru: '@nur_dua_ru', kz: '@nur_dua_kz', qq: '@nur_dua_qq', uz: '@nur_dua_uz', tj: '@nur_dua_tj', en: '@nur_dua_en' };
 const nm = p => 'node_modules/' + p;
 (async () => {

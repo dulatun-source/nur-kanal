@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Сборка ролика-дуа: python3 build.py <рабочая_папка с c1.mp4 c2.mp4 c3.mp4 и ov_<lang>_*.png> <выход> [языки]
+"""Сборка ролика-дуа: [TEXTS=путь/texts.json NAME=имя] python3 build.py <рабочая_папка с c1.mp4 c2.mp4 c3.mp4 и ov_<lang>_*.png> <выход> [языки]
 Кадр 1080×1920: чёрный фон, анимация 1080×608 по центру сверху, фразы под ней, музыка №4 по кругу."""
 import json, os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-T = json.load(open(os.path.join(HERE, 'texts.json')))
+T = json.load(open(os.environ.get('TEXTS') or os.path.join(HERE, 'texts.json')))
+NAME = os.environ.get('NAME', 'dua_uyut')
 MUS = os.path.join(HERE, '..', '..', 'muzyka', '4_dua_uyut.m4a')
 work, out = sys.argv[1], sys.argv[2]
 langs = sys.argv[3:] or ['ru', 'kz', 'qq', 'uz', 'tj', 'en']
@@ -31,6 +32,6 @@ for l in langs:
     f.append(f'[3:a]atrim=0:{TOTAL},asetpts=PTS-STARTPTS,afade=t=in:d=0.8,afade=t=out:st={TOTAL-2.5}:d=2.5[a]')
     cmd = ['ffmpeg', '-loglevel', 'error', '-y', *ins, '-filter_complex', ';'.join(f), '-map', '[vv]', '-map', '[a]',
            '-t', str(TOTAL), '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-c:a', 'aac', '-b:a', '128k',
-           '-movflags', '+faststart', f'{out}/dua_uyut_{l}.mp4']
+           '-movflags', '+faststart', f'{out}/{NAME}_{l}.mp4']
     subprocess.run(cmd, check=True)
     print(l, 'ok')
