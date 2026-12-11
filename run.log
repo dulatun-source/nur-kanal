@@ -62,3 +62,19 @@ Asia/Tashkent 2026-12-11 13:00: уже опубликовано вручную �
 Токен: OK @NurDuaZikr_bot
 Слот 2026-12-11 08:00 UTC, опоздание 5:59:39.998414
 Asia/Tashkent 2026-12-11 13:00: уже опубликовано вручную — пропуск
+=== 2026-12-11 14:01:01 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-11 14:00 UTC, опоздание 0:01:01.905074
+>> python3 post_video.py video/dua_uyut dua_uyut ru kz qq uz tj --tz=Asia/Tashkent
+ru OK message_id 22
+kz OK message_id 22
+qq OK message_id 23
+uz OK message_id 23
+tj OK message_id 21
+>> python3 katalog.py
+uz оглавление обновлено
+ru оглавление обновлено
+kz оглавление обновлено
+qq оглавление обновлено
+tj оглавление обновлено
+en оглавление без изменений HTTP Error 400: Bad Request
