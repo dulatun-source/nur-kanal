@@ -152,12 +152,7 @@
      "slot": "16:30",
      "type": "text",
      "id": "d3_evening",
-     "caption": "📖 Qorǵaytuǵın úsh súre\n\nHár tańda hám hár keshte — 3 retten:\n• Al-Ixlas\n• Al-Falaq\n• An-Nas\n\nPayǵambarımız ﷺ aytqan: «Olardı tańda hám keshte úsh retten oqı — olar saǵan hámme nárseden jetkilikli boladı».\n📚 Abu Dawud, 5082; at-Tirmiziy, 3575\n\n🌙 Erteń dúyshembi — súnnet oraza kúni. Niyetti keshten-aq etip qoyıwǵa boladı.",
-     "more": [
-      "📖 Al-Ixlas — 3 ret\n\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nقُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ\n\nBismillahir-Rahmanir-Rahim. Qul huwallahu ahad. Allahus-samad. Lam yalid wa lam yulad. Wa lam yakun lahu kufuwan ahad.\n\n«Ayt: Ol — Alla, jalǵız. Alla — Samad (hámme Oǵan mútáj, al Ol hesh kimge mútáj emes). Ol tuwmaǵan hám tuwılmaǵan. Oǵan teń hesh kim joq».",
-      "📖 Al-Falaq — 3 ret\n\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِنْ شَرِّ مَا خَلَقَ ۝ وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ\n\nBismillahir-Rahmanir-Rahim. Qul aʼuzu bi Rabbil-falaq. Min sharri ma xalaq. Wa min sharri ǵasiqin iza waqab. Wa min sharrin-naffasati fil-ʼuqad. Wa min sharri hasidin iza hasad.\n\n«Ayt: Tańnıń Rabbisinen panalıq tileymen — Ol jaratqan nárselerdiń jamanlıǵınan, qarańǵılıǵı basqan túnniń jamanlıǵınan, túyinlerge úrleytuǵın siyqırshılardıń jamanlıǵınan hám kúnshildiń kúnshillik etken waqıttaǵı jamanlıǵınan».",
-      "📖 An-Nas — 3 ret\n\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ\n\nBismillahir-Rahmanir-Rahim. Qul aʼuzu bi Rabbin-nas. Malikin-nas. Ilahin-nas. Min sharril-waswasil-xannas. Allazi yuwaswisu fi sudurin-nas. Minal-jinnati wan-nas.\n\n«Ayt: Adamlardıń Rabbisinen, adamlardıń Patshasınan, adamlardıń Iláhınan panalıq tileymen — jasırınıp azǵıratuǵın waswasshınıń jamanlıǵınan. Ol adamlardıń kókiregine waswasa saladı — jinlerden de, adamlardan da»."
-     ]
+     "caption": "📖 Qorǵaytuǵın úsh súre\n\nHár tańda hám hár keshte — 3 retten:\n• Al-Ixlas\n• Al-Falaq\n• An-Nas\n\nPayǵambarımız ﷺ aytqan: «Olardı tańda hám keshte úsh retten oqı — olar saǵan hámme nárseden jetkilikli boladı».\n📚 Abu Dawud, 5082; at-Tirmiziy, 3575\n\n🌙 Erteń dúyshembi — súnnet oraza kúni. Niyetti keshten-aq etip qoyıwǵa boladı."
     },
     {
      "slot": "20:00",
@@ -313,10 +308,7 @@
      "slot": "16:30",
      "type": "text",
      "id": "d6_evening",
-     "caption": "🌙 Tań atqansha saqlawshı\n\nPayǵambarımız ﷺ aytqan: «Tóseginge jatqanıńda Ayatul-Kursiydi oqı — Alla tárepinen saǵan bir saqlawshı boladı hám tań atqansha shayıtan saǵan jaqınlay almaydı».\n📚 al-Buxariy, 2311\n\n📖 Ayatul-Kursiy — «Al-Baqara» súresi, 255-ayat.\n\n🌙 Erteń piyshembi — súnnet oraza kúni. Niyetti keshten-aq etip qoyıń.",
-     "more": [
-      "📖 Ayatul-Kursiy — «Al-Baqara» súresi, 255-ayat.\n\nاللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ\n\nAllahu la ilaha illa huwal-Hayyul-Qayyum. La taʼxuzuhu sinatuw-wa la nawm. Lahu ma fis-samawati wa ma fil-arz. Man zallazi yashfaʼu ʼindahu illa bi-iznih. Yaʼlamu ma bayna aydihim wa ma xalfahum, wa la yuhituna bi shayʼim-min ʼilmihi illa bima shaʼa. Wasiʼa kursiyyuhus-samawati wal-arz, wa la yaʼuduhu hifzuhuma, wa huwal-ʼAliyyul-ʼAzim.\n\n«Alla — Onnan basqa iláh joq. Ol — Tiri hám barlıq nárseni uslap turıwshı. Onı qalǵıw da, uyqı da baspaydı. Aspanlardaǵı hám jerdegi nárseler Onıki. Onıń ruqsatısız Onıń aldında kim shapáát ete aladı? Ol bendeleriniń aldındaǵısın da, artındaǵısın da biledi. Olar Onıń biliminen tek Ol qálegen nárseni ǵana qamtıy aladı. Onıń Kursiysi aspanlar menen jerdi qamtıp alǵan. Olardı saqlaw Onı sharshatpaydı. Ol — Joqarı hám Ullı»."
-     ]
+     "caption": "🌙 Tań atqansha saqlawshı\n\nPayǵambarımız ﷺ aytqan: «Tóseginge jatqanıńda Ayatul-Kursiydi oqı — Alla tárepinen saǵan bir saqlawshı boladı hám tań atqansha shayıtan saǵan jaqınlay almaydı».\n📚 al-Buxariy, 2311\n\n📖 Ayatul-Kursiy — «Al-Baqara» súresi, 255-ayat.\n\n🌙 Erteń piyshembi — súnnet oraza kúni. Niyetti keshten-aq etip qoyıń."
     },
     {
      "slot": "20:00",
