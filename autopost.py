@@ -91,6 +91,9 @@ def main():
         for v in videos:
             if v['date'] == d and v['time'] == t:
                 rc |= run(['post_video.py', v['folder'], v['name']] + langs + flag, dry)
+    # Оглавление «Найдите нужную дуа»: добавить хэштеги тем, по которым только что вышли посты
+    if not dry:
+        run(['katalog.py'], dry)
     return rc
 
 
