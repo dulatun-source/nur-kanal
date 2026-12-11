@@ -1,0 +1,131 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="node_modules/@fontsource/montserrat/500.css">
+<link rel="stylesheet" href="node_modules/@fontsource/montserrat/700.css">
+<link rel="stylesheet" href="node_modules/@fontsource/montserrat/800.css">
+<link rel="stylesheet" href="node_modules/@fontsource/amiri/400.css">
+<link rel="stylesheet" href="node_modules/@fontsource/amiri/700.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--gold:#e3b95c;--gold2:#f6d98f;--navy:#0b1a2e;--ink:#fff8ea}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Montserrat,sans-serif;color:var(--ink);
+ background:radial-gradient(ellipse 90% 55% at 50% 38%,#1c3b63 0%,#10233d 55%,#08131f 100%);position:relative}
+.frame{position:absolute;inset:34px;border:3px solid var(--gold);border-radius:34px;opacity:.85}
+.frame2{position:absolute;inset:50px;border:1px solid #e3b95c66;border-radius:24px}
+.star{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff6d8}
+#label{position:absolute;top:96px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--navy);
+ font-weight:800;font-size:30px;letter-spacing:4px;padding:10px 30px;border-radius:40px;white-space:nowrap}
+#title{position:absolute;top:168px;left:70px;right:70px;text-align:center;font-weight:800;font-size:66px;line-height:1.12;
+ text-shadow:0 4px 14px #0009;height:160px;display:flex;align-items:center;justify-content:center}
+#title b,#cap b{color:var(--gold2)}
+#win{position:absolute;left:110px;top:345px;width:860px;height:985px;border-radius:430px 430px 44px 44px;overflow:hidden;
+ border:5px solid var(--gold);box-shadow:0 0 60px #e3b95c33, inset 0 0 0 2px #0006;
+ background:radial-gradient(ellipse at 50% 35%,#24497a 0%,#132a47 60%,#0b1a2e 100%)}
+.layer{position:absolute;inset:0;opacity:0}
+.layer img.clip{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+#cap{position:absolute;left:80px;right:80px;top:1372px;min-height:200px;background:#0b1a2ee0;border:2px solid #e3b95c99;
+ border-radius:28px;padding:26px 34px;font-weight:700;font-size:44px;line-height:1.3;text-align:center;display:flex;align-items:center;justify-content:center}
+#chips{position:absolute;left:60px;right:60px;top:1618px;display:flex;gap:22px;justify-content:center}
+.chip{display:flex;align-items:center;gap:12px;background:#0b1a2e;border:3px solid var(--gold);border-radius:40px;padding:12px 26px 12px 14px;
+ font-weight:800;font-size:34px;opacity:0;white-space:nowrap}
+.chip .n{width:50px;height:50px;border-radius:50%;background:var(--gold);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:28px}
+#foot{position:absolute;bottom:92px;left:0;right:0;text-align:center;font-weight:700;font-size:30px;letter-spacing:3px;color:var(--gold)}
+#foot span{color:#fff8eabb;letter-spacing:1px;font-weight:500;margin-left:14px}
+.ar{font-family:Amiri,serif;direction:rtl}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.days{display:flex;gap:16px;margin-top:60px}
+.day{width:96px;height:120px;border-radius:20px;border:2px solid #e3b95c77;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:32px;color:#fff8eaaa;background:#0b1a2e88}
+.day.fri{background:var(--gold);color:var(--navy);border-color:var(--gold2)}
+.medal{width:360px;height:360px;transform:rotate(45deg);border:6px solid var(--gold);border-radius:40px;display:flex;align-items:center;justify-content:center;background:#0b1a2e}
+.medal div{transform:rotate(-45deg);font-family:Amiri,serif;font-size:190px;color:var(--gold2);line-height:1}
+.scroll{width:720px;background:#f7ecd3;border-radius:18px;border-left:26px solid #c9963f;border-right:26px solid #c9963f;padding:46px 30px;color:#1a2a40;box-shadow:0 10px 40px #0008}
+.scroll .ar{font-size:72px;line-height:1.6;font-weight:700}
+.src{margin-top:26px;display:inline-block;background:#1a2a40;color:#f6d98f;font-weight:700;font-size:30px;padding:8px 24px;border-radius:30px}
+.sun{position:absolute;left:50%;width:520px;height:520px;margin-left:-260px;border-radius:50%;background:radial-gradient(circle,#ffe7a3 0%,#f3b75a 40%,#f3b75a00 70%)}
+.slots{display:flex;gap:40px}
+.slot{width:200px;height:200px;border-radius:50%;border:5px dashed #e3b95c99;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:100px;color:var(--gold2)}
+.badge{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);background:#0b1a2eea;border:3px solid var(--gold);border-radius:50px;padding:12px 34px;display:flex;align-items:center;gap:16px;font-weight:800;font-size:40px;white-space:nowrap}
+.badge .ar{font-size:54px;color:var(--gold2);line-height:1.1}
+.big-ar{font-size:110px;line-height:1.5;color:var(--gold2);text-shadow:0 0 40px #e3b95c66;font-weight:700}
+.tr{font-size:40px;font-weight:700;margin-top:30px;color:#fff8ea}
+.ava{width:300px;height:300px;border-radius:50%;border:6px solid var(--gold);overflow:hidden}
+.ava img{width:100%;height:100%;object-fit:cover}
+.handle{margin-top:34px;font-weight:800;font-size:56px;color:var(--gold2)}
+.share{margin-top:30px;display:flex;gap:26px}
+.share div{width:110px;height:110px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center}
+</style></head><body>
+<div class="frame"></div><div class="frame2"></div>
+<div id="stars"></div>
+<div id="label"></div><div id="title"></div>
+<div id="win"></div>
+<div id="cap"></div>
+<div id="chips"></div>
+<div id="foot"></div>
+<script>
+const D = window.DATA, T = window.TIMES, END = window.END;
+const md = s => s.replace(/\*(.+?)\*/g,'<b>$1</b>').replace(/ﷺ/g,'<span style="font-family:Amiri;font-weight:400">ﷺ</span>');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>1-Math.pow(1-clamp(x),3);
+const back=x=>{x=clamp(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+// stars
+let st='';for(let i=0;i<46;i++){const x=(i*733)%1000/1000*1080,y=(i*389)%1000/1000*1920;st+=`<div class="star" style="left:${x}px;top:${y}px;width:${2+i%4}px;height:${2+i%4}px;opacity:${0.15+(i%5)*0.08}" data-i="${i}"></div>`}
+document.getElementById('stars').innerHTML=st;
+document.getElementById('foot').innerHTML=`${D.brand}<span>${D.handle}</span>`;
+const drop='<svg width="54" height="54" viewBox="0 0 24 24"><path fill="#f6d98f" d="M12 2C9 7 6 10.5 6 14a6 6 0 0 0 12 0c0-3.5-3-7-6-12z"/></svg>';
+const book='<svg width="54" height="54" viewBox="0 0 24 24"><path fill="#f6d98f" d="M4 4h7a2 2 0 0 1 2 2v14a3 3 0 0 0-3-2H4zM20 4h-5a2 2 0 0 0-2 2v14a3 3 0 0 1 3-2h4z"/></svg>';
+const beads='<svg width="54" height="54" viewBox="0 0 24 24" fill="#f6d98f"><circle cx="12" cy="4" r="2"/><circle cx="17.5" cy="6.5" r="2"/><circle cx="19.5" cy="12" r="2"/><circle cx="17.5" cy="17.5" r="2"/><circle cx="6.5" cy="6.5" r="2"/><circle cx="4.5" cy="12" r="2"/><circle cx="6.5" cy="17.5" r="2"/><path d="M11 19h2v4h-2z"/></svg>';
+const shareI='<svg width="60" height="60" viewBox="0 0 24 24" fill="#0b1a2e"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>';
+const heartI='<svg width="60" height="60" viewBox="0 0 24 24" fill="#0b1a2e"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg>';
+const clipL=(n,badge='')=>`<img class="clip" data-clip="${n}">${badge}`;
+const layers=[
+ clipL(1),
+ `<div class="center"><div style="font-weight:800;font-size:150px;color:#f6d98f;text-shadow:0 0 50px #e3b95c55" class="pulse">${D.labels[1]}</div><div class="days">${D.days.map((d,i)=>`<div class="day ${i==D.fri?'fri':''}">${d}</div>`).join('')}</div></div>`,
+ `<div class="center"><div class="medal"><div>ﷺ</div></div></div>`,
+ `<div class="sun"></div><div class="center" style="padding-top:120px"><div class="scroll"><div class="ar">خَيْرُ يَوْمٍ طَلَعَتْ عَلَيْهِ الشَّمْسُ يَوْمُ الْجُمُعَةِ</div><div class="src">${D.source}</div></div></div>`,
+ `<div class="center"><div class="slots"><div class="slot">1</div><div class="slot">2</div><div class="slot">3</div></div></div>`,
+ clipL(2,`<div class="badge">${drop}${D.chips[0]}</div>`),
+ clipL(3,`<div class="badge">${book}<span class="ar">سُورَةُ الْكَهْفِ</span></div>`),
+ clipL(4,`<div class="badge">${beads}${D.chips[2]}</div>`),
+ `<div class="center"><div class="ar big-ar">اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ</div><div class="tr">${D.translit}</div></div>`,
+ clipL(5),
+ `<div class="center"><div class="ava"><img src="ava.jpeg"></div><div class="handle">${D.handle}</div><div class="share"><div>${shareI}</div><div>${heartI}</div></div></div>`
+];
+const OFF={1:3.6,2:2.2,3:2.4,4:1.0,5:3.2};
+const win=document.getElementById('win');
+win.innerHTML=layers.map((h,i)=>`<div class="layer" id="L${i}">${h}</div>`).join('');
+document.getElementById('chips').innerHTML=D.chips.map((c,i)=>`<div class="chip" id="C${i}"><div class="n">${i+1}</div>${c}</div>`).join('');
+const L=[...Array(11)].map((_,i)=>document.getElementById('L'+i));
+const lab=document.getElementById('label'),tit=document.getElementById('title'),cap=document.getElementById('cap');
+let cur=-1;
+window.setTime=function(t){
+ let s=0;for(let i=0;i<11;i++) if(t>=T[i]) s=i;
+ const lt=t-T[s];
+ if(s!==cur){cur=s;lab.textContent=D.labels[s];tit.innerHTML='<span>'+md(D.titles[s])+'</span>';cap.innerHTML='<span>'+md(D.lines[s])+'</span>';}
+ const a=ease(lt/0.3);
+ tit.style.opacity=a;tit.style.transform=`translateY(${(1-a)*24}px)`;
+ cap.style.opacity=a;cap.style.transform=`translateY(${(1-a)*18}px)`;
+ lab.style.transform=`translateX(-50%) scale(${0.9+0.1*a})`;
+ L.forEach((el,i)=>{
+  if(i===s){el.style.opacity=1;el.style.transform=`scale(${1.06-0.06*ease(lt/0.5)})`;}
+  else if(i===s-1 && lt<0.3){el.style.opacity=1-lt/0.3;}
+  else el.style.opacity=0;
+ });
+ // clips
+ const el=L[s].querySelector('img.clip');
+ if(el){const n=+el.dataset.clip;const f=Math.min(175,Math.floor((OFF[n]+lt)*24)+1);el.src=`frames/c${n}/${String(f).padStart(3,'0')}.jpg`;
+   const b=L[s].querySelector('.badge');if(b){const k=back((lt-0.35)/0.45);b.style.transform=`translateX(-50%) scale(${k})`;b.style.opacity=clamp((lt-0.35)/0.2);}}
+ // segment specific
+ if(s===1){L[1].querySelectorAll('.day').forEach((d,i)=>{const k=back((lt-0.08*i)/0.4);d.style.transform=`scale(${k})`+(i==D.fri?` translateY(${-18*ease((lt-0.7)/0.3)}px)`:'');d.style.boxShadow=i==D.fri?`0 0 ${50*ease((lt-0.7)/0.3)}px #f6d98f`:'none'});}
+ if(s===2){const m=L[2].querySelector('.medal');m.style.transform=`rotate(${45+20*(1-ease(lt/0.8))}deg) scale(${back(lt/0.6)})`;}
+ if(s===3){L[3].querySelector('.sun').style.top=`${700-420*ease(lt/2.5)}px`;const sc=L[3].querySelector('.scroll');sc.style.transform=`scaleX(${ease(lt/0.5)})`;}
+ if(s===4){L[4].querySelectorAll('.slot').forEach((d,i)=>d.style.transform=`scale(${back((lt-0.2*i)/0.45)})`);}
+ if(s===8){const a8=L[8].querySelector('.big-ar');a8.style.opacity=ease(lt/0.6);a8.style.transform=`scale(${0.85+0.15*ease(lt/0.8)})`;L[8].querySelector('.tr').style.opacity=ease((lt-0.5)/0.5);}
+ if(s===10){L[10].querySelector('.ava').style.transform=`scale(${back(lt/0.5)})`;L[10].querySelectorAll('.share div').forEach((d,i)=>d.style.transform=`scale(${back((lt-0.4-0.15*i)/0.4)})`);}
+ // chips: appear at seg 5,6,7 ; glow on 8
+ for(let i=0;i<3;i++){const c=document.getElementById('C'+i);const st=T[5+i];
+   if(t<st){c.style.opacity=0;continue}
+   const k=back((t-st)/0.45);c.style.opacity=clamp((t-st)/0.2);c.style.transform=`scale(${k})`;
+   const active=(s===5+i)||s===8;c.style.background=active?'#e3b95c':'#0b1a2e';c.style.color=active?'#0b1a2e':'#fff8ea';
+   c.querySelector('.n').style.background=active?'#0b1a2e':'#e3b95c';c.querySelector('.n').style.color=active?'#f6d98f':'#0b1a2e';}
+ // twinkle
+ document.querySelectorAll('.star').forEach(e=>{const i=+e.dataset.i;e.style.opacity=0.12+0.25*(0.5+0.5*Math.sin(t*2+i))});
+};
+</script></body></html>

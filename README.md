@@ -6,7 +6,7 @@
 - `content/` — посты по неделям на каждом языке (JSON)
 - `out/` — готовые картинки с дуа
 - `oformlenie/` — логотипы, баннеры и тексты закреплённого поста
-- `render.js` — рисует карточки: `node render.js content/week1_ru.json ru`
+- `render.js` — рисует карточки: `npm install` (шрифты), затем `node render.js content/week1_ru.json ru`. Утро чередует светлый (A) и изумрудный (B) дизайн по дням, вечер — тёмно-синий.
 - `post.py` — публикует пост во все каналы: `python3 post.py 2026-12-11 06:30` (нужна переменная `TELEGRAM_BOT_TOKEN`)
 - `config.json` — адреса каналов и часовой пояс
 - `baza_postov.md` — общая база постов (зикры, дуа, темы)

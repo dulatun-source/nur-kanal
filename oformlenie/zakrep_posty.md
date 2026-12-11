@@ -1,7 +1,5 @@
 # Закреплённый пост — 4 языка
 
-Адреса каналов временные (@nur_dua_…). Замените их на настоящие, когда создадите каналы.
-
 ## Русский
 
 ```
@@ -24,12 +22,6 @@
 📚 Муслим, 1893
 
 Поделитесь каналом с близкими — пусть это будет для вас садака джария 🤲
-
-🌍 «Нур» на других языках:
-🔹 Русский — @nur_dua_ru
-🔹 Қазақша — @nur_dua_kz
-🔹 Qaraqalpaqsha — @nur_dua_qq
-🔹 Oʻzbekcha — @nur_dua_uz
 ```
 
 ## Казахский
@@ -54,12 +46,6 @@
 📚 Мүслим, 1893
 
 Арнаны жақындарыңызбен бөлісіңіз — бұл сіз үшін садақа жария болсын 🤲
-
-🌍 «Нур» на других языках:
-🔹 Русский — @nur_dua_ru
-🔹 Қазақша — @nur_dua_kz
-🔹 Qaraqalpaqsha — @nur_dua_qq
-🔹 Oʻzbekcha — @nur_dua_uz
 ```
 
 ## Каракалпакский
@@ -84,12 +70,6 @@ Payǵambarımız ﷺ ayttı: «Kim jaqsılıqqa jol kórsetse, onı islegen adam
 📚 Muslim, 1893
 
 Kanaldı jaqınlarıńızǵa jiberiń — bul siz ushın sadaqa jariya bolsın 🤲
-
-🌍 «Нур» на других языках:
-🔹 Русский — @nur_dua_ru
-🔹 Қазақша — @nur_dua_kz
-🔹 Qaraqalpaqsha — @nur_dua_qq
-🔹 Oʻzbekcha — @nur_dua_uz
 ```
 
 ## Узбекский
@@ -114,10 +94,4 @@ Paygʻambarimiz ﷺ aytdilar: «Kim yaxshilikka yoʻl koʻrsatsa, uni qilgan kis
 📚 Muslim, 1893
 
 Kanalni yaqinlaringizga ulashing — bu siz uchun sadaqai joriya boʻlsin 🤲
-
-🌍 «Нур» на других языках:
-🔹 Русский — @nur_dua_ru
-🔹 Қазақша — @nur_dua_kz
-🔹 Qaraqalpaqsha — @nur_dua_qq
-🔹 Oʻzbekcha — @nur_dua_uz
 ```
