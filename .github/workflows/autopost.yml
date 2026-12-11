@@ -1,0 +1,64 @@
+name: Автопостинг в Telegram
+
+# Время в cron — UTC, на минуту раньше слота. Слоты считает autopost.py
+# по часовым поясам каналов из config.json (Ташкент UTC+5, EN — UTC-2).
+on:
+  schedule:
+    - cron: '59 1,2,3,5,7,8,9,10,12,13,14,16,19,20,21,23 * * *'
+    - cron: '29 0,1,7,8,11,14,16,17,18,23 * * *'
+  workflow_dispatch:
+    inputs:
+      at:
+        description: 'Время слота по UTC, HH:MM (Ташкент минус 5 ч)'
+        required: true
+      dry:
+        description: 'Только проверка, без отправки'
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ['.github/workflows/autopost.yml', 'autopost.py']
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Публикация
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          set -o pipefail
+          {
+            echo "=== $(date -u '+%F %T') UTC · ${{ github.event_name }}"
+            if [ -n "$TELEGRAM_BOT_TOKEN" ]; then
+              curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getMe" | python3 -c "import json,sys; r=json.load(sys.stdin); print('Токен:', 'OK @' + r['result']['username'] if r.get('ok') else 'ОШИБКА ' + str(r.get('description')))"
+            else
+              echo "Токен: секрет TELEGRAM_BOT_TOKEN не найден"
+            fi
+            case "${{ github.event_name }}" in
+              schedule) python3 autopost.py "${{ github.event.schedule }}" ;;
+              workflow_dispatch) python3 autopost.py "${{ inputs.at }}" ${{ inputs.dry && '--dry' || '' }} ;;
+              push) python3 autopost.py 08:00 --dry ;;
+            esac
+          } 2>&1 | tee run.log
+      - name: Журнал в ветку autopost-log
+        if: always()
+        run: |
+          git config user.name "autopost-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch -q --depth=1 origin autopost-log; then
+            git worktree add -q /tmp/log FETCH_HEAD && git -C /tmp/log checkout -q -B autopost-log
+          else
+            git worktree add -q --orphan -b autopost-log /tmp/log
+          fi
+          cat run.log >> /tmp/log/run.log 2>/dev/null || echo "нет run.log" >> /tmp/log/run.log
+          cd /tmp/log && git add run.log && git commit -qm "Журнал $(date -u '+%F %H:%M')" && git push -q origin autopost-log
