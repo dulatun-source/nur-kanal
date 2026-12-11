@@ -137,3 +137,19 @@ Traceback (most recent call last):
   File "/usr/lib/python3.14/json/decoder.py", line 363, in raw_decode
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+=== 2026-12-11 16:30:58 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-11 16:30 UTC, опоздание 0:00:59.208490
+>> python3 post.py 2026-12-11 21:30 ru kz qq uz tj --tz=Asia/Tashkent
+ru OK
+kz OK
+qq OK
+uz OK
+tj OK
+>> python3 katalog.py
+uz оглавление обновлено
+ru оглавление обновлено
+kz оглавление обновлено
+qq оглавление обновлено
+tj оглавление обновлено
+en оглавление без изменений HTTP Error 400: Bad Request
