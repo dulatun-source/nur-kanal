@@ -27,7 +27,12 @@ def groups():
 
 
 def slot_instant(at, now):
-    """Последнее мгновение (не позже now+5 мин), совпадающее с cron или HH:MM."""
+    """Время слота: 'now' — ближайшие :00/:30; иначе cron или HH:MM (последнее подходящее)."""
+    if at == 'now':
+        t = now.replace(second=0, microsecond=0)
+        base = t.replace(minute=0)
+        mins = (t - base).total_seconds() / 60
+        return base + datetime.timedelta(minutes=30 * round(mins / 30))
     if ':' in at:
         h, m = map(int, at.split(':'))
         mins, hours, shift = {m}, {h}, 0
@@ -63,13 +68,22 @@ def main():
     if late > MAX_LATE and not dry:
         print('Запуск опоздал больше чем на 2 часа — пропуск'); return 0
     videos = json.load(open(os.path.join(ROOT, 'video', 'schedule.json')))
+    # Журнал уже выполненных слотов (ветка autopost-log): защита от двойных постов
+    pf = os.environ.get('POSTED_FILE')
+    posted = set(open(pf).read().split('\n')) if pf and os.path.exists(pf) else set()
     rc = 0
     for tz, langs in groups().items():
         loc = inst.astimezone(ZoneInfo(tz))
         d, t = loc.strftime('%Y-%m-%d'), loc.strftime('%H:%M')
         flag = [f'--tz={tz}']
-        if f'{tz} {d} {t}' in CFG.get('skip', []):
-            print(f'{tz} {d} {t}: уже опубликовано вручную — пропуск'); continue
+        key = f'{tz} {d} {t}'
+        if key in CFG.get('skip', []):
+            print(f'{key}: уже опубликовано вручную — пропуск'); continue
+        if key in posted:
+            print(f'{key}: этот слот уже выполнен другим запуском — пропуск'); continue
+        if not dry and pf and (t in SLOTS or t == AUDIO or any(v['date'] == d and v['time'] == t for v in videos)):
+            with open(pf, 'a') as f:
+                f.write(key + '\n')
         if t in SLOTS:
             rc |= run(['post.py', d, t] + langs + flag, dry)
         if t == AUDIO:
