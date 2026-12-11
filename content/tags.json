@@ -216,6 +216,14 @@
    "qq": "aqıret",
    "tj": "охират",
    "en": "hereafter"
+  },
+  "muammo": {
+   "uz": "muammoga_duo",
+   "ru": "дуа_от_беды",
+   "kz": "қиындыққа_дұға",
+   "qq": "qıyınshılıqqa_duwa",
+   "tj": "дуо_барои_мушкил",
+   "en": "dua_for_problems"
   }
  },
  "posts": {
@@ -814,6 +822,180 @@
   "video_dua_30dek": [
    "istigfor",
    "tavba"
+  ],
+  "w4d1_morning": [
+   "duokuchi",
+   "tong"
+  ],
+  "w4d1_ayah": [
+   "oyat",
+   "duokuchi"
+  ],
+  "w4d1_jumua": [
+   "juma"
+  ],
+  "w4d1_evening": [
+   "duokuchi"
+  ],
+  "w4d1_story": [
+   "odob",
+   "duokuchi"
+  ],
+  "w4d1_night": [
+   "qalb",
+   "ilm",
+   "uyqu"
+  ],
+  "w4d2_morning": [
+   "tong",
+   "shukr"
+  ],
+  "w4d2_ayah": [
+   "oyat",
+   "uyqu"
+  ],
+  "w4d2_dream": [
+   "uyqu",
+   "xavotir"
+  ],
+  "w4d2_problem": [
+   "muammo",
+   "uyqu",
+   "xavotir"
+  ],
+  "w4d2_hadith": [
+   "uyqu",
+   "duokuchi"
+  ],
+  "w4d2_night": [
+   "tavba",
+   "uyqu"
+  ],
+  "w4d3_morning": [
+   "oxirat",
+   "tong"
+  ],
+  "w4d3_ayah": [
+   "oyat",
+   "duokuchi"
+  ],
+  "w4d3_three": [
+   "duokuchi",
+   "sabr"
+  ],
+  "w4d3_evening": [
+   "sabr",
+   "duokuchi"
+  ],
+  "w4d3_power": [
+   "duokuchi",
+   "kasallik",
+   "qissa"
+  ],
+  "w4d3_night": [
+   "kasallik",
+   "sabr",
+   "uyqu"
+  ],
+  "w4d4_morning": [
+   "ilm",
+   "tong"
+  ],
+  "w4d4_ayah": [
+   "oyat",
+   "ilm"
+  ],
+  "w4d4_ilm": [
+   "ilm"
+  ],
+  "w4d4_problem": [
+   "muammo",
+   "ilm",
+   "ish"
+  ],
+  "w4d4_istikhara": [
+   "ish",
+   "qalb"
+  ],
+  "w4d4_night": [
+   "ish",
+   "safar",
+   "uyqu"
+  ],
+  "w4d5_morning": [
+   "qalb",
+   "tong"
+  ],
+  "w4d5_ayah": [
+   "oyat",
+   "duokuchi",
+   "gam"
+  ],
+  "w4d5_times": [
+   "duokuchi"
+  ],
+  "w4d5_evening": [
+   "duokuchi",
+   "odob"
+  ],
+  "w4d5_hadith": [
+   "duokuchi",
+   "odob"
+  ],
+  "w4d5_night": [
+   "oxirat",
+   "uyqu"
+  ],
+  "w4d6_morning": [
+   "tong",
+   "himoya"
+  ],
+  "w4d6_ayah": [
+   "oyat",
+   "xavotir"
+  ],
+  "w4d6_ibnabbas": [
+   "himoya",
+   "qalb"
+  ],
+  "w4d6_problem": [
+   "muammo",
+   "xavotir",
+   "himoya"
+  ],
+  "w4d6_story": [
+   "xavotir",
+   "qissa"
+  ],
+  "w4d6_night": [
+   "himoya",
+   "xavotir",
+   "uyqu"
+  ],
+  "w4d7_morning": [
+   "tong",
+   "oxirat"
+  ],
+  "w4d7_ayah": [
+   "oyat",
+   "odob"
+  ],
+  "w4d7_name": [
+   "duokuchi",
+   "odob"
+  ],
+  "w4d7_evening": [
+   "odob",
+   "duokuchi"
+  ],
+  "w4d7_friday": [
+   "salovot",
+   "juma"
+  ],
+  "w4d7_night": [
+   "oila",
+   "istigfor",
+   "uyqu"
   ]
  }
 }
