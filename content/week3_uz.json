@@ -1,0 +1,384 @@
+{
+ "week": "2026-12-25 — 2026-12-31 · Mavzu: yangi imkoniyat (sabr, tavba, sogʻliq, ish, odamlar, yil yakunlari)",
+ "slots": [
+  "06:30",
+  "09:00",
+  "13:00",
+  "16:30",
+  "20:00",
+  "22:30"
+ ],
+ "days": [
+  {
+   "date": "2026-12-25",
+   "weekday": "Juma",
+   "theme": "Sabr",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w3d1_morning",
+     "title": "SABR DUOSI",
+     "ar": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ",
+     "tr": "Robbana afrigʻ ʼalayna sobran va tavaffana muslimin",
+     "text": "Robbimiz, ustimizga sabr yogʻdir va bizni musulmon holimizda vafot ettir",
+     "src": "«Aʼrof» surasi, 7:126",
+     "caption": "☀️ Xayrli tong!\n\nBu duoni Firʼavnning sehrgarlari iymon keltirib, u ularni qatl bilan qoʻrqita boshlaganida aytganlar. Ular Allohdan najot emas, sabr soʻradilar.\n\nQiyin boʻlganda birinchi navbatda soʻrashga arziydigan narsa — sabr 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w3d1_ayah",
+     "caption": "📖 Kun oyati\n\n«Albatta, sabr qiluvchilarga ajrlari hisobsiz, toʻla-toʻkis berilur».\n📚 «Zumar» surasi, 39:10\n\nHar bir yaxshi amalning oʻz ajr oʻlchovi bor. Faqat sabrning oʻlchovi yoʻq.\n\nOdamlarga shikoyat qilmay chidagan har bir kuning — yozib qoʻyilgan. Hisobsiz 🤍"
+    },
+    {
+     "slot": "11:00",
+     "type": "text",
+     "id": "w3d1_jumua",
+     "caption": "🕌 Juma muborak!\n\nPaygʻambarimiz ﷺ aytdilar: «Kim juma kuni „Kahf“ surasini oʻqisa, unga ikki juma orasida nur porlab turadi».\n📚 Hokim, 3392\n\nBugun:\n✅ Juma namozidan oldin gʻusl\n✅ «Kahf» surasi\n✅ Koʻp salavot:\nAllohumma solli ʼala Muhammadin va ʼala ali Muhammad 🤍\n✅ Shomdan oldingi soʻnggi soatda duo — koʻnglingda anchadan beri yotgan narsani soʻra"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w3d1_evening",
+     "caption": "🌆 Zarba kelganda\n\nPaygʻambarimiz ﷺ qabr yonida yigʻlayotgan bir ayolning yonidan oʻtib, unga: «Allohdan qoʻrq va sabr qil», dedilar. Ayol u zotni tanimay: «Mendan nari ket, mening boshimga tushgan musibat sening boshingga tushmagan», dedi. Keyin unga bu Paygʻambar ﷺ ekanini aytishdi. U uzr soʻrab keldi, shunda u zot: «Sabr — birinchi zarba paytidadir», dedilar.\n📚 Buxoriy, 1283; Muslim, 926\n\nYomon xabar, ishdan ayrilish, bankdan qoʻngʻiroq… Eng qimmatli sabr — birinchi daqiqadagi sabr.\n\nAyt: «Inna lillahi va inna ilayhi rojiʼun» 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w3d1_story",
+     "caption": "🌱 Ummu Salama duosi\n\nUmmu Salamaning (roziyallohu anho) juda yaxshi koʻrgan eri Abu Salama vafot etdi. Paygʻambarimiz ﷺ unga musibat paytida aytiladigan soʻzlarni oʻrgatdilar: «Biz Allohnikimiz va Unga qaytuvchimiz. Allohim, musibatimda menga ajr ber va uning oʻrniga yaxshirogʻini ber».\n\nU: «Abu Salamadan kim ham yaxshiroq boʻlishi mumkin?» deb oʻyladi. Lekin baribir shu soʻzlarni aytdi. Va Alloh unga evaziga Rasulullohning ﷺ oʻzlarini nasib etdi — u zot unga uylandilar.\n📚 Muslim, 918\n\nQadrli bir narsangdan ayrildingmi? Hozircha yaxshirogʻi boʻlishiga ishonmasang ham, shu soʻzlarni ayt 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w3d1_night",
+     "title": "MUSIBAT YETGANDA",
+     "ar": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+     "tr": "Inna lillahi va inna ilayhi rojiʼun. Allohummaʼjurniy fi musibatiy va axlif liy xoyran minha",
+     "text": "Biz Allohnikimiz va Unga qaytuvchimiz. Allohim, musibatimda menga ajr ber va uning oʻrniga yaxshirogʻini ber",
+     "src": "Muslim, 918",
+     "caption": "🌙 Har qanday yoʻqotish uchun soʻzlar\n\nPaygʻambarimiz ﷺ aytdilar: kim musibat yetganda shuni aytsa, Alloh unga ajr beradi va oʻrniga yaxshirogʻini beradi.\n\nPul, ish, sogʻliq, yaqin inson — Alloh oʻrnini toʻldira olmaydigan yoʻqotish yoʻq. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Shanba",
+   "theme": "Tavba va ikkinchi imkoniyat",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w3d2_morning",
+     "title": "ODAM (A.S.) DUOSI",
+     "ar": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+     "tr": "Robbana zolamna anfusana, va in lam tagʻfir lana va tarhamna lanakunanna minal-xosirin",
+     "text": "Robbimiz, biz oʻzimizga zulm qildik. Agar bizni magʻfirat qilmasang va bizga rahm qilmasang, albatta, ziyon koʻruvchilardan boʻlamiz",
+     "src": "«Aʼrof» surasi, 7:23",
+     "caption": "☀️ Xayrli tong!\n\nBu — insoniyat tarixidagi ilk tavba soʻzlari. Ularni Odam va Havvo xato qilganlarida aytganlar.\n\nUlar oʻzlarini oqlashga urinmadilar, boshqalarni ayblamadilar. Tan oldilar — va Alloh ularni kechirdi 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w3d2_ayah",
+     "caption": "📖 Kun oyati\n\n«…magar kim tavba qilsa, iymon keltirsa va solih amal qilsa, ana oʻshalarning yomonliklarini Alloh yaxshiliklarga almashtirur. Alloh Magʻfiratli, Rahmlidir».\n📚 «Furqon» surasi, 25:70\n\nAlloh oʻtmishni shunchaki oʻchirib qoʻymaydi. U uni yaxshilikka aylantiradi.\n\nShunday xato yoʻqki, undan keyin qaytadan boshlab boʻlmasa 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w3d2_hand",
+     "caption": "🤲 Eshik kechayu kunduz ochiq\n\nPaygʻambarimiz ﷺ aytdilar: «Alloh kunduzi gunoh qilgan kishi tavba qilsin deb kechasi qoʻlini yoyadi, kechasi gunoh qilgan kishi tavba qilsin deb kunduzi qoʻlini yoyadi — quyosh magʻribdan chiqqunicha».\n📚 Muslim, 2759\n\nDushanbani, yangi oyni yoki Yangi yilni kutish shart emas.\n\nTavba aynan hozir qabul qilinadi 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w3d2_evening",
+     "caption": "🌆 Xato qiluvchilarning eng yaxshisi\n\nPaygʻambarimiz ﷺ aytdilar: «Odam bolalarining hammasi xato qiluvchidir, xato qiluvchilarning eng yaxshisi esa tavba qiluvchilardir».\n📚 Termiziy, 2499\n\nIslom sendan benuqson boʻlishni talab qilmaydi. U qaytishni talab qiladi.\n\nXato qildingmi — qayt. Yana xato qildingmi — yana qayt 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w3d2_story",
+     "caption": "🚶 Yuz kishini oʻldirgan odam\n\nBir odam 99 kishini oʻldirgan edi. U bir rohibdan oʻziga kechirim bormi, deb soʻradi. Rohib: «Yoʻq», dedi — va u uni ham oʻldirdi. Keyin u bir olimning oldiga keldi. Olim dedi: «Sen bilan tavbaning orasiga kim ham toʻsiq boʻla oladi? Yurtingdan odamlar Allohga ibodat qiladigan boshqa yurtga ket».\n\nU yoʻlga chiqdi va yoʻlning yarmida vafot etdi. Alloh farishtalarga masofani oʻlchashni buyurdi — u solihlar yurtiga yaqinroq chiqdi va kechirildi.\n📚 Buxoriy, 3470; Muslim, 2766\n\nBaʼzan tavba — bu muhitni oʻzgartirish. Toʻgʻri tomonga qoʻyilgan bitta qadam ham hisobga olinadi 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w3d2_night",
+     "title": "MAGʻFIRAT DUOSI",
+     "ar": "رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ",
+     "tr": "Robbigʻfir liy va tub ʼalayya, innaka Antat-Tavvabur-Rohim",
+     "text": "Robbim, meni magʻfirat qil va tavbamni qabul et. Albatta, Sen tavbalarni qabul qiluvchi, Rahmlisan",
+     "src": "Abu Dovud, 1516",
+     "caption": "🌙 Bir majlisda yuz marta\n\nIbn Umar aytardi: «Biz Rasulullohning ﷺ bir majlisda buni yuz marta aytganlarini sanardik».\n📚 Abu Dovud, 1516\n\nHatto Paygʻambarimiz ﷺ shunchalik koʻp istigʻfor aytgan boʻlsalar — bizga bu yanada koʻproq kerak. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Yakshanba",
+   "theme": "Sogʻliq va kasallik",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w3d3_morning",
+     "title": "SOGʻLIQ DUOSI",
+     "ar": "اللَّهُمَّ عَافِنِي فِي بَدَنِي اللَّهُمَّ عَافِنِي فِي سَمْعِي اللَّهُمَّ عَافِنِي فِي بَصَرِي لَا إِلَهَ إِلَّا أَنْتَ",
+     "tr": "Allohumma ʼafiniy fi badaniy, Allohumma ʼafiniy fi samʼiy, Allohumma ʼafiniy fi basoriy, la ilaha illa Ant",
+     "text": "Allohim, tanimga sogʻliq ber. Allohim, quloqlarimga sogʻliq ber. Allohim, koʻzlarimga sogʻliq ber. Sendan oʻzga iloh yoʻq",
+     "src": "Abu Dovud, 5090",
+     "caption": "☀️ Xayrli tong!\n\nAbu Bakra (roziyallohu anhu) buni har kuni ertalab va kechqurun uch martadan takrorlardi. U: «Men Rasulullohning ﷺ shu soʻzlar bilan duo qilganlarini eshitganman va u zotning sunnatlariga ergashishni yaxshi koʻraman», derdi.\n\nSogʻliq — biz faqat yoʻqotgandagina qadriga yetadigan neʼmat 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w3d3_ayah",
+     "caption": "📖 Kun oyati\n\n«Kasal boʻlsam, Uning Oʻzi menga shifo berur».\n📚 «Shuaro» surasi, 26:80\n\nBu — Ibrohim (alayhissalom) soʻzlari. Eʼtibor ber: «kasal boʻlsam», lekin «U shifo beradi». Kasallikni oʻziga, shifoni esa Allohga nisbat berdi.\n\nDavolan, shifokorga bor, dori ich — shifoni esa Undan soʻra 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w3d3_two",
+     "caption": "⏳ Biz qoʻldan boy beradigan ikki neʼmat\n\nPaygʻambarimiz ﷺ aytdilar: «Ikki neʼmat borki, koʻp odamlar ularda aldanib qolgan: sogʻliq va boʻsh vaqt».\n📚 Buxoriy, 6412\n\nSogʻlom ekansan va ozgina boʻlsa ham boʻsh vaqting bor ekan — sen boysan.\n\nBugun 10 daqiqani sen bilan qoladigan narsaga sarfla: Qurʼon, zikr, ota-onangga qoʻngʻiroq 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w3d3_evening",
+     "caption": "🌆 Agar biror joying ogʻrisa\n\nBir sahoba Paygʻambarimizga ﷺ tanasidagi ogʻriqdan shikoyat qildi. U zot aytdilar: «Qoʻlingni ogʻriyotgan joyga qoʻy va uch marta „Bismillah“ de, soʻng yetti marta: „Aʼuzu billahi va qudratihi min sharri ma ajidu va uhaziru“ de».\n\n«His qilayotgan va xavfsirayotgan narsamning yomonligidan Allohga va Uning qudratiga panoh tilayman».\n📚 Muslim, 2202\n\nAgar ogʻriyotgan boʻlsa, buni hozir qil. Yoningdagi bemorlarga ham oʻrgat 🤲"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w3d3_hadith",
+     "caption": "🏥 Bemorni ziyorat qil\n\nPaygʻambarimiz ﷺ aytdilar: «Bemor birodarini ziyorat qilgan musulmon to qaytgunicha jannat bogʻlarida boʻladi».\n📚 Muslim, 2568\n\nTanishlaringdan kimdir hozir kasalmi, kasalxonada yotibdimi yoki shunchaki yolgʻizmi?\n\nBorolmasang — qoʻngʻiroq qil. Besh daqiqalik suhbat — u uchun bu juda koʻp 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w3d3_night",
+     "title": "BEMOR UCHUN DUO",
+     "ar": "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَاسَ اشْفِ أَنْتَ الشَّافِي لَا شِفَاءَ إِلَّا شِفَاؤُكَ شِفَاءً لَا يُغَادِرُ سَقَمًا",
+     "tr": "Allohumma Robban-nas, azhibil-baʼs, ishfi Antash-Shafiy, la shifaʼa illa shifaʼuk, shifaʼan la yugʻodiru saqoma",
+     "text": "Allohim, ey odamlarning Robbi, dardni ketkaz va shifo ber, Sen Shifo beruvchisan. Sening shifoingdan oʻzga shifo yoʻq — hech qanday dard qoldirmaydigan shifo ber",
+     "src": "Buxoriy, 5743",
+     "caption": "🌙 Bemor uchun duo\n\nPaygʻambarimiz ﷺ bemorlarni ziyorat qilganlarida ularni oʻng qoʻllari bilan silab, shu duoni oʻqirdilar.\n📚 Buxoriy, 5743; Muslim, 2191\n\nBugun uni betob boʻlgan kishi uchun oʻqi. Alloh gʻoyibdagi kishi uchun qilingan duoni eshitadi. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Dushanba",
+   "theme": "Ish va halol daromad",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w3d4_morning",
+     "title": "TONG BARAKASI",
+     "ar": "اللَّهُمَّ بَارِكْ لِأُمَّتِي فِي بُكُورِهَا",
+     "tr": "Allohumma barik li-ummatiy fi bukuriha",
+     "text": "Allohim, ummatimga tonggi vaqtlarida baraka ber",
+     "src": "Termiziy, 1212",
+     "caption": "☀️ Xayrli tong!\n\nPaygʻambarimiz ﷺ ummatlarining tonggi soatlari uchun baraka soʻradilar. Bu hadisni rivoyat qilgan savdogar Saxr al-Gʻomidiy mollarini erta tongda joʻnatardi — va boyib ketdi.\n📚 Termiziy, 1212; Abu Dovud, 2606\n\nEng barakali ish — erta boshlangan ish 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w3d4_ayah",
+     "caption": "📖 Kun oyati\n\n«Namoz ado etilgach, yer yuziga tarqalingiz, Allohning fazlidan izlangiz va Allohni koʻp zikr qilingiz, shoyad najot topsangiz».\n📚 «Juma» surasi, 62:10\n\nIsh ham — Allohning fazlini izlash. Kun davomidagi zikr esa unga baraka beradi.\n\nIshga «Bismillah» bilan bor va ishlar orasida Uni unutma 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w3d4_hands",
+     "caption": "🛠 Oʻz qoʻling bilan topilgan non\n\nPaygʻambarimiz ﷺ aytdilar: «Hech kim hech qachon oʻz qoʻli mehnati bilan topganidan yaxshiroq taom yemagan. Allohning paygʻambari Dovud (alayhissalom) ham oʻz qoʻli mehnatidan yer edi».\n📚 Buxoriy, 2072\n\nTaksichi, hammol, kuryer, quruvchi, sotuvchi — halol ishning hech birida uyat yoʻq.\n\nFaqat birovning haqini olish uyat 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w3d4_evening",
+     "caption": "🌆 Soʻrashdan yaxshiroq\n\nPaygʻambarimiz ﷺ aytdilar: «Sizlardan biringiz arqonini olib, orqasida bir bogʻ oʻtin olib kelib sotsa va Alloh bu bilan uning yuzini saqlasa — bu odamlardan soʻrashidan yaxshiroqdir: ular berishi ham, rad etishi ham mumkin».\n📚 Buxoriy, 1471\n\nHozir yaxshi ish boʻlmasa — borini ol va yaxshirogʻini izlashda davom et.\n\nHalol mehnat qadr-qimmatingni saqlaydi 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w3d4_hadith",
+     "caption": "⚖️ Baraka qayerda yoʻqoladi\n\nPaygʻambarimiz ﷺ aytdilar: «Sotuvchi va xaridor ajralishmaguncha bitimdan voz kechish huquqiga ega. Agar ular rostgoʻy boʻlib, hammasini ochiq bayon qilishsa — bitimlari barakali boʻladi. Agar yashirishsa va yolgʻon gapirishsa — bitimlarining barakasi oʻchiriladi».\n📚 Buxoriy, 2079; Muslim, 1532\n\nAldov bilan topilgan ortiqcha foiz pul keltiradi, lekin barakani olib ketadi.\n\nSavdoda va ishda halollik — zarar emas, sarmoyadir 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w3d4_night",
+     "title": "MUSO (A.S.) DUOSI",
+     "ar": "رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+     "tr": "Robbi inniy lima anzalta ilayya min xoyrin faqir",
+     "text": "Robbim, men Sen menga tushiradigan har qanday yaxshilikka muhtojman",
+     "src": "«Qasas» surasi, 28:24",
+     "caption": "🌙 Muso (alayhissalom) duosi\n\nMuso Misrdan qochib chiqdi — uysiz, ishsiz, pulsiz. U soyaga oʻtirib, shu soʻzlarni aytdi. Oʻsha kuniyoq Alloh unga ish, boshpana va oila berdi.\n📚 «Qasas» surasi, 28:24–27\n\nAgar hozir ishsiz boʻlsang — shu duoni ayt. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Seshanba",
+   "theme": "Odamlar va kechirimlilik",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w3d5_morning",
+     "title": "GOʻZAL AXLOQ DUOSI",
+     "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الْأَخْلَاقِ وَالْأَعْمَالِ وَالْأَهْوَاءِ",
+     "tr": "Allohumma inniy aʼuzu bika min munkarotil-axloqi val-aʼmali val-ahvaʼ",
+     "text": "Allohim, yomon axloqdan, yomon amallardan va havoyi nafsdan Sendan panoh tilayman",
+     "src": "Termiziy, 3591",
+     "caption": "☀️ Xayrli tong!\n\nPaygʻambarimiz ﷺ Allohdan yomon axloqdan panoh soʻrardilar.\n\nQiyinchiliklar bizni qoʻpol qilib qoʻyadi. Bugun birorta soʻzing ham yaqinlaringni ranjitmasligini soʻra 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w3d5_ayah",
+     "caption": "📖 Kun oyati\n\n«Afv etsinlar va kechirsinlar. Alloh sizlarni magʻfirat qilishini istamaysizmi?»\n📚 «Nur» surasi, 24:22\n\nBu oyat Abu Bakr qiziga tuhmat qilgan qarindoshiga endi yordam bermaslikka qasam ichganida nozil boʻlgan. Oyatni eshitgach, Abu Bakr: «Albatta, Alloh meni magʻfirat qilishini istayman», dedi — va unga yana yordam bera boshladi.\n\nOdamlarni kechirib, oʻzing uchun magʻfirat eshigini ochasan 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w3d5_rizq",
+     "caption": "💰 Rizqni qanday kengaytirish mumkin\n\nPaygʻambarimiz ﷺ aytdilar: «Kim rizqi kengaytirilishini va umri uzaytirilishini xohlasa, qarindoshlik rishtalarini bogʻlasin».\n📚 Buxoriy, 5986; Muslim, 2557\n\nBiz pulni yangi qoʻshimcha ishlardan izlaymiz, Paygʻambarimiz ﷺ esa qarindoshlarga ishora qildilar.\n\nBugun anchadan beri gaplashmagan qarindoshingga qoʻngʻiroq qil 📞"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w3d5_evening",
+     "caption": "🌆 Qarindoshlikni haqiqiy bogʻlovchi kim\n\nPaygʻambarimiz ﷺ aytdilar: «Qarindoshlikni bogʻlovchi — yaxshilikka yaxshilik bilan javob beruvchi emas. Balki u bilan aloqani uzishganda, uni qayta tiklovchidir».\n📚 Buxoriy, 5991\n\nSenga yaxshilik qilganlarga yaxshi boʻlish oson. Ajr esa — birinchi qadamni qoʻymaydiganlarga birinchi boʻlib qadam qoʻyganing uchun 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w3d5_hadith",
+     "caption": "🤝 Uch kundan ortiq emas\n\nPaygʻambarimiz ﷺ aytdilar: «Musulmonga birodaridan uch kundan ortiq arazlashib yurishi halol emas: uchrashganda biri yuz oʻgiradi, boshqasi ham yuz oʻgiradi. Ularning yaxshisi — birinchi boʻlib salom berganidir».\n📚 Buxoriy, 6077; Muslim, 2560\n\nHozir kim bilan gaplashmay yuribsan?\n\nBugun unga hech boʻlmasa «Assalomu alaykum» deb yoz. Bu allaqachon nafsing ustidan gʻalaba 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w3d5_night",
+     "title": "GINASIZ QALB",
+     "ar": "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا",
+     "tr": "Robbanagʻfir lana va li-ixvaninallazina sabaquna bil-iyman, va la tajʼal fi qulubina gʻillal lillazina amanu",
+     "text": "Robbimiz, bizni va bizdan oldin iymon bilan oʻtgan birodarlarimizni magʻfirat qil va qalblarimizda iymon keltirganlarga nisbatan gina qoldirma",
+     "src": "«Hashr» surasi, 59:10",
+     "caption": "🌙 Uxlashdan oldin pok qalb\n\nQurʼon bu duo orqali bizga oʻzimizdan oldin oʻtganlar uchun duo qilishni va ginasiz qalb soʻrashni oʻrgatadi.\n\nUxlashdan oldin xafagarchiliklarni qoʻyib yubor — shunda uxlash ham, yashash ham yengilroq boʻladi. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Chorshanba",
+   "theme": "Vaqt va yil yakunlari",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w3d6_morning",
+     "title": "AZONDAN KEYIN",
+     "ar": "رَضِيتُ بِاللَّهِ رَبًّا وَبِمُحَمَّدٍ رَسُولًا وَبِالْإِسْلَامِ دِينًا",
+     "tr": "Roziytu billahi Robban, va bi-Muhammadin Rasulan, va bil-Islami dina",
+     "text": "Allohni Robb deb, Muhammadni Rasul deb va Islomni din deb rozi boʻldim",
+     "src": "Muslim, 386",
+     "caption": "☀️ Xayrli tong!\n\nPaygʻambarimiz ﷺ aytdilar: kim azonni eshitib, shu soʻzlarni aytsa, gunohlari kechiriladi.\n📚 Muslim, 386\n\nYil yakunlaridan oldin eng asosiy boyligingni esla: Alloh, Islom va Paygʻambarimiz ﷺ. Qolgani oʻzi ergashib keladi 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w3d6_ayah",
+     "caption": "📖 Kun oyati\n\n«Asrga qasamki, albatta, inson ziyondadir. Magar iymon keltirgan, solih amallar qilgan, bir-birlarini haqqa chaqirgan va bir-birlarini sabrga chaqirganlar bundan mustasno».\n📚 «Asr» surasi, 103:1–3\n\nImom Shofiʼiy aytgan: agar Alloh odamlarga faqat shu surani nozil qilganida ham, u yetarli boʻlardi.\n\nIymon, amal, haq, sabr — yilni ziyondan qutqaradigan toʻrt narsa 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w3d6_four",
+     "caption": "❓ Toʻrt savol\n\nPaygʻambarimiz ﷺ aytdilar: «Qiyomat kuni bandadan toʻrt narsa soʻralmaguncha uning oyoqlari joyidan siljimaydi: umri haqida — uni nimaga sarfladi, ilmi haqida — u bilan nima qildi, mol-mulki haqida — uni qayerdan topdi va nimaga sarfladi, tanasi haqida — uni nima yoʻlda toliqtirdi».\n📚 Termiziy, 2417\n\nYil deyarli tugadi. Shu toʻrt savolga oʻzingga halol javob berib koʻr.\n\nOʻshanda savolni eshitgandan koʻra, hozir oʻzingdan soʻraganing yaxshiroq 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w3d6_evening",
+     "caption": "🌆 Beshdan oldin besh\n\nPaygʻambarimiz ﷺ aytdilar: «Besh narsadan oldin besh narsani gʻanimat bil: keksalikdan oldin yoshligingni, kasallikdan oldin sogʻligingni, kambagʻallikdan oldin boyligingni, bandlikdan oldin boʻsh vaqtingni va oʻlimdan oldin hayotingni».\n📚 Hokim, 7846\n\nHozir qiyin boʻlsa ham — shu beshtadan nimadir senda bor.\n\nErtaga u bilan nima qilasan? 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w3d6_muhasaba",
+     "caption": "📓 Oʻzingdan oʻzing hisob ol\n\nUmar (roziyallohu anhu) aytardi: «Sizlardan hisob olinishidan oldin oʻzingizdan hisob olinglar va tortilishingizdan oldin oʻzingizni tortib koʻringlar».\n📚 Termiziy, 2459-hadisdan keyin\n\nBu kecha uchun besh savol:\n✅ Qaysi namozni eng koʻp qoldirdim?\n✅ Kimni xafa qilib, undan kechirim soʻramadim?\n✅ Kimning qarzini hali qaytarmadim?\n✅ Shu yilning oʻzida qaysi gunohni tark etmoqchiman?\n✅ Ertaga qaysi bitta yaxshi ishni boshlayman?\n\nJavoblarni yozib qoʻy. Bu odamlar uchun emas, oʻzing uchun 🤍"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w3d6_night",
+     "title": "NEʼMATLARNI SAQLASH",
+     "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ",
+     "tr": "Allohumma inniy aʼuzu bika min zavali niʼmatik, va tahavvuli ʼafiyatik, va fujaʼati niqmatik, va jamiʼi saxotik",
+     "text": "Allohim, neʼmatingning zavolidan, bergan ofiyatingning oʻzgarishidan, toʻsatdan keladigan jazoingdan va barcha gʻazabingdan Sendan panoh tilayman",
+     "src": "Muslim, 2739",
+     "caption": "🌙 Borini saqlash\n\nBu — Paygʻambarimiz ﷺ duosi: berilgan neʼmatlarni yoʻqotmaslik soʻrovi.\n\nBiz koʻpincha yangisini soʻraymiz-u, borini — iymon, sogʻliq, oila, boshimiz ustidagi tomni saqlab qolishni soʻrashni unutamiz. Xayrli tun 🤍"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Payshanba",
+   "theme": "Shukr va umid",
+   "posts": [
+    {
+     "slot": "06:30",
+     "type": "card",
+     "id": "w3d7_morning",
+     "title": "SHUKR DUOSI",
+     "ar": "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَى وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ",
+     "tr": "Robbi avziʼniy an ashkuro niʼmatakallatiy anʼamta ʼalayya va ʼala volidayya va an aʼmala solihan tarzoh",
+     "text": "Robbim, menga va ota-onamga bergan neʼmatingga shukr qilishimga va Sen rozi boʻladigan solih amal qilishimga ilhom ber",
+     "src": "«Naml» surasi, 27:19",
+     "caption": "☀️ Xayrli tong!\n\nBu — Sulaymon (alayhissalom) duosi. Unda hech kimda boʻlmagan podshohlik bor edi — va u faqat bir narsani soʻradi: shukr qila bilishni.\n\nYilning soʻnggi kunini shukr bilan boshla 🤍"
+    },
+    {
+     "slot": "09:00",
+     "type": "text",
+     "id": "w3d7_ayah",
+     "caption": "📖 Kun oyati\n\n«Agar shukr qilsangiz, albatta, sizlarga yanada ziyoda qilurman».\n📚 «Ibrohim» surasi, 14:7\n\nShukr — hammasi yaxshi boʻlgandagi yakun emas. U yangi eshiklarni ochadigan kalitdir.\n\nBugun shu yil uchun Allohga shukr qiladigan uchta neʼmatingni yozib qoʻy 🤍"
+    },
+    {
+     "slot": "13:00",
+     "type": "text",
+     "id": "w3d7_people",
+     "caption": "🙏 Odamlarga rahmat ayt\n\nPaygʻambarimiz ﷺ aytdilar: «Odamlarga shukr qilmagan Allohga shukr qilmaydi».\n📚 Abu Dovud, 4811; Termiziy, 1954\n\nShu ogʻir yilda senga kim yordam berdi? Qarz berdi, soʻz bilan qoʻllab-quvvatladi, boshpana berdi, ishda oʻrningni bosdi?\n\nBugun hech boʻlmasa uch kishiga yoz: «Rahmat, Alloh seni yaxshilik bilan mukofotlasin» — «Jazakallohu xoyran» 🤍"
+    },
+    {
+     "slot": "16:30",
+     "type": "text",
+     "id": "w3d7_evening",
+     "caption": "🌆 Alloh haqida yaxshi gumonda boʻl\n\nPaygʻambarimiz ﷺ Allohning shunday deganini yetkazdilar: «Men bandamning Men haqimdagi gumoni oldidaman va u Meni zikr qilganda, Men u bilan birgaman».\n📚 Buxoriy, 7405; Muslim, 2675\n\nKelgusi yilni qanday kutyapsan — boʻm-boʻsh va ogʻirmi yoki Allohning rahmatiga toʻlami?\n\nUndan yaxshilik kut. U bandasining gumoni oldidadir 🤍"
+    },
+    {
+     "slot": "20:00",
+     "type": "text",
+     "id": "w3d7_friday",
+     "caption": "🌙 Bu kecha — juma kechasi\n\nPaygʻambarimiz ﷺ aytdilar: «Quyosh chiqqan kunlarning eng yaxshisi — juma kunidir. Shu kuni Odam yaratildi, shu kuni jannatga kiritildi va shu kuni undan chiqarildi. Qiyomat ham faqat juma kuni boʻladi».\n📚 Muslim, 854\n\nBugun koʻpchilik Yangi yilni kutib oladi. Musulmon uchun esa bu kecha boshqa jihati bilan alohida — bu juma kechasi.\n\n✅ «Kahf» surasi\n✅ Paygʻambarimizga ﷺ koʻp salavot\n✅ Oʻzing, oilang va hozir qiynalayotganlar uchun duo 🤲"
+    },
+    {
+     "slot": "22:30",
+     "type": "card",
+     "id": "w3d7_night",
+     "title": "IKKI DUNYO YAXSHILIGI",
+     "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+     "tr": "Robbana atina fid-dunya hasanatan va fil-axiroti hasanatan va qina ʼazaban-nar",
+     "text": "Robbimiz, bizga dunyoda ham yaxshilik, oxiratda ham yaxshilik ato et va bizni doʻzax azobidan saqla",
+     "src": "«Baqara» surasi, 2:201",
+     "caption": "🌙 Paygʻambarimizning ﷺ eng koʻp qilgan duolari\n\nAnas (roziyallohu anhu) aytardi: Paygʻambarimiz ﷺ koʻpincha aynan shu soʻzlar bilan duo qilardilar.\n📚 Buxoriy, 6389\n\nDunyo va oxiratning barcha yaxshiligi — bitta qisqa iltijoda. Bu yilning soʻnggi duosi shu boʻlsin. Xayrli tun 🤍"
+    }
+   ]
+  }
+ ]
+}
