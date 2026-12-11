@@ -5,7 +5,7 @@ import json, os, sys, glob, urllib.request, uuid
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
-FILES = {l: f'week1_{l}.json' for l in ['ru', 'kz', 'qq', 'uz']}
+FILES = {l: f'week1_{l}.json' for l in ['ru', 'kz', 'qq', 'uz', 'tj', 'en']}
 
 def api(method, fields, photo=None):
     token = os.environ['TELEGRAM_BOT_TOKEN']
