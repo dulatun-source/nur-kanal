@@ -29,6 +29,15 @@ def send_audio(chat, caption, title, performer, path, thumb):
     except urllib.error.HTTPError as e:
         return json.load(e)
 
+def tz_skip(lang):
+    """Канал со своим часовым поясом публикуется только задачами с тем же --tz=..."""
+    want = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--tz=')), CFG['timezone'])
+    own = CFG['channels'][lang].get('timezone', CFG['timezone'])
+    if own != want:
+        print(lang, f'пропуск: у канала своё время ({own}), он публикуется отдельной задачей')
+        return True
+    return False
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     dry = '--dry' in sys.argv
@@ -37,6 +46,7 @@ def main():
     path = os.path.join(ROOT, 'audio', 'nochnoe', e['file'])
     thumb = os.path.join(ROOT, 'audio', 'nochnoe', 'cover.jpg')
     for lang in langs:
+        if tz_skip(lang): continue
         if lang not in e['caption'] or not os.path.exists(path):
             print(f'{lang}: нет аудио или подписи на {date}'); continue
         chat = CFG['channels'][lang]['chat_id']

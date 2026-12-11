@@ -23,7 +23,9 @@
     },
     "en": {
       "brand": "NUR · DUA & DHIKR",
-      "chat_id": "@nur_dua_en"
+      "chat_id": "@nur_dua_en",
+      "timezone": "Etc/GMT+2",
+      "_timezone": "Канал EN выходит на 7 часов позже Ташкента (UTC-2). Его публикуют отдельные задачи с --tz=Etc/GMT+2."
     }
   }
 }
