@@ -88,13 +88,13 @@
      "slot": "13:00",
      "type": "text",
      "id": "w3d2_hand",
-     "caption": "🤲 Eshik kechayu kunduz ochiq\n\nPaygʻambarimiz ﷺ aytdilar: «Alloh kunduzi gunoh qilgan banda tavba qilsin deb kechasi qoʻlini yoyadi, kechasi gunoh qilgan banda tavba qilsin deb kunduzi qoʻlini yoyadi. Bu quyosh magʻribdan chiqquniga qadar davom etadi».\n📚 Muslim, 2759\n\nTavba uchun dushanbani, yangi oyni yoki Yangi yilni kutish shart emas.\n\nTavba aynan hozir qabul qilinadi 🤍"
+     "caption": "🤲 Eshik kechayu kunduz ochiq\n\nPaygʻambarimiz ﷺ aytdilar: «Alloh kunduzi gunoh qilgan banda tavba qilsin deb kechasi qoʻlini yoyadi, kechasi gunoh qilgan banda tavba qilsin deb kunduzi qoʻlini yoyadi. Bu quyosh magʻribdan chiqqunga qadar davom etadi».\n📚 Muslim, 2759\n\nTavba uchun dushanbani, yangi oyni yoki Yangi yilni kutish shart emas.\n\nTavba aynan hozir qabul qilinadi 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w3d2_evening",
-     "caption": "🌆 Xatokorlarning eng yaxshisi\n\nPaygʻambarimiz ﷺ aytdilar: «Odam bolasining barchasi xatokor. Xatokorlarning eng yaxshisi esa tavba qiluvchilardir».\n📚 Termiziy, 2499\n\nIslom sizdan beayb boʻlishni talab qilmaydi. Undan talab — qaytish.\n\nXato qildingizmi — qayting. Yana xato qildingizmi — yana qayting 🤍"
+     "caption": "🌆 Xatokorlarning eng yaxshisi\n\nPaygʻambarimiz ﷺ aytdilar: «Odam bolasining barchasi xatokor. Xatokorlarning eng yaxshisi esa tavba qiluvchilardir».\n📚 Termiziy, 2499\n\nIslom sizdan beayb boʻlishni talab qilmaydi. Talab qilinadigani — qaytish.\n\nXato qildingizmi — qayting. Yana xato qildingizmi — yana qayting 🤍"
     },
     {
      "slot": "20:00",
@@ -180,7 +180,7 @@
      "title": "TONG BARAKASI",
      "ar": "اللَّهُمَّ بَارِكْ لِأُمَّتِي فِي بُكُورِهَا",
      "tr": "Allohumma barik li-ummatiy fi bukuriha",
-     "text": "Allohim, ummatimga erta tonglarida baraka ber",
+     "text": "Allohim, ummatimga tong chogʻlarida baraka ber",
      "src": "Termiziy, 1212",
      "caption": "☀️ Xayrli tong!\n\nPaygʻambarimiz ﷺ ummatlarining tong chogʻidagi ishlariga baraka soʻradilar. Bu hadisni rivoyat qilgan savdogar Saxr al-Gʻomidiy molini erta tongda joʻnatar edi — va boyib ketdi.\n📚 Termiziy, 1212; Abu Dovud, 2606\n\nEng barakali ish — erta boshlangan ish 🤍"
     },
@@ -253,7 +253,7 @@
      "slot": "16:30",
      "type": "text",
      "id": "w3d5_evening",
-     "caption": "🌆 Haqiqiy silai rahm\n\nPaygʻambarimiz ﷺ aytdilar: «Yaxshilikka yaxshilik bilan javob bergan kishi silai rahm qiluvchi emas. Haqiqiy silai rahm qiluvchi — qarindoshlari aloqani uzganda, uni qayta bogʻlaydigan kishidir».\n📚 Buxoriy, 5991\n\nSizga yaxshilik qilganlarga yaxshi boʻlish oson. Ajr esa oʻzi birinchi qadam qoʻymaydiganlarga sizning birinchi boʻlib qadam qoʻyganingizdadir 🤍"
+     "caption": "🌆 Haqiqiy silai rahm\n\nPaygʻambarimiz ﷺ aytdilar: «Yaxshilikka yaxshilik bilan javob bergan kishi silai rahm qiluvchi emas. Haqiqiy silai rahm qiluvchi — qarindoshlari aloqani uzganda, uni qayta bogʻlaydigan kishidir».\n📚 Buxoriy, 5991\n\nSizga yaxshilik qilganlarga yaxshi boʻlish oson. Ajr esa oʻzi qadam qoʻymaydiganlarga birinchi boʻlib qadam qoʻyishingizdadir 🤍"
     },
     {
      "slot": "20:00",
