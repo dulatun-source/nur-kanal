@@ -833,3 +833,15 @@ kz оглавление без изменений HTTP Error 400: Bad Request
 qq оглавление без изменений HTTP Error 400: Bad Request
 tj оглавление без изменений <urlopen error [Errno 104] Connection reset by peer>
 en оглавление без изменений HTTP Error 400: Bad Request
+=== 2026-12-12 16:28:28 UTC · schedule
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-12 15:00 UTC, опоздание 1:28:28.601680
+Asia/Tashkent 2026-12-12 20:00: этот слот уже выполнен другим запуском — пропуск
+Etc/GMT+2 2026-12-12 13:00: этот слот уже выполнен другим запуском — пропуск
+>> python3 katalog.py
+uz оглавление без изменений HTTP Error 400: Bad Request
+ru оглавление без изменений HTTP Error 400: Bad Request
+kz оглавление без изменений HTTP Error 400: Bad Request
+qq оглавление без изменений HTTP Error 400: Bad Request
+tj оглавление без изменений HTTP Error 400: Bad Request
+en оглавление без изменений HTTP Error 400: Bad Request
