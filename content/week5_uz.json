@@ -41,7 +41,7 @@
      "slot": "16:30",
      "type": "text",
      "id": "w5d1_evening",
-     "caption": "🌆 Boʻsh qaytarilmaydigan qoʻllar\n\nPaygʻambarimiz ﷺ aytdilar: «Albatta, Robbingiz hayoli va karamlidir. Bandasi Unga qoʻl koʻtarsa, ularni boʻsh qaytarishdan hayo qiladi».\n📚 Abu Dovud, 1488; Termiziy, 3556\n\nOdamlar eshigini koʻp qoqqan kishidan zerikadi. Alloh esa Uning eshigini qoqmaganni yoqtirmaydi.\n\nBugun qoʻlingizni koʻtaring — u boʻsh qaytmaydi 🤍"
+     "caption": "🌆 Boʻsh qaytarilmaydigan qoʻllar\n\nPaygʻambarimiz ﷺ aytdilar: «Albatta, Robbingiz hayoli va karamlidir. Bandasi Unga qoʻl koʻtarsa, ularni boʻsh qaytarishdan hayo qiladi».\n📚 Abu Dovud, 1488; Termiziy, 3556\n\nOdamlar eshigini koʻp qoqqan kishidan zerikadi. Alloh esa Oʻz eshigini qoqmaganni yoqtirmaydi.\n\nBugun qoʻlingizni koʻtaring — u boʻsh qaytmaydi 🤍"
     },
     {
      "slot": "20:00",
@@ -76,7 +76,7 @@
      "tr": "Robbi anzilniy munzalan mubarokan va Anta xoyrul-munzilin",
      "text": "Robbim, meni muborak manzilga tushir. Sen manzilga tushiruvchilarning eng yaxshisisan",
      "src": "«Muʼminun» surasi, 23:29",
-     "caption": "☀️ Xayrli tong!\n\nAlloh bu duoni Nuh alayhissalomga kemaga minganidan soʻng oʻrgatdi: «Va ayting: „Robbim, meni muborak manzilga tushir…“»\n📚 «Muʼminun» surasi, 23:28–29\n\nYoʻlga chiqyapsizmi, yangi uyga koʻchyapsizmi yoki yangi ishga boryapsizmi — har bir manzilni shu duo bilan soʻrang 🤍"
+     "caption": "☀️ Xayrli tong!\n\nAlloh bu duoni Nuh alayhissalomga kemaga minganidan soʻng oʻrgatdi: «Va ayting: „Robbim, meni muborak manzilga tushir…“»\n📚 «Muʼminun» surasi, 23:28–29\n\nYoʻlga chiqyapsizmi, yangi uyga koʻchyapsizmi yoki yangi ishga boryapsizmi — har bir yangi manzilga shu duo bilan qadam qoʻying 🤍"
     },
     {
      "slot": "09:00",
@@ -88,7 +88,7 @@
      "slot": "13:00",
      "type": "text",
      "id": "w5d2_shaban",
-     "caption": "🌙 Shaʼbon oyi kirib kelmoqda\n\nShu kunlarda (hilol koʻrinishiga qarab) Shaʼbon oyi kiradi — Ramazondan oldingi soʻnggi oy.\n\nOisha (roziyallohu anho) aytadi: «Paygʻambarimiz ﷺ ning Ramazondan boshqa biror oyni toʻliq roʻza tutganlarini koʻrmadim. Shaʼbondagidan koʻproq roʻza tutgan oylarini ham koʻrmadim».\n📚 Buxoriy, 1969; Muslim, 1156\n\nUsoma ibn Zayd (roziyallohu anhu) buning sababini soʻraganda, u zot ﷺ dedilar: «Bu — Rajab bilan Ramazon orasidagi, odamlar gʻofil qoladigan oy. Unda amallar olamlar Robbiga koʻtariladi. Men amalim roʻzador holimda koʻtarilishini yaxshi koʻraman».\n📚 Nasoiy, 2357\n\nShaʼbonda:\n✅ Ramazon qazosi boʻlsa — avval uni tuting\n✅ Imkon qadar nafl roʻza: dushanba, payshanba yoki oyning bir necha kuni\n✅ Qurʼon tilovatini asta-sekin koʻpaytiring — Ramazonga tayyorgarlik 🤍"
+     "caption": "🌙 Shaʼbon oyi kirib kelmoqda\n\nShu kunlarda (hilol koʻrinishiga qarab) Shaʼbon oyi kiradi — Ramazondan oldingi soʻnggi oy.\n\nOisha (roziyallohu anho) aytadi: «Paygʻambarimizning ﷺ Ramazondan boshqa biror oyni toʻliq roʻza tutganlarini koʻrmadim. Shaʼbondagidan koʻproq roʻza tutgan oylarini ham koʻrmadim».\n📚 Buxoriy, 1969; Muslim, 1156\n\nUsoma ibn Zayd (roziyallohu anhu) buning sababini soʻraganda, u zot ﷺ dedilar: «Bu — Rajab bilan Ramazon orasidagi, odamlar gʻofil qoladigan oy. Unda amallar olamlar Robbiga koʻtariladi. Men amalim roʻzador holimda koʻtarilishini yaxshi koʻraman».\n📚 Nasoiy, 2357\n\nShaʼbonda:\n✅ Ramazon qazosi boʻlsa — avval uni tuting\n✅ Imkon qadar nafl roʻza: dushanba, payshanba yoki oyning bir necha kuni\n✅ Qurʼon tilovatini asta-sekin koʻpaytiring — Ramazonga tayyorgarlik 🤍"
     },
     {
      "slot": "16:30",
@@ -259,13 +259,13 @@
      "slot": "16:30",
      "type": "text",
      "id": "w5d5_evening",
-     "caption": "🌆 Yaqiningizni ismi bilan duo qiling\n\nAnas (roziyallohu anhu)ning onasi: «Ey Allohning Rasuli, xizmatkoringiz Anas uchun Allohga duo qiling», dedi. U zot ﷺ: «Allohim, uning molini va farzandini koʻpaytir va unga berganingda baraka ber», dedilar.\n📚 Buxoriy, 6334; Muslim, 2480\n\nOna farzandi uchun duo soʻradi, Paygʻambarimiz ﷺ esa uni ismi bilan duo qildilar. Anas uzoq umr koʻrdi, farzandlari va nevaralari koʻpaydi.\n\nBugun duoingizda farzandlaringiz, ota-onangiz, juftingizni birma-bir, ismi bilan ayting 🤍"
+     "caption": "🌆 Yaqiningizni ismi bilan duo qiling\n\nAnas (roziyallohu anhu)ning onasi: «Ey Allohning Rasuli, xizmatkoringiz Anas uchun Allohga duo qiling», dedi. U zot ﷺ: «Allohim, uning molini va farzandini koʻpaytir va unga berganingda baraka ber», dedilar.\n📚 Buxoriy, 6334; Muslim, 2480\n\nOna farzandi uchun duo soʻradi, Paygʻambarimiz ﷺ esa uni ismi bilan duo qildilar. Anas uzoq umr koʻrdi, farzandlari va nevaralari koʻpaydi.\n\nBugun duoingizda farzandlaringizni, ota-onangizni, juftingizni birma-bir, ismi bilan tilga oling 🤍"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w5d5_story",
-     "caption": "🚪 Ochilgan eshik\n\nAbu Hurayra (roziyallohu anhu) onasini Islomga chaqirar, ammo u rad etar edi. Bir kuni onasi Paygʻambarimiz ﷺ haqida yoqimsiz gap aytdi. Abu Hurayra yigʻlab u zotning ﷺ huzurlariga keldi va onasining hidoyati uchun duo qilishlarini soʻradi.\n\nPaygʻambarimiz ﷺ: «Allohim, Abu Hurayraning onasini hidoyat qil», dedilar.\n\nAbu Hurayra xursand boʻlib uyiga yugurdi. Eshik yopiq edi. Onasi uning qadam tovushini eshitib: «Joyingda tur, ey Abu Hurayra», dedi. Ichkaridan suv shildirashi eshitildi. Onasi gʻusl qilib, kiyinib, roʻmolini oʻrashga ham ulgurmay eshikni ochdi va dedi: «Ashhadu an la ilaha illalloh, va ashhadu anna Muhammadan ʼabduhu va rasuluh».\n\nAbu Hurayra quvonchdan yigʻlab ortga qaytdi. Paygʻambarimiz ﷺ Allohga hamd aytdilar.\n📚 Muslim, 2491\n\nYaqiningiz sizni tinglamayaptimi? Uni Allohga aytishda davom eting. Qalblar Uning qoʻlida 🤍"
+     "caption": "🚪 Ochilgan eshik\n\nAbu Hurayra (roziyallohu anhu) onasini Islomga chaqirar, ammo u rad etar edi. Bir kuni onasi Paygʻambarimiz ﷺ haqida yoqimsiz gap aytdi. Abu Hurayra yigʻlab u zotning ﷺ huzurlariga keldi va onasining hidoyati uchun duo qilishlarini soʻradi.\n\nPaygʻambarimiz ﷺ: «Allohim, Abu Hurayraning onasini hidoyat qil», dedilar.\n\nAbu Hurayra xursand boʻlib uyiga yugurdi. Eshik yopiq edi. Onasi uning qadam tovushini eshitib: «Joyingda tur, ey Abu Hurayra», dedi. Ichkaridan suv shildirashi eshitildi. Onasi gʻusl qilib, kiyinib, roʻmolini oʻrashga ham ulgurmay eshikni ochdi va dedi: «Ashhadu an la ilaha illalloh, va ashhadu anna Muhammadan ʼabduhu va rasuluh».\n\nAbu Hurayra quvonchdan yigʻlab Paygʻambarimiz ﷺ huzurlariga qaytdi. U zot Allohga hamd aytdilar.\n📚 Muslim, 2491\n\nYaqiningiz sizni tinglamayaptimi? Uni Allohga aytishda davom eting. Qalblar Uning qoʻlida 🤍"
     },
     {
      "slot": "22:30",
@@ -300,7 +300,7 @@
      "slot": "09:00",
      "type": "text",
      "id": "w5d6_ayah",
-     "caption": "📖 Kun oyati\n\n«Osmonlar va yerning mulki Allohnikidir. U xohlaganini yaratadi: xohlaganiga qizlar, xohlaganiga oʻgʻillar hadya etadi yoki ularni oʻgʻil va qiz qilib juftlaydi, xohlaganini esa tugʻmas qilib qoʻyadi. Albatta, U biluvchi, qodirdir».\n📚 «Shuro» surasi, 42:49–50\n\nFarzand — Allohning hadyasi. Uning kechikishi hech kimning aybi yoki jazosi emas.\n\nFarzand kutayotgan oilalarni gap bilan emas, duo bilan qoʻllang 🤍"
+     "caption": "📖 Kun oyati\n\n«Osmonlar va yerning mulki Allohnikidir. U xohlaganini yaratadi: xohlaganiga qizlar, xohlaganiga oʻgʻillar hadya etadi yoki ularni oʻgʻil va qiz qilib juftlaydi, xohlaganini esa tugʻmas qilib qoʻyadi. Albatta, U Biluvchi, Qodirdir».\n📚 «Shuro» surasi, 42:49–50\n\nFarzand — Allohning hadyasi. Uning kechikishi hech kimning aybi yoki jazosi emas.\n\nFarzand kutayotgan oilalarni gap bilan emas, duo bilan qoʻllang 🤍"
     },
     {
      "slot": "13:00",
@@ -356,7 +356,7 @@
      "slot": "09:00",
      "type": "text",
      "id": "w5d7_ayah",
-     "caption": "📖 Kun oyati\n\n«Agar sizni shaytondan bir vasvasa qoʻzgʻasa, Allohdan panoh tilang. Albatta, U eshituvchi, biluvchidir. Taqvo qilganlarga shaytondan bir vasvasa tegsa, (Allohni) eslaydilar va shu zahoti (haqni) koʻra boshlaydilar».\n📚 «Aʼrof» surasi, 7:200–201\n\nVasvasa kelishi — ayb emas. Unga ergashib ketish — xato.\n\nEslash — chiqish yoʻli 🤍"
+     "caption": "📖 Kun oyati\n\n«Agar sizni shaytondan bir vasvasa qoʻzgʻasa, Allohdan panoh tilang. Albatta, U Eshituvchi, Biluvchidir. Taqvo qilganlarga shaytondan bir vasvasa tegsa, (Allohni) eslaydilar va shu zahoti (haqni) koʻra boshlaydilar».\n📚 «Aʼrof» surasi, 7:200–201\n\nVasvasa kelishi — ayb emas. Unga ergashib ketish — xato.\n\nEslash — chiqish yoʻli 🤍"
     },
     {
      "slot": "13:00",
@@ -374,7 +374,7 @@
      "slot": "20:00",
      "type": "text",
      "id": "w5d7_friday",
-     "caption": "🌙 Juma kechasi: baxil boʻlmang\n\nPaygʻambarimiz ﷺ aytdilar: «Haqiqiy baxil — huzurida mening ismim zikr qilinganda menga salovot aytmagan kishidir».\n📚 Termiziy, 3546\n\nBu kecha — juma kechasi:\n✅ Koʻp salovot: Allohumma solli ʼala Muhammadin va ʼala ali Muhammad\n✅ «Kahf» surasi\n✅ Shu haftaning duolari: safar, gʻazab, farzand — kerak boʻlganlarini saqlab qoʻying va yaqinlaringizga yuboring 🤲"
+     "caption": "🌙 Juma kechasi: baxil boʻlmang\n\nPaygʻambarimiz ﷺ aytdilar: «Haqiqiy baxil — huzurida mening ismim zikr qilinganda menga salavot aytmagan kishidir».\n📚 Termiziy, 3546\n\nBu kecha — juma kechasi:\n✅ Koʻp salavot: Allohumma solli ʼala Muhammadin va ʼala ali Muhammad\n✅ «Kahf» surasi\n✅ Shu haftaning duolari: safar, gʻazab, farzand — kerak boʻlganlarini saqlab qoʻying va yaqinlaringizga yuboring 🤲"
     },
     {
      "slot": "22:30",
