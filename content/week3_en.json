@@ -127,7 +127,7 @@
      "title": "DUA FOR HEALTH",
      "ar": "اللَّهُمَّ عَافِنِي فِي بَدَنِي اللَّهُمَّ عَافِنِي فِي سَمْعِي اللَّهُمَّ عَافِنِي فِي بَصَرِي لَا إِلَهَ إِلَّا أَنْتَ",
      "tr": "Allahumma ʿafini fi badani, Allahumma ʿafini fi samʿi, Allahumma ʿafini fi basari, la ilaha illa Ant",
-     "text": "O Allah, grant well-being to my body. O Allah, grant well-being to my hearing. O Allah, grant well-being to my sight. There is no god but You",
+     "text": "O Allah, grant me well-being in my body, in my hearing and in my sight. There is no god but You",
      "src": "Abu Dawud, 5090",
      "caption": "☀️ Good morning!\n\nAbu Bakrah (may Allah be pleased with him) would repeat this dua three times every morning and every evening. He used to say: «I heard the Messenger of Allah ﷺ make dua with these words, and I love to follow his Sunnah.»\n\nHealth is a blessing whose value we often realise only once we lose it 🤍"
     },
@@ -153,7 +153,7 @@
      "slot": "20:00",
      "type": "text",
      "id": "w3d3_hadith",
-     "caption": "🏥 Check on the sick\n\nThe Prophet ﷺ said: «When a Muslim visits his sick brother, he remains in the gardens of Paradise until he returns.»\n📚 Muslim, 2568\n\nIs someone you know ill right now, lying in hospital or simply left alone?\n\nIf you can't go — call. A five-minute conversation means a great deal to them 🤍"
+     "caption": "🏥 Check on the sick\n\nThe Prophet ﷺ said: «When a Muslim visits his sick brother, he remains harvesting the fruits of Paradise until he returns.»\n📚 Muslim, 2568\n\nIs someone you know ill right now, lying in hospital or simply left alone?\n\nIf you can't go — call. A five-minute conversation means a great deal to them 🤍"
     },
     {
      "slot": "22:30",
@@ -162,7 +162,7 @@
      "title": "DUA FOR THE SICK",
      "ar": "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَاسَ اشْفِ أَنْتَ الشَّافِي لَا شِفَاءَ إِلَّا شِفَاؤُكَ شِفَاءً لَا يُغَادِرُ سَقَمًا",
      "tr": "Allahumma Rabban-nas, adhhibil-ba's, ishfi Antash-Shafi, la shifa'a illa shifa'uk, shifa'an la yughadiru saqama",
-     "text": "O Allah, Lord of mankind, remove the illness and cure, You are the Healer. There is no cure but Your cure. Grant a cure that leaves no illness behind",
+     "text": "O Allah, Lord of mankind, remove the harm and heal, for You are the Healer. No healing but Yours — one that leaves no illness",
      "src": "al-Bukhari, 5743",
      "caption": "🌙 A dua to recite for the sick\n\nWhen the Prophet ﷺ visited the sick, he would wipe over them with his right hand and recite this dua.\n📚 al-Bukhari, 5743; Muslim, 2191\n\nTonight, recite this dua for a loved one who is unwell. Allah hears the dua made for your brother in his absence. Good night 🤍"
     }
@@ -268,7 +268,7 @@
      "title": "A GRUDGE-FREE HEART",
      "ar": "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا",
      "tr": "Rabbanaghfir lana wa li-ikhwaninal-ladhina sabaquna bil-iman, wa la tajʿal fi qulubina ghillal-lilladhina amanu",
-     "text": "Our Lord, forgive us and our brothers who preceded us in faith, and put not in our hearts any rancour towards those who have believed",
+     "text": "Our Lord, forgive us and our brothers who preceded us in faith, and put no rancour in our hearts towards the believers",
      "src": "Surah al-Hashr, 59:10",
      "caption": "🌙 A pure heart before sleep\n\nThrough this dua the Qur'an teaches us to pray for those who came before us and to ask for a heart cleansed of grudges.\n\nBefore you sleep, let go of the hurt in your heart — then both sleep and life become lighter. Good night 🤍"
     }
@@ -300,7 +300,7 @@
      "slot": "13:00",
      "type": "text",
      "id": "w3d6_four",
-     "caption": "❓ Four questions\n\nThe Prophet ﷺ said: «On the Day of Resurrection, the feet of a servant will not move until he is asked about four things: his life — what he spent it on; his knowledge — what he did with it; his wealth — where he earned it and what he spent it on; and his body — in what way he wore it out.»\n📚 al-Tirmidhi, 2417\n\nThe year is almost over. Try to answer these four questions honestly to yourself.\n\nBetter to ask yourself today than to be asked on that Day 🤍"
+     "caption": "❓ Four questions\n\nThe Prophet ﷺ said: «On the Day of Resurrection, the feet of a servant will not move until he is asked about four things: his life — what he spent it on; his knowledge — what he did with it; his wealth — where he earned it and what he spent it on; and his body — on what he wore it out.»\n📚 al-Tirmidhi, 2417\n\nThe year is almost over. Try to answer these four questions honestly to yourself.\n\nBetter to ask yourself today than to be asked on that Day 🤍"
     },
     {
      "slot": "16:30",
@@ -312,7 +312,7 @@
      "slot": "20:00",
      "type": "text",
      "id": "w3d6_muhasaba",
-     "caption": "📓 Hold yourself to account\n\nUmar (may Allah be pleased with him) used to say: «Hold yourselves to account before you are held to account, and weigh yourselves before you are weighed.»\n📚 al-Tirmidhi, after hadith 2459\n\nFive questions for tonight:\n✅ Which prayer did I miss most often?\n✅ Whom did I hurt without asking their forgiveness?\n✅ Whose loan have I still not repaid?\n✅ Which sin do I want to leave this very year?\n✅ Which one good deed will I start tomorrow?\n\nWrite down your answers. Not for people — for yourself 🤍"
+     "caption": "📓 Hold yourself to account\n\nUmar (may Allah be pleased with him) used to say: «Hold yourselves to account before you are held to account, and weigh yourselves before you are weighed.»\n📚 al-Tirmidhi, after hadith 2459\n\nFive questions for tonight:\n✅ Which prayer did I miss most often?\n✅ Whom did I hurt without asking their forgiveness?\n✅ Whose loan have I still not repaid?\n✅ Which sin do I want to leave behind with this year?\n✅ Which one good deed will I start tomorrow?\n\nWrite down your answers. Not for people — for yourself 🤍"
     },
     {
      "slot": "22:30",
@@ -321,7 +321,7 @@
      "title": "KEEPING BLESSINGS",
      "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ",
      "tr": "Allahumma inni aʿudhu bika min zawali niʿmatik, wa tahawwuli ʿafiyatik, wa fuja'ati niqmatik, wa jamiʿi sakhatik",
-     "text": "O Allah, I seek refuge in You from the loss of Your blessing, from the change of the well-being You granted, from Your sudden punishment and from all Your displeasure",
+     "text": "O Allah, I seek refuge in You from losing Your blessing and well-being, from Your sudden punishment and from all Your displeasure",
      "src": "Muslim, 2739",
      "caption": "🌙 Preserving what you have\n\nThis is a dua of the Prophet ﷺ: asking not to lose the blessings already given.\n\nWe often ask for something new and forget to ask that the blessings we have — faith, health, family, the roof over our heads — be preserved. Good night 🤍"
     }
@@ -339,7 +339,7 @@
      "title": "DUA OF GRATITUDE",
      "ar": "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَى وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ",
      "tr": "Rabbi awziʿni an ashkura niʿmatakal-lati anʿamta ʿalayya wa ʿala walidayya wa an aʿmala salihan tardah",
-     "text": "My Lord, inspire me to be grateful for the favour You have bestowed upon me and my parents, and to do righteous deeds that please You",
+     "text": "My Lord, enable me to be grateful for Your favour upon me and my parents, and to do righteous deeds that please You",
      "src": "Surah an-Naml, 27:19",
      "caption": "☀️ Good morning!\n\nThis is the dua of Sulayman (peace be upon him). He was given a kingdom like no one else was given — and still he asked for one thing: the ability to be grateful.\n\nBegin the last day of the year with gratitude 🤍"
     },
@@ -359,7 +359,7 @@
      "slot": "16:30",
      "type": "text",
      "id": "w3d7_evening",
-     "caption": "🌆 Think well of Allah\n\nThe Prophet ﷺ conveyed that Allah said: «I am as My servant thinks of Me. When he remembers Me, I am with him.»\n📚 al-Bukhari, 7405; Muslim, 2675\n\nHow are you expecting next year — do you think it will be empty and heavy, or do you see it as full of Allah's mercy?\n\nExpect good from Him. He is as His servant thinks of Him 🤍"
+     "caption": "🌆 Think well of Allah\n\nThe Prophet ﷺ conveyed that Allah said: «I am as My servant thinks of Me. When he remembers Me, I am with him.»\n📚 al-Bukhari, 7405; Muslim, 2675\n\nHow do you picture the coming year — empty and heavy, or full of Allah's mercy?\n\nExpect good from Him. He is as His servant thinks of Him 🤍"
     },
     {
      "slot": "20:00",
