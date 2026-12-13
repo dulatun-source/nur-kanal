@@ -7,6 +7,24 @@ import json, re, glob, os, sys
 KEEP = ['Ishoq']          # s+h — две разные буквы (إسحاق), не Ş
 APOS = 'ʻ‘'
 
+KEEP_QQ = ['Ishaq']
+
+def conv_qq(s):
+    """Каракалпакский: Ǵ→Ğ, Ó→Ö, Sh→Ş, Ch→Ç (á, ı, ń, ú, w остаются)."""
+    if not isinstance(s, str):
+        return s
+    guard = {}
+    for i, w in enumerate(KEEP_QQ):
+        tok = f'\x00{i}\x00'
+        s = re.sub(rf'\b{w}', tok, s)
+        guard[tok] = w
+    s = s.replace('Ǵ', 'Ğ').replace('ǵ', 'ğ').replace('Ó', 'Ö').replace('ó', 'ö')
+    s = re.sub(r'[Ss][Hh]', lambda m: 'Ş' if m.group(0)[0].isupper() else 'ş', s)
+    s = re.sub(r'[Cc][Hh]', lambda m: 'Ç' if m.group(0)[0].isupper() else 'ç', s)
+    for tok, w in guard.items():
+        s = s.replace(tok, w)
+    return s
+
 def conv(s):
     if not isinstance(s, str):
         return s
