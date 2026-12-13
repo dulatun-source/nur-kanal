@@ -1,0 +1,612 @@
+{
+ "_info": {
+  "fayl": "manbalar.json",
+  "tavsif": "Список источников для dataset/oylar.json",
+  "jami": 67
+ },
+ "manbalar": [
+  {
+   "id": "nur_al_idah",
+   "tur": "kitob",
+   "nomi": "«Нур аль-Идах ва наджат аль-арвах» (рус. пер., со вставками из «Мараки аль-Фалях»)",
+   "muallif": "Хасан аш-Шурунбуляли (ум. 1069 г.х.), ханафит",
+   "nashr": "Русский перевод, типография СПД ФО Гуляева (Украина), тираж 100; переводчик не указан",
+   "url": "",
+   "izoh": "Основной ханафитский источник по посту, таравиху, итикафу, праздникам, такбиру ат-ташрик. Страницы по печатной нумерации. Отмечена ошибка перевода на с. 83 («ночи первой половины Шаабана» вместо «ночь середины Шаабана»). Исходный URL PDF неизвестен."
+  },
+  {
+   "id": "tahmaz_2",
+   "tur": "kitob",
+   "nomi": "«Ханафитский фикх в новом обличье», кн. 2 «Молитва»",
+   "muallif": "Абдульхамид Тахмаз",
+   "nashr": "Рус. пер., медресе «Махинур», Нижний Новгород",
+   "url": "https://azan.kz",
+   "izoh": "Витр, таравих, праздничные намазы, такбир ат-ташрик (с. 107–134)."
+  },
+  {
+   "id": "kanon_abu_hanifa",
+   "tur": "kitob",
+   "nomi": "«Канонические труды величайшего имама Абу Ханифы по вероучению»",
+   "muallif": "Фарид Салман (сост., пер.)",
+   "nashr": "Болгарская исламская академия, Болгар, 2020",
+   "url": "",
+   "izoh": "«Аль-Фикх аль-Акбар»: таравих — сунна (с. 13); комментарий Абу аль-Мунтахи (с. 47–48)."
+  },
+  {
+   "id": "quran",
+   "tur": "oyat",
+   "nomi": "Священный Коран",
+   "muallif": "",
+   "nashr": "Номера сур и аятов по куфийскому счёту (Мусхаф Мадины)",
+   "url": "",
+   "izoh": "Смысл аятов — по признанным переводам смыслов, перефразирован; арабский — по Мусхафу."
+  },
+  {
+   "id": "hadis_01",
+   "tur": "hadis_toplami",
+   "nomi": "Сахих аль-Бухари",
+   "muallif": "аль-Бухари",
+   "nashr": "Нумерация по Фатх аль-Бари/Sunnah.com",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_02",
+   "tur": "hadis_toplami",
+   "nomi": "Сахих Муслим",
+   "muallif": "Муслим ибн аль-Хаджжадж",
+   "nashr": "Нумерация Фуада Абд аль-Баки",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_03",
+   "tur": "hadis_toplami",
+   "nomi": "Сунан Абу Дауд",
+   "muallif": "Абу Дауд ас-Сиджистани",
+   "nashr": "Стандартная нумерация",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_04",
+   "tur": "hadis_toplami",
+   "nomi": "Сунан ат-Тирмизи (Джами)",
+   "muallif": "ат-Тирмизи",
+   "nashr": "Нумерация Ахмада Шакира/Sunnah.com",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_05",
+   "tur": "hadis_toplami",
+   "nomi": "Сунан ан-Насаи (ас-Сугра)",
+   "muallif": "ан-Насаи",
+   "nashr": "",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_06",
+   "tur": "hadis_toplami",
+   "nomi": "Сунан Ибн Маджа",
+   "muallif": "Ибн Маджа",
+   "nashr": "",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_07",
+   "tur": "hadis_toplami",
+   "nomi": "Муснад Ахмад",
+   "muallif": "Ахмад ибн Ханбаль",
+   "nashr": "",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_08",
+   "tur": "hadis_toplami",
+   "nomi": "Сахих Ибн Хиббан",
+   "muallif": "Ибн Хиббан",
+   "nashr": "",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_09",
+   "tur": "hadis_toplami",
+   "nomi": "Сахих Ибн Хузайма",
+   "muallif": "Ибн Хузайма",
+   "nashr": "",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_10",
+   "tur": "hadis_toplami",
+   "nomi": "Шуаб аль-Иман; ас-Сунан аль-Кубра",
+   "muallif": "аль-Байхаки",
+   "nashr": "",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_11",
+   "tur": "hadis_toplami",
+   "nomi": "Мусаннаф",
+   "muallif": "Ибн Аби Шайба",
+   "nashr": "",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_12",
+   "tur": "hadis_toplami",
+   "nomi": "аль-Муджам аль-Кабир / аль-Аусат",
+   "muallif": "ат-Табарани",
+   "nashr": "",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_13",
+   "tur": "hadis_toplami",
+   "nomi": "Амаль аль-йаум ва-ль-лейла",
+   "muallif": "Ибн ас-Сунни",
+   "nashr": "",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_14",
+   "tur": "hadis_toplami",
+   "nomi": "ат-Таргиб ва-т-Тархиб",
+   "muallif": "аль-Мунзири",
+   "nashr": "",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "hadis_15",
+   "tur": "hadis_toplami",
+   "nomi": "Шарх Маани аль-Асар",
+   "muallif": "ат-Тахави",
+   "nashr": "",
+   "url": "",
+   "izoh": "Номера взяты из ссылок источников (al-isnad.kz и др.); где номер не сверен — это сказано в поле izoh записи."
+  },
+  {
+   "id": "kitob_vt_01",
+   "tur": "vtorichnyj",
+   "nomi": "«Лятаиф аль-Маариф»",
+   "muallif": "Ибн Раджаб аль-Ханбали",
+   "nashr": "",
+   "url": "",
+   "izoh": "Цитируется по статьям al-isnad.kz (вторичная ссылка), сам текст книги не открывался."
+  },
+  {
+   "id": "kitob_vt_02",
+   "tur": "vtorichnyj",
+   "nomi": "«Радд аль-Мухтар» (Хашия Ибн Абидина)",
+   "muallif": "Ибн Абидин, ханафит",
+   "nashr": "",
+   "url": "",
+   "izoh": "Цитируется по статьям al-isnad.kz (вторичная ссылка), сам текст книги не открывался."
+  },
+  {
+   "id": "kitob_vt_03",
+   "tur": "vtorichnyj",
+   "nomi": "«ад-Дурр аль-Мухтар»",
+   "muallif": "аль-Хаскафи, ханафит",
+   "nashr": "",
+   "url": "",
+   "izoh": "Цитируется по статьям al-isnad.kz (вторичная ссылка), сам текст книги не открывался."
+  },
+  {
+   "id": "kitob_vt_04",
+   "tur": "vtorichnyj",
+   "nomi": "«Фатх аль-Кадир»",
+   "muallif": "Ибн аль-Хумам, ханафит",
+   "nashr": "",
+   "url": "",
+   "izoh": "Цитируется по статьям al-isnad.kz (вторичная ссылка), сам текст книги не открывался."
+  },
+  {
+   "id": "kitob_vt_05",
+   "tur": "vtorichnyj",
+   "nomi": "«Бадаи ас-Санаи»",
+   "muallif": "аль-Касани, ханафит",
+   "nashr": "",
+   "url": "",
+   "izoh": "Цитируется по статьям al-isnad.kz (вторичная ссылка), сам текст книги не открывался."
+  },
+  {
+   "id": "kitob_vt_06",
+   "tur": "vtorichnyj",
+   "nomi": "«аль-Фатава аль-Хиндийя»",
+   "muallif": "коллектив улемов при Аурангзебе, ханафиты",
+   "nashr": "",
+   "url": "",
+   "izoh": "Цитируется по статьям al-isnad.kz (вторичная ссылка), сам текст книги не открывался."
+  },
+  {
+   "id": "kitob_vt_07",
+   "tur": "vtorichnyj",
+   "nomi": "«Табйин аль-Аджаб би ма варада фи фадли Раджаб»",
+   "muallif": "Ибн Хаджар аль-Аскаляни",
+   "nashr": "",
+   "url": "",
+   "izoh": "Цитируется по статьям al-isnad.kz (вторичная ссылка), сам текст книги не открывался."
+  },
+  {
+   "id": "kitob_vt_08",
+   "tur": "vtorichnyj",
+   "nomi": "«аль-Масну фи марифат аль-хадис аль-мавду»",
+   "muallif": "Мулла Али аль-Кари, ханафит",
+   "nashr": "",
+   "url": "",
+   "izoh": "Цитируется по статьям al-isnad.kz (вторичная ссылка), сам текст книги не открывался."
+  },
+  {
+   "id": "kitob_vt_09",
+   "tur": "vtorichnyj",
+   "nomi": "«аль-Асар аль-Марфуа фи аль-ахбар аль-мавдуа»",
+   "muallif": "Абд аль-Хайй аль-Лакнави, ханафит",
+   "nashr": "",
+   "url": "",
+   "izoh": "Цитируется по статьям al-isnad.kz (вторичная ссылка), сам текст книги не открывался."
+  },
+  {
+   "id": "kitob_vt_10",
+   "tur": "vtorichnyj",
+   "nomi": "«аль-Адаб фи Раджаб»",
+   "muallif": "Мулла Али аль-Кари",
+   "nashr": "",
+   "url": "",
+   "izoh": "Цитируется по статьям al-isnad.kz (вторичная ссылка), сам текст книги не открывался."
+  },
+  {
+   "id": "kitob_vt_11",
+   "tur": "vtorichnyj",
+   "nomi": "«Исламские месяцы»",
+   "muallif": "муфтий Мухаммад Таки Усмани, ханафит",
+   "nashr": "",
+   "url": "",
+   "izoh": "Цитируется по статьям al-isnad.kz (вторичная ссылка), сам текст книги не открывался."
+  },
+  {
+   "id": "kitob_vt_12",
+   "tur": "vtorichnyj",
+   "nomi": "«аль-Камиль фи ат-тарих»",
+   "muallif": "Ибн аль-Асир",
+   "nashr": "",
+   "url": "",
+   "izoh": "Цитируется по статьям al-isnad.kz (вторичная ссылка), сам текст книги не открывался."
+  },
+  {
+   "id": "isnad_01",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/dlya-kogo-prinesenie-v-zhertvu-zhivotnogo-na-kurban-yavlyaetsya-obyazatelnym-uadzhib/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_02",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/do-kakogo-vremeni-mozhno-delat-namerenie-na-post-v-ramadan-hanafitskij-mazhab/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_03",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/imam-murtaza-az-zabidi-al-hanafi-o-dozvolennosti-taravih-tasbiha/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_04",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/kakie-dua-nado-proiznosit-pered-suhurom-i-razgoveniem/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_05",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/kakie-zhivotnye-prigodny-dlya-soversheniya-kurban-zhertvoprinosheniya/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_06",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/mesyats-radzhab/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_07",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/mozhno-li-chistit-zuby-zubnoj-pastoj-vo-vremya-posta/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_08",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/mozhno-li-delat-privivki-ukoly-vo-vremya-posta/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_09",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/mozhno-li-podstrigat-nogti-i-udalyat-volosy-s-tela-do-togo-kak-ya-sdelayu-kurban-esli-ya-namerilsya-sdelat-ego/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_10",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/o-vyplate-fitr-sadaka-dengami/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_11",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/post-v-techenie-shesti-dnej-mesyatsa-shavval/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_12",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/pravda-o-kolichestve-rakaatov-v-taravihe/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_13",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/pravila-fitr-milostyni/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_14",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/suzhdenie-ob-itikafe/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_15",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/vse-o-zhertvoprinoshenii-i-prazdnike-kurban-ajt/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_16",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/fikh/zhelatelnye-posty-v-techenie-goda/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_17",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/kurban-ajt/takbir-tashrik/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_18",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/kurban-ajt/znachimost-dnya-arafata/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_19",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/poleznoe-napominanie/vstupaya-v-mesyatsy-radzhab-i-shaaban/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_20",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/post/fidija-sadaka-milostynja-dlja-teh-kto-ne-mozhet-derzhat-post-komu-ee-nuzhno-vyplachivat-i-v-kakom-razmere/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_21",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/post/mesyats-shaaban-post-i-noch-baraat/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_22",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/post/mozhno-li-obedinit-namerenie-zhelatelnogo-posta-v-shavval-i-vospolnenija-propushhennogo-objazatelnogo-posta-ramadana/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_23",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/ramadan/dostoveren-li-hadis-chto-postyashhijsya-musulmanin-blizhe-k-allahu-chem-byl-prorok-musa-mir-emu/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_24",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/ramadan/naskolko-dostoveren-hadis-o-treh-chastyah-ramadana/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_25",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/ramadan/tsennosti-ramadana-i-tikaf/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_26",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/stati/ar-rajyan-vrata-raya-dlya-teh-kto-derzhit-post/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_27",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/stati/o-date-priznakah-i-dostoinstvah-lyajlyatul-kadr/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_28",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/stati/o-mesyatse-muharram-i-dne-ashura/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_29",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/stati/zhelatelno-li-tratit-dengi-na-semejnye-nuzhdy-v-den-ashura/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_30",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/vopros-otvet-po-fikhu/voprosy-i-otvety-o-radzhabe-1-dua-chitaemoe-v-nachale-mesyatsa-radzhab/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_31",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/vopros-otvet-po-fikhu/voprosy-i-otvety-o-radzhabe-2-post-v-pervye-tri-dnya-mesyatsa-radzhab/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_32",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/vopros-otvet-po-fikhu/voprosy-i-otvety-o-radzhabe-3-prosby-o-proshhenii-vo-vremya-radzhaba/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_33",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/vopros-otvet-po-fikhu/voprosy-i-otvety-o-radzhabe-4-prazdnovanie-nochi-ragaib-noch-na-pervuyu-pyatnitsu-radzhaba-dostovernaya-li-eto-praktika/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_34",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/vopros-otvet-po-fikhu/voprosy-i-otvety-o-radzhabe-5-est-li-dovody-chto-noch-mi-radzh-prihoditsya-imenno-na-27-e-radzhaba/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "isnad_35",
+   "tur": "sayt",
+   "nomi": "Статья al-isnad.kz (ханафитский сайт, Казахстан)",
+   "muallif": "al-isnad.kz",
+   "nashr": "",
+   "url": "https://al-isnad.kz/vopros-otvet-po-fikhu/voprosy-i-otvety-o-radzhabe-6-est-li-dovody-na-osoboe-provedenie-nochi-mi-radzh/",
+   "izoh": "Загружено 12–13.12.2026; копии в scratchpad/books/web."
+  },
+  {
+   "id": "islom_uz",
+   "tur": "sayt",
+   "nomi": "islom.uz",
+   "muallif": "Управление мусульман Узбекистана",
+   "nashr": "",
+   "url": "https://islom.uz",
+   "izoh": "Недоступен из среды (API new.islom.uz закрыт прокси, 403) — тексты не использованы; uz-поля являются рабочим переводом составителя, требуют проверки."
+  }
+ ]
+}
