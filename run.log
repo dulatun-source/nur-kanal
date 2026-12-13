@@ -1633,3 +1633,13 @@ en оглавление без изменений HTTP Error 400: Bad Request
 Токен: OK @NurDuaZikr_bot
 Слот 2026-12-13 18:30 UTC, опоздание 4:30:49.987187
 Запуск опоздал больше чем на 2 часа — пропуск
+=== 2026-12-13 23:01:53 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-13 23:00 UTC, опоздание 0:01:53.865313
+>> python3 katalog.py
+uz оглавление без изменений HTTP Error 400: Bad Request
+ru оглавление без изменений HTTP Error 400: Bad Request
+kz оглавление без изменений HTTP Error 400: Bad Request
+qq оглавление без изменений HTTP Error 400: Bad Request
+tj оглавление без изменений HTTP Error 400: Bad Request
+en оглавление без изменений HTTP Error 400: Bad Request
