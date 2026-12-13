@@ -1,6 +1,56 @@
 [
-  {"date": "2026-12-11", "time": "19:00", "folder": "video/dua_uyut", "name": "dua_uyut"},
-  {"date": "2026-12-18", "time": "08:00", "folder": "video/juma_pozdr", "name": "juma_pozdr"},
-  {"date": "2026-12-20", "time": "19:00", "folder": "video/dua_20dek", "name": "dua_20dek"},
-  {"date": "2026-12-30", "time": "19:00", "folder": "video/dua_30dek", "name": "dua_30dek"}
+ {
+  "date": "2026-12-11",
+  "time": "19:00",
+  "folder": "video/dua_uyut",
+  "name": "dua_uyut"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "08:00",
+  "folder": "video/juma_pozdr",
+  "name": "juma_pozdr"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "19:00",
+  "folder": "video/dua_20dek",
+  "name": "dua_20dek"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "19:00",
+  "folder": "video/dua_30dek",
+  "name": "dua_30dek"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "08:00",
+  "folder": "video/juma_25dek",
+  "name": "juma_25dek"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "08:00",
+  "folder": "video/juma_01yan",
+  "name": "juma_01yan"
+ },
+ {
+  "date": "2027-01-08",
+  "time": "08:00",
+  "folder": "video/juma_08yan",
+  "name": "juma_08yan"
+ },
+ {
+  "date": "2027-01-11",
+  "time": "08:00",
+  "folder": "video/shaban_kirish",
+  "name": "shaban_kirish"
+ },
+ {
+  "date": "2027-01-23",
+  "time": "17:30",
+  "folder": "video/shaban_15",
+  "name": "shaban_15"
+ }
 ]
