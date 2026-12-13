@@ -29,7 +29,7 @@
    "uz": "tuşkunlik",
    "ru": "грусть",
    "kz": "қайғы",
-   "qq": "qayǵı",
+   "qq": "qayğı",
    "tj": "ғам",
    "en": "sadness"
   },
@@ -37,7 +37,7 @@
    "uz": "şifo",
    "ru": "исцеление",
    "kz": "шипа",
-   "qq": "shıpa",
+   "qq": "şıpa",
    "tj": "шифо",
    "en": "healing"
   },
@@ -45,7 +45,7 @@
    "uz": "oila",
    "ru": "семья",
    "kz": "отбасы",
-   "qq": "shańaraq",
+   "qq": "şańaraq",
    "tj": "оила",
    "en": "family"
   },
@@ -69,7 +69,7 @@
    "uz": "himoya",
    "ru": "защита",
    "kz": "қорғаныс",
-   "qq": "qorǵanıw",
+   "qq": "qorğanıw",
    "tj": "ҳимоя",
    "en": "protection"
   },
@@ -93,7 +93,7 @@
    "uz": "şukr",
    "ru": "благодарность",
    "kz": "шүкір",
-   "qq": "shúkir",
+   "qq": "şúkir",
    "tj": "шукр",
    "en": "gratitude"
   },
@@ -101,7 +101,7 @@
    "uz": "tonggi_zikr",
    "ru": "утренние_зикры",
    "kz": "таңғы_зікір",
-   "qq": "tańǵı_zikir",
+   "qq": "tańğı_zikir",
    "tj": "зикри_субҳ",
    "en": "morning_adhkar"
   },
@@ -109,7 +109,7 @@
    "uz": "keçki_zikr",
    "ru": "вечерние_зикры",
    "kz": "кешкі_зікір",
-   "qq": "keshki_zikir",
+   "qq": "keşki_zikir",
    "tj": "зикри_шом",
    "en": "evening_adhkar"
   },
@@ -141,7 +141,7 @@
    "uz": "duo_kuçi",
    "ru": "сила_дуа",
    "kz": "дұға_күші",
-   "qq": "duwa_kúshi",
+   "qq": "duwa_kúşi",
    "tj": "қуввати_дуо",
    "en": "power_of_dua"
   },
@@ -157,7 +157,7 @@
    "uz": "istigfor",
    "ru": "истигфар",
    "kz": "истиғфар",
-   "qq": "istiǵfar",
+   "qq": "istiğfar",
    "tj": "истиғфор",
    "en": "istighfar"
   },
@@ -221,7 +221,7 @@
    "uz": "muammoga_duo",
    "ru": "дуа_от_беды",
    "kz": "қиындыққа_дұға",
-   "qq": "qıyınshılıqqa_duwa",
+   "qq": "qıyınşılıqqa_duwa",
    "tj": "дуо_барои_мушкил",
    "en": "dua_for_problems"
   }
