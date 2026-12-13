@@ -13,8 +13,8 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
-SLOTS = ['06:30', '07:00', '09:00', '11:00', '12:30', '13:00', '15:00',
-         '16:30', '18:00', '20:00', '21:30', '22:30']
+SLOTS = ['06:30', '07:00', '07:30', '09:00', '11:00', '12:30', '13:00', '15:00',
+         '16:00', '16:30', '18:00', '20:00', '21:30', '22:30']
 AUDIO = '22:00'
 MAX_LATE = datetime.timedelta(hours=2)
 
