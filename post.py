@@ -55,6 +55,10 @@ def find(lang, date, slot):
     rem_slot = slot
     if slot == '13:00' and datetime.date.fromisoformat(date).weekday() == 4 and week_post(lang, date, '11:00'):
         rem_slot = '11:00'
+    # Посты о священных месяцах (content/oylar_posts.json)
+    for o in json.load(open(os.path.join(ROOT, 'content', 'oylar_posts.json')))['posts']:
+        if o['date'] == date and o['slot'] == slot and lang in o['caption']:
+            return {'slot': slot, 'type': 'text', 'id': o['id'], 'caption': o['caption'][lang]}
     # Короткий чек-лист утренних и вечерних зикров (content/zikr_checklist.json)
     z = zikr_list(lang, date, slot)
     if z:
