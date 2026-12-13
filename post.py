@@ -30,6 +30,23 @@ def week_post(lang, date, slot):
                     if p['slot'] == slot:
                         return p
 
+KEYCAP = {1: '1️⃣', 3: '3️⃣', 10: '🔟', 100: '💯'}
+
+def zikr_list(lang, date, slot):
+    z = json.load(open(os.path.join(ROOT, 'content', 'zikr_checklist.json')))
+    part = z['slots'].get(slot)
+    if not part or lang not in z['head'][part]:
+        return None
+    keys = z['sets'][part][datetime.date.fromisoformat(date).weekday()]
+    words = z['count'][lang]
+    out = [z['head'][part][lang]]
+    for k in keys:
+        e = z['zikr'][k]; n = e['n']; t = e[lang]
+        w = words[0] if n == 1 else words[1] if n < 5 else words[2]
+        out.append(f"{KEYCAP[n]} {w}\n{t['tr']}.\n{t['text']}.\n📚 {t['src']}")
+    out.append(z['foot'][part][lang])
+    return {'slot': slot, 'type': 'text', 'id': 'zikr_' + part, 'caption': '\n\n'.join(out)}
+
 def find(lang, date, slot):
     p = week_post(lang, date, slot)
     if p:
@@ -38,6 +55,10 @@ def find(lang, date, slot):
     rem_slot = slot
     if slot == '13:00' and datetime.date.fromisoformat(date).weekday() == 4 and week_post(lang, date, '11:00'):
         rem_slot = '11:00'
+    # Короткий чек-лист утренних и вечерних зикров (content/zikr_checklist.json)
+    z = zikr_list(lang, date, slot)
+    if z:
+        return z
     # Ежедневные короткие напоминания (content/napominaniya.json)
     rem = json.load(open(os.path.join(ROOT, 'content', 'napominaniya.json')))['slots'].get(rem_slot, {})
     if lang in rem:

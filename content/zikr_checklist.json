@@ -1,0 +1,417 @@
+{
+ "_izoh": "Qisqa zikr çek-listi: tong 07:30, keç 16:00. Har kuni 3 ta zikr. sets[0]=dushanba … sets[6]=yakshanba",
+ "slots": {
+  "07:30": "tong",
+  "16:00": "kech"
+ },
+ "head": {
+  "tong": {
+   "uz": "🌅 TONGGI ZIKR · bugun 3 ta",
+   "ru": "🌅 УТРЕННИЙ ЗИКР · три на сегодня",
+   "kz": "🌅 ТАҢҒЫ ЗІКІР · бүгінгі үшеу",
+   "qq": "🌅 TAŃĞI ZIKIR · búgin úş zikir",
+   "tj": "🌅 ЗИКРИ СУБҲ · се зикри имрӯз",
+   "en": "🌅 MORNING DHIKR · three for today"
+  },
+  "kech": {
+   "uz": "🌙 KEÇKI ZIKR · bugun 3 ta",
+   "ru": "🌙 ВЕЧЕРНИЙ ЗИКР · три на сегодня",
+   "kz": "🌙 КЕШКІ ЗІКІР · бүгінгі үшеу",
+   "qq": "🌙 KEŞKI ZIKIR · búgin úş zikir",
+   "tj": "🌙 ЗИКРИ ШОМ · се зикри имрӯз",
+   "en": "🌙 EVENING DHIKR · three for today"
+  }
+ },
+ "foot": {
+  "tong": {
+   "uz": "🤍 Ikki daqiqa — kun böyi baraka.",
+   "ru": "🤍 Две минуты — и благодать на весь день.",
+   "kz": "🤍 Екі минут — күні бойы береке.",
+   "qq": "🤍 Eki minut — kún boyı bereket.",
+   "tj": "🤍 Ду дақиқа — баракат барои тамоми рӯз.",
+   "en": "🤍 Two minutes — blessing for the whole day."
+  },
+  "kech": {
+   "uz": "🤍 Kunni Allohning zikri bilan yakunlang.",
+   "ru": "🤍 Завершите день поминанием Аллаха.",
+   "kz": "🤍 Күнді Аллаһты зікір етумен аяқтаңыз.",
+   "qq": "🤍 Kúndi Allanı zikir etiw menen juwmaqlań.",
+   "tj": "🤍 Рӯзро бо зикри Аллоҳ ба поён расонед.",
+   "en": "🤍 End your day with the remembrance of Allah."
+  }
+ },
+ "count": {
+  "uz": [
+   "marta",
+   "marta",
+   "marta"
+  ],
+  "ru": [
+   "раз",
+   "раза",
+   "раз"
+  ],
+  "kz": [
+   "рет",
+   "рет",
+   "рет"
+  ],
+  "qq": [
+   "ret",
+   "ret",
+   "ret"
+  ],
+  "tj": [
+   "бор",
+   "бор",
+   "бор"
+  ],
+  "en": [
+   "time",
+   "times",
+   "times"
+  ]
+ },
+ "sets": {
+  "tong": [
+   [
+    "bika",
+    "yadurru",
+    "subhan"
+   ],
+   [
+    "adada",
+    "afini",
+    "afw"
+   ],
+   [
+    "yadurru",
+    "ilm",
+    "subhan"
+   ],
+   [
+    "bika",
+    "afini",
+    "adada"
+   ],
+   [
+    "yadurru",
+    "afw",
+    "subhan"
+   ],
+   [
+    "ilm",
+    "adada",
+    "afini"
+   ],
+   [
+    "bika",
+    "yadurru",
+    "afw"
+   ]
+  ],
+  "kech": [
+   [
+    "kalimat",
+    "afini",
+    "subhan"
+   ],
+   [
+    "yadurru",
+    "kalimat",
+    "afw"
+   ],
+   [
+    "afini",
+    "yadurru",
+    "subhan"
+   ],
+   [
+    "kalimat",
+    "afw",
+    "subhan"
+   ],
+   [
+    "yadurru",
+    "afini",
+    "kalimat"
+   ],
+   [
+    "kalimat",
+    "yadurru",
+    "subhan"
+   ],
+   [
+    "afini",
+    "afw",
+    "kalimat"
+   ]
+  ]
+ },
+ "zikr": {
+  "yadurru": {
+   "n": 3,
+   "uz": {
+    "tr": "Bismillahillaziy la yazurru maʼasmihi şayʼun fil-arzi va la fis-samaʼ, va huvas-Samiʼul-ʼAlim",
+    "text": "Allohning nomi bilan. Uning ismi bilan birga yerda ham, osmonda ham heç narsa zarar yetkaza olmaydi. U Eşituvçi, Biluvçidir",
+    "src": "Abu Dovud, 5088; Termiziy, 3388"
+   },
+   "ru": {
+    "tr": "Бисмилляхи-ллязи ля йадурру ма‘а-смихи шай’ун фи-ль-арди ва ля фи-с-сама’, ва хува-с-Сами‘у-ль-‘Алим",
+    "text": "С именем Аллаха, с именем Которого ничто не причинит вреда ни на земле, ни на небе. Он — Слышащий, Знающий",
+    "src": "Абу Дауд, 5088; ат-Тирмизи, 3388"
+   },
+   "kz": {
+    "tr": "Бисмилләһил-ләзи лә йадурру ма‘асмиһи шәй’ун фил-арди уә лә фис-сәмә’, уә һуас-Сәми‘ул-‘Әлим",
+    "text": "Алланың атымен. Оның атымен бірге жерде де, көкте де ешнәрсе зиян тигізе алмайды. Ол — бәрін Естуші, бәрін Білуші",
+    "src": "Әбу Дәуіт, 5088; әт-Тирмизи, 3388"
+   },
+   "qq": {
+    "tr": "Bismillahillazi la yadurru maʼasmihi şayʼun fil-ardi wa la fis-samaʼ, wa huwas-Samiʼul-ʼAlim",
+    "text": "Allanıń atı menen. Onıń atı menen birge jerde de, aspanda da heş nárse ziyan jetkere almaydı. Ol — Esitiwşi, Biliwşi",
+    "src": "Abu Dawud, 5088; at-Tirmiziy, 3388"
+   },
+   "tj": {
+    "tr": "Бисмиллоҳиллазӣ ло язурру маъасмиҳӣ шайъун фил-арзи ва ло фис-самоъ, ва ҳувас-Самиъул-Ъалим",
+    "text": "Ба номи Аллоҳ, ки бо номи Ӯ ҳеҷ чиз на дар замин ва на дар осмон зиён расонда наметавонад. Ӯ Шунавою Доност",
+    "src": "Абӯдовуд, 5088; Тирмизӣ, 3388"
+   },
+   "en": {
+    "tr": "Bismillahil-ladhi la yadurru maʿasmihi shay'un fil-ardi wa la fis-sama', wa huwas-Samiʿul-ʿAlim",
+    "text": "In the name of Allah, with whose name nothing on earth or in the heavens can cause harm. He is the All-Hearing, the All-Knowing",
+    "src": "Abu Dawud, 5088; al-Tirmidhi, 3388"
+   }
+  },
+  "afini": {
+   "n": 3,
+   "uz": {
+    "tr": "Allohumma ʼafiniy fi badaniy, Allohumma ʼafiniy fi samʼiy, Allohumma ʼafiniy fi basoriy, la ilaha illa Ant",
+    "text": "Allohim, tanimga ofiyat ber. Allohim, quloğimga ofiyat ber. Allohim, közimga ofiyat ber. Sendan özga iloh yöq",
+    "src": "Abu Dovud, 5090"
+   },
+   "ru": {
+    "tr": "Аллахумма ‘афини фи бадани, Аллахумма ‘афини фи сам‘и, Аллахумма ‘афини фи басари, ля иляха илля Ант",
+    "text": "О Аллах, дай здоровье моему телу. О Аллах, дай здоровье моему слуху. О Аллах, дай здоровье моему зрению. Нет божества, кроме Тебя",
+    "src": "Абу Дауд, 5090"
+   },
+   "kz": {
+    "tr": "Аллаһумма ‘әфини фи бәдәни, Аллаһумма ‘әфини фи сам‘и, Аллаһумма ‘әфини фи басари, лә иләһә иллә Әнт",
+    "text": "Аллаһым, тәніме саулық бер. Аллаһым, құлағыма саулық бер. Аллаһым, көзіме саулық бер. Сенен басқа құдай жоқ",
+    "src": "Әбу Дәуіт, 5090"
+   },
+   "qq": {
+    "tr": "Allahumma ʼafini fi badani, Allahumma ʼafini fi samʼi, Allahumma ʼafini fi basari, la ilaha illa Ant",
+    "text": "Ey Alla, deneme salamatlıq ber. Ey Alla, qulağıma salamatlıq ber. Ey Alla, közime salamatlıq ber. Sennen basqa iláh joq",
+    "src": "Abu Dawud, 5090"
+   },
+   "tj": {
+    "tr": "Аллоҳумма ъофинӣ фӣ баданӣ, Аллоҳумма ъофинӣ фӣ самъӣ, Аллоҳумма ъофинӣ фӣ басарӣ, ло илоҳа илло Ант",
+    "text": "Илоҳо, ба баданам офият деҳ. Илоҳо, ба шунавоиям офият деҳ. Илоҳо, ба биноиям офият деҳ. Ҷуз Ту маъбуде нест",
+    "src": "Абӯдовуд, 5090"
+   },
+   "en": {
+    "tr": "Allahumma ʿafini fi badani, Allahumma ʿafini fi samʿi, Allahumma ʿafini fi basari, la ilaha illa Ant",
+    "text": "O Allah, grant me well-being in my body, in my hearing and in my sight. There is no god but You",
+    "src": "Abu Dawud, 5090"
+   }
+  },
+  "adada": {
+   "n": 3,
+   "uz": {
+    "tr": "Subhanallohi va bihamdihi ʼadada xolqihi va rizo nafsihi va zinata ʼarşihi va midada kalimatih",
+    "text": "Allohni maxluqotlari soniça, Özi rozi bölgança, Arşi vazniça va sözlari siyohiça hamd bilan poklayman",
+    "src": "Muslim, 2726"
+   },
+   "ru": {
+    "tr": "Субхана-Ллахи ва бихамдихи ‘адада халькихи ва рида нафсихи ва зината ‘аршихи ва мидада калиматих",
+    "text": "Пречист Аллах и хвала Ему — числом Его творений, сколько Ему угодно, весом Его Трона и чернилами Его слов",
+    "src": "Муслим, 2726"
+   },
+   "kz": {
+    "tr": "Субханаллаһи уә бихамдиһи ‘адәдә халқиһи уә рида нафсиһи уә зинәтә ‘аршиһи уә мидәдә кәлимәтиһ",
+    "text": "Аллаһты мадақпен пәктеймін: жаратылыстарының санындай, Өзі разы болғанындай, Аршының салмағындай, сөздерінің сиясындай",
+    "src": "Мүслим, 2726"
+   },
+   "qq": {
+    "tr": "Subhanallahi wa bihamdihi ʼadada xalqihi wa rida nafsihi wa zinata ʼarşihi wa midada kalimatih",
+    "text": "Allanı hamd penen pákleymen — maqluqatlarınıń sanınşa, Öziniń razılığınşa, Arşınıń salmağınşa hám sözleriniń siyasınşa",
+    "src": "Muslim, 2726"
+   },
+   "tj": {
+    "tr": "Субҳоналлоҳи ва биҳамдиҳӣ ъадада халқиҳӣ ва ризо нафсиҳӣ ва зината ъаршиҳӣ ва мидода калимотиҳ",
+    "text": "Аллоҳро бо ҳамд ба покӣ ёд мекунам — ба шумори махлуқоташ, ба қадри ризои Худаш, ба вазни Аршаш ва ба миқдори сиёҳии калимаҳояш",
+    "src": "Муслим, 2726"
+   },
+   "en": {
+    "tr": "SubhanAllahi wa bihamdihi ʿadada khalqihi wa rida nafsihi wa zinata ʿarshihi wa midada kalimatih",
+    "text": "Glory and praise be to Allah, as many as His creation, as much as pleases Him, the weight of His Throne and the ink of His words",
+    "src": "Muslim, 2726"
+   }
+  },
+  "subhan": {
+   "n": 100,
+   "uz": {
+    "tr": "Subhanallohi va bihamdihi",
+    "text": "Alloh pokdir va Unga hamd bölsin",
+    "src": "Muslim, 2692"
+   },
+   "ru": {
+    "tr": "СубханаЛлахи ва бихамдих",
+    "text": "Пречист Аллах, и хвала Ему",
+    "src": "Муслим, 2692"
+   },
+   "kz": {
+    "tr": "Субханаллаһи уә бихамдиһи",
+    "text": "Аллаһ пәк, Оған мадақ болсын",
+    "src": "Мүслим, 2692"
+   },
+   "qq": {
+    "tr": "Subhanallahi wa bihamdihi",
+    "text": "Alla pák hám Oğan hamd bolsın",
+    "src": "Muslim, 2692"
+   },
+   "tj": {
+    "tr": "Субҳоналлоҳи ва биҳамдиҳӣ",
+    "text": "Аллоҳ пок аст ва ҳамд Ӯрост",
+    "src": "Муслим, 2692"
+   },
+   "en": {
+    "tr": "SubhanAllahi wa bihamdihi",
+    "text": "Glory be to Allah, and praise be to Him",
+    "src": "Muslim, 2692"
+   }
+  },
+  "bika": {
+   "n": 1,
+   "uz": {
+    "tr": "Allohumma bika asbahna, va bika amsayna, va bika nahya, va bika namutu, va ilaykan-nuşur",
+    "text": "Allohim, Sening izning bilan tongga va keçga kirdik, Sening izning bilan yaşaymiz va ölamiz. Qayta tiriliş ham Sengadir",
+    "src": "Termiziy, 3391"
+   },
+   "ru": {
+    "tr": "Аллахумма бика асбахна, ва бика амсайна, ва бика нахья, ва бика намуту, ва иляйка-н-нушур",
+    "text": "О Аллах, благодаря Тебе мы дожили до утра и до вечера, благодаря Тебе живём и умираем, и к Тебе — воскрешение",
+    "src": "ат-Тирмизи, 3391"
+   },
+   "kz": {
+    "tr": "Аллаһумма бикә асбахнә, уә бикә әмсәйнә, уә бикә нахйә, уә бикә нәмуту, уә иләйкән-нушур",
+    "text": "Аллаһым, Сенің қалауыңмен таңға да, кешке де жеттік, Сенің қалауыңмен тіріміз әрі өлеміз. Қайта тірілу де — Саған",
+    "src": "әт-Тирмизи, 3391"
+   },
+   "qq": {
+    "tr": "Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu, wa ilaykan-nuşur",
+    "text": "Ey Alla, Seniń qúdiretiń menen tańğa hám keşke jettik, Seniń qúdiretiń menen jasaymız hám ölemiz. Qayta tiriliw de Sağan",
+    "src": "at-Tirmiziy, 3391"
+   },
+   "tj": {
+    "tr": "Аллоҳумма бика асбаҳно, ва бика амсайно, ва бика наҳё, ва бика намуту, ва илайкан-нушур",
+    "text": "Илоҳо, ба хости Ту ба субҳ ва ба шом расидем, ба хости Ту зиндаем ва мемирем ва растохез ба сӯи Туст",
+    "src": "Тирмизӣ, 3391"
+   },
+   "en": {
+    "tr": "Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu, wa ilaykan-nushur",
+    "text": "O Allah, by You we enter the morning and by You the evening, by You we live and by You we die, and to You is the resurrection",
+    "src": "al-Tirmidhi, 3391"
+   }
+  },
+  "kalimat": {
+   "n": 3,
+   "uz": {
+    "tr": "Aʼuzu bikalimatillahit-tammati min şarri ma xolaq",
+    "text": "Allohning mukammal kalimalari bilan U yaratgan narsalar yomonligidan panoh tilayman",
+    "src": "Muslim, 2709; Termiziy, 3604"
+   },
+   "ru": {
+    "tr": "А‘узу би кялимати-Лляхи-т-таммати мин шарри ма халяк",
+    "text": "Прибегаю к совершенным словам Аллаха от зла того, что Он сотворил",
+    "src": "Муслим, 2709; ат-Тирмизи, 3604"
+   },
+   "kz": {
+    "tr": "Ә‘узу бикәлимәтилләһит-тәммәти мин шарри мә халақ",
+    "text": "Жаратқан нәрселерінің жамандығынан Аллаһтың кемел сөздеріне сыйынамын",
+    "src": "Мүслим, 2709; әт-Тирмизи, 3604"
+   },
+   "qq": {
+    "tr": "Aʼuzu bikalimatillahit-tammati min şarri ma xalaq",
+    "text": "Ol jaratqan nárselerdiń jamanlığınan Allanıń kámil sözlerine sıyınıp pana tileymen",
+    "src": "Muslim, 2709; at-Tirmiziy, 3604"
+   },
+   "tj": {
+    "tr": "Аъузу бикалимотиллоҳит-томмоти мин шарри мо халақ",
+    "text": "Ба калимаҳои комили Аллоҳ аз бадии он чи офаридааст, паноҳ мебарам",
+    "src": "Муслим, 2709; Тирмизӣ, 3604"
+   },
+   "en": {
+    "tr": "Aʿudhu bi kalimatillahit-tammati min sharri ma khalaq",
+    "text": "I seek refuge in the perfect words of Allah from the evil of what He has created",
+    "src": "Muslim, 2709; al-Tirmidhi, 3604"
+   }
+  },
+  "afw": {
+   "n": 1,
+   "uz": {
+    "tr": "Allohumma inniy asʼalukal-ʼafva val-ʼafiyata fid-dunya val-oxirah",
+    "text": "Allohim, Sendan dunyo va oxiratda afv va ofiyat sörayman",
+    "src": "Ibn Moja, 3871"
+   },
+   "ru": {
+    "tr": "Аллахумма инни ас’алюка-ль-‘афва ва-ль-‘афийа фи-д-дунья ва-ль-ахира",
+    "text": "О Аллах, прошу у Тебя прощения и благополучия в этом мире и в вечном",
+    "src": "Ибн Маджа, 3871"
+   },
+   "kz": {
+    "tr": "Аллаһумма инни әс’әлукәл-‘афуә уәл-‘афийә фид-дунйә уәл-әхира",
+    "text": "Аллаһым, Сенен дүние мен ақыретте кешірім мен амандық сұраймын",
+    "src": "Ибн Мәжә, 3871"
+   },
+   "qq": {
+    "tr": "Allahumma inni asʼalukal-ʼafwa wal-ʼafiya fid-dunya wal-axira",
+    "text": "Ey Alla, Sennen dúnya hám aqırette keşirim hám salamatlıq sorayman",
+    "src": "Ibn Maja, 3871"
+   },
+   "tj": {
+    "tr": "Аллоҳумма иннӣ асъалукал-ъафва вал-ъофията фид-дунё вал-охира",
+    "text": "Илоҳо, аз Ту дар дунё ва охират афв ва офият мехоҳам",
+    "src": "Ибни Моҷа, 3871"
+   },
+   "en": {
+    "tr": "Allahumma inni as'alukal-ʿafwa wal-ʿafiyata fid-dunya wal-akhirah",
+    "text": "O Allah, I ask You for pardon and well-being in this world and the Hereafter",
+    "src": "Ibn Majah, 3871"
+   }
+  },
+  "ilm": {
+   "n": 1,
+   "uz": {
+    "tr": "Allohumma inniy asʼaluka ʼilman nafiʼan, va rizqan toyyiban, va ʼamalan mutaqabbalan",
+    "text": "Allohim, Sendan manfaatli ilm, pok rizq va maqbul amal sörayman",
+    "src": "Ibn Moja, 925"
+   },
+   "ru": {
+    "tr": "Аллахумма инни ас’алюка ‘ильман нафи‘ан, ва ризкан таййибан, ва ‘амалян мутакаббаля",
+    "text": "О Аллах, прошу у Тебя полезного знания, благого удела и деяний, которые будут приняты",
+    "src": "Ибн Маджа, 925"
+   },
+   "kz": {
+    "tr": "Аллаһумма инни әс’әлукә ‘илмән нәфи‘ән, уә ризқан таййибән, уә ‘амәлән мутақаббәлә",
+    "text": "Аллаһым, Сенен пайдалы білім, пәк ризық және қабыл болатын амал сұраймын",
+    "src": "Ибн Мәжә, 925"
+   },
+   "qq": {
+    "tr": "Allahumma inni asʼaluka ʼilman nafiʼan, wa rizqan tayyiban, wa ʼamalan mutaqabbala",
+    "text": "Ey Alla, Sennen paydalı bilim, pák rızıq hám qabıl bolğan ámel sorayman",
+    "src": "Ibn Maja, 925"
+   },
+   "tj": {
+    "tr": "Аллоҳумма иннӣ асъалука ъилман нофиъан, ва ризқан тайибан, ва ъамалан мутақаббало",
+    "text": "Илоҳо, аз Ту илми нофеъ, рӯзии пок ва амали мақбул мехоҳам",
+    "src": "Ибни Моҷа, 925"
+   },
+   "en": {
+    "tr": "Allahumma inni as'aluka ʿilman nafiʿan, wa rizqan tayyiban, wa ʿamalan mutaqabbala",
+    "text": "O Allah, I ask You for beneficial knowledge, pure provision and accepted deeds",
+    "src": "Ibn Majah, 925"
+   }
+  }
+ }
+}
