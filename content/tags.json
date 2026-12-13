@@ -26,7 +26,7 @@
    "en": "anxiety"
   },
   "gam": {
-   "uz": "tushkunlik",
+   "uz": "tuşkunlik",
    "ru": "грусть",
    "kz": "қайғы",
    "qq": "qayǵı",
@@ -34,7 +34,7 @@
    "en": "sadness"
   },
   "kasallik": {
-   "uz": "shifo",
+   "uz": "şifo",
    "ru": "исцеление",
    "kz": "шипа",
    "qq": "shıpa",
@@ -90,7 +90,7 @@
    "en": "patience"
   },
   "shukr": {
-   "uz": "shukr",
+   "uz": "şukr",
    "ru": "благодарность",
    "kz": "шүкір",
    "qq": "shúkir",
@@ -106,7 +106,7 @@
    "en": "morning_adhkar"
   },
   "kech": {
-   "uz": "kechki_zikr",
+   "uz": "keçki_zikr",
    "ru": "вечерние_зикры",
    "kz": "кешкі_зікір",
    "qq": "keshki_zikir",
@@ -138,7 +138,7 @@
    "en": "story"
   },
   "duokuchi": {
-   "uz": "duo_kuchi",
+   "uz": "duo_kuçi",
    "ru": "сила_дуа",
    "kz": "дұға_күші",
    "qq": "duwa_kúshi",
@@ -170,7 +170,7 @@
    "en": "fasting"
   },
   "ish": {
-   "uz": "ish",
+   "uz": "iş",
    "ru": "работа",
    "kz": "жұмыс",
    "qq": "jumıs",
