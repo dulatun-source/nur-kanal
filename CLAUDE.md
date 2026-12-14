@@ -56,3 +56,12 @@ táwbe, hádis, ráwiyat, Şaʼban, inşaallah, Assalamu alaykum, Juma múbárek
 источники — Buxariy, Muslim, Ábiw Dawıt, Termiziy, Nasaiy, Bayhaqiy, Hakim, Ibn Maja;
 Ábiw Hurayra, Ábiw Bákir. Уже верные формы: duwa, zikir, salawat, iyman, Jánnet, gúna, sawap,
 ibadat, súresi, ayat, oraza, niyet, şúkir, sabır, Payğambarımız ﷺ.
+
+## Узбекские религиозные термины (правило владельца, 14.12.2026)
+
+Ориентир — канал t.me/muslimuzportal (muslim.uz), в латинице 2026:
+Alloh, Allohning, Allohga, Allohdan; обращение в дуа — **Allohim,**; Alloh taolo;
+Payğambarimiz ﷺ, Rasululloh; (roziyallohu anhu / anho / anhumo);
+источники без al-/at-: Buxoriy, Muslim, Abu Dovud, Termiziy, Nasaiy, Ibn Moja, Bayhaqiy, Hokim, Ibn Hibbon;
+duo, zikr, tavba, hadis, rivoyat, surasi, oyat, Qurʼon, jannat, iymon, savob, gunoh, ibodat,
+salovot, Şaʼbon, Rajab, Ramazon, Juma muborak, Assalomu alaykum.
