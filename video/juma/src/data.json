@@ -20,8 +20,8 @@
  "qq": {
   "handle": "@nur_dua_qq", "brand": "NUR · DUWA HÁM ZIKIR", "source": "Muslim, 854",
   "labels": ["JUMA","JUMA","HÁDIS","HÁDIS","SUNNET","SUNNET · 1","SUNNET · 2","SUNNET · 3","SALAWAT","JUMA","JIBERIŃ"],
-  "titles": ["Assalawma *áleykum!*","Búgin — *juma*","*Payǵambarımızdıń* ﷺ sózi","Eń jaqsı *kún*","Jumanıń úsh *sunneti*","1-sunnet: *ǵusıl*","2-sunnet: *Kahf*","3-sunnet: *salawat*","Payǵambarǵa ﷺ *salawat*","*Juma* mubarak!","Jaqınlarıńızǵa *jiberiń*"],
-  "lines": ["Assalawma áleykum!","Búgin *juma*.","*Payǵambarımız*, oǵan Allanıń salawatı hám sálemi bolsın, bılay dedi:","«Quyash shıqqan kúnlerdiń eń jaqsısı — *juma kúni*».","Bul kúnniń *úsh sunneti* bar.","Birinshisi — juma namazınan aldın *ǵusıl* alıw.","Ekinshisi — *«Kahf»* súresin oqıw.","Úshinshisi — Payǵambarımızǵa kóp *salawat* aytıw:","Allahumma salli ala *Muhammad*.","*Juma mubarak!*","*Jaqınlarıńızǵa* jiberiń."],
+  "titles": ["Assalawma *áleykum!*","Búgin — *juma*","*Payǵambarımızdıń* ﷺ sózi","Eń jaqsı *kún*","Jumanıń úsh *sunneti*","1-sunnet: *ǵusıl*","2-sunnet: *Kahf*","3-sunnet: *salawat*","Payǵambarǵa ﷺ *salawat*","*Juma* múbárek!","Jaqınlarıńızǵa *jiberiń*"],
+  "lines": ["Assalamu alaykum!","Búgin *juma*.","*Payǵambarımız*, oǵan Allahtıń salawatı hám sálemi bolsın, bılay dedi:","«Quyash shıqqan kúnlerdiń eń jaqsısı — *juma kúni*».","Bul kúnniń *úsh sunneti* bar.","Birinshisi — juma namazınan aldın *ǵusıl* alıw.","Ekinshisi — *«Kahf»* súresin oqıw.","Úshinshisi — Payǵambarımızǵa kóp *salawat* aytıw:","Allahumma salli ala *Muhammad*.","*Juma múbárek!*","*Jaqınlarıńızǵa* jiberiń."],
   "days": ["Dú","Si","Sá","Pi","Ju","Sh","Ek"], "fri": 4,
   "chips": ["Ǵusıl","Kahf","Salawat"],
   "translit": "Allahumma salli ala Muhammad"

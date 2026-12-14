@@ -46,3 +46,13 @@ Oʻ → **Ö**, Gʻ → **Ğ**, Sh → **Ş**, Ch → **Ç**. Буквы с ʻ �
 
 Каракалпакский (qq) — те же замены: Ǵ → **Ğ**, Ó → **Ö**, Sh → **Ş**, Ch → **Ç**;
 буквы á, ı, ń, ú, w остаются. Функция `uzlat.conv_qq` (исключение — Ishaq).
+
+## Каракалпакские религиозные термины (правило владельца, 14.12.2026)
+
+Пишем так, как канал t.me/paziyletuz (в латинице):
+Allah, Allahtıń, Allahğa, Allahtan, Allahtı; обращение в дуа — **Allahım,** (не «Ey Alla»);
+táwbe, hádis, ráwiyat, Şaʼban, inşaallah, Assalamu alaykum, Juma múbárek;
+сахабы — (razıyallahu anhu / anha / anhuma);
+источники — Buxariy, Muslim, Ábiw Dawıt, Termiziy, Nasaiy, Bayhaqiy, Hakim, Ibn Maja;
+Ábiw Hurayra, Ábiw Bákir. Уже верные формы: duwa, zikir, salawat, iyman, Jánnet, gúna, sawap,
+ibadat, súresi, ayat, oraza, niyet, şúkir, sabır, Payğambarımız ﷺ.
