@@ -35,7 +35,7 @@
    "uz": "🤍 Kunni Allohning zikri bilan yakunlang.",
    "ru": "🤍 Завершите день поминанием Аллаха.",
    "kz": "🤍 Күнді Аллаһты зікір етумен аяқтаңыз.",
-   "qq": "🤍 Kúndi Allanı zikir etiw menen juwmaqlań.",
+   "qq": "🤍 Kúndi Allahtı zikir etiw menen juwmaqlań.",
    "tj": "🤍 Рӯзро бо зикри Аллоҳ ба поён расонед.",
    "en": "🤍 End your day with the remembrance of Allah."
   }
@@ -168,8 +168,8 @@
    },
    "qq": {
     "tr": "Bismillahillazi la yadurru maʼasmihi şayʼun fil-ardi wa la fis-samaʼ, wa huwas-Samiʼul-ʼAlim",
-    "text": "Allanıń atı menen. Onıń atı menen birge jerde de, aspanda da heş nárse ziyan jetkere almaydı. Ol — Esitiwşi, Biliwşi",
-    "src": "Abu Dawud, 5088; at-Tirmiziy, 3388"
+    "text": "Allahtıń atı menen. Onıń atı menen birge jerde de, aspanda da heş nárse ziyan jetkere almaydı. Ol — Esitiwşi, Biliwşi",
+    "src": "Ábiw Dawıt, 5088; Termiziy, 3388"
    },
    "tj": {
     "tr": "Бисмиллоҳиллазӣ ло язурру маъасмиҳӣ шайъун фил-арзи ва ло фис-самоъ, ва ҳувас-Самиъул-Ъалим",
@@ -201,8 +201,8 @@
    },
    "qq": {
     "tr": "Allahumma ʼafini fi badani, Allahumma ʼafini fi samʼi, Allahumma ʼafini fi basari, la ilaha illa Ant",
-    "text": "Ey Alla, deneme salamatlıq ber. Ey Alla, qulağıma salamatlıq ber. Ey Alla, közime salamatlıq ber. Sennen basqa iláh joq",
-    "src": "Abu Dawud, 5090"
+    "text": "Allahım, deneme salamatlıq ber. Allahım, qulağıma salamatlıq ber. Allahım, közime salamatlıq ber. Sennen basqa iláh joq",
+    "src": "Ábiw Dawıt, 5090"
    },
    "tj": {
     "tr": "Аллоҳумма ъофинӣ фӣ баданӣ, Аллоҳумма ъофинӣ фӣ самъӣ, Аллоҳумма ъофинӣ фӣ басарӣ, ло илоҳа илло Ант",
@@ -212,7 +212,7 @@
    "en": {
     "tr": "Allahumma ʿafini fi badani, Allahumma ʿafini fi samʿi, Allahumma ʿafini fi basari, la ilaha illa Ant",
     "text": "O Allah, grant me well-being in my body, in my hearing and in my sight. There is no god but You",
-    "src": "Abu Dawud, 5090"
+    "src": "Ábiw Dawıt, 5090"
    }
   },
   "adada": {
@@ -234,7 +234,7 @@
    },
    "qq": {
     "tr": "Subhanallahi wa bihamdihi ʼadada xalqihi wa rida nafsihi wa zinata ʼarşihi wa midada kalimatih",
-    "text": "Allanı hamd penen pákleymen — maqluqatlarınıń sanınşa, Öziniń razılığınşa, Arşınıń salmağınşa hám sözleriniń siyasınşa",
+    "text": "Allahtı hamd penen pákleymen — maqluqatlarınıń sanınşa, Öziniń razılığınşa, Arşınıń salmağınşa hám sözleriniń siyasınşa",
     "src": "Muslim, 2726"
    },
    "tj": {
@@ -267,7 +267,7 @@
    },
    "qq": {
     "tr": "Subhanallahi wa bihamdihi",
-    "text": "Alla pák hám Oğan hamd bolsın",
+    "text": "Allah pák hám Oğan hamd bolsın",
     "src": "Muslim, 2692"
    },
    "tj": {
@@ -300,8 +300,8 @@
    },
    "qq": {
     "tr": "Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu, wa ilaykan-nuşur",
-    "text": "Ey Alla, Seniń qúdiretiń menen tańğa hám keşke jettik, Seniń qúdiretiń menen jasaymız hám ölemiz. Qayta tiriliw de Sağan",
-    "src": "at-Tirmiziy, 3391"
+    "text": "Allahım, Seniń qúdiretiń menen tańğa hám keşke jettik, Seniń qúdiretiń menen jasaymız hám ölemiz. Qayta tiriliw de Sağan",
+    "src": "Termiziy, 3391"
    },
    "tj": {
     "tr": "Аллоҳумма бика асбаҳно, ва бика амсайно, ва бика наҳё, ва бика намуту, ва илайкан-нушур",
@@ -333,8 +333,8 @@
    },
    "qq": {
     "tr": "Aʼuzu bikalimatillahit-tammati min şarri ma xalaq",
-    "text": "Ol jaratqan nárselerdiń jamanlığınan Allanıń kámil sözlerine sıyınıp pana tileymen",
-    "src": "Muslim, 2709; at-Tirmiziy, 3604"
+    "text": "Ol jaratqan nárselerdiń jamanlığınan Allahtıń kámil sözlerine sıyınıp pana tileymen",
+    "src": "Muslim, 2709; Termiziy, 3604"
    },
    "tj": {
     "tr": "Аъузу бикалимотиллоҳит-томмоти мин шарри мо халақ",
@@ -366,7 +366,7 @@
    },
    "qq": {
     "tr": "Allahumma inni asʼalukal-ʼafwa wal-ʼafiya fid-dunya wal-axira",
-    "text": "Ey Alla, Sennen dúnya hám aqırette keşirim hám salamatlıq sorayman",
+    "text": "Allahım, Sennen dúnya hám aqırette keşirim hám salamatlıq sorayman",
     "src": "Ibn Maja, 3871"
    },
    "tj": {
@@ -399,7 +399,7 @@
    },
    "qq": {
     "tr": "Allahumma inni asʼaluka ʼilman nafiʼan, wa rizqan tayyiban, wa ʼamalan mutaqabbala",
-    "text": "Ey Alla, Sennen paydalı bilim, pák rızıq hám qabıl bolğan ámel sorayman",
+    "text": "Allahım, Sennen paydalı bilim, pák rızıq hám qabıl bolğan ámel sorayman",
     "src": "Ibn Maja, 925"
    },
    "tj": {
