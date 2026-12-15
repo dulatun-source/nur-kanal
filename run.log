@@ -2525,3 +2525,14 @@ kz оглавление без изменений HTTP Error 400: Bad Request
 qq оглавление без изменений HTTP Error 400: Bad Request
 tj оглавление без изменений HTTP Error 400: Bad Request
 en оглавление без изменений HTTP Error 400: Bad Request
+=== 2026-12-15 08:52:12 UTC · schedule
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-15 08:30 UTC, опоздание 0:22:12.648961
+Etc/GMT+2 2026-12-15 06:30: этот слот уже выполнен другим запуском — пропуск
+>> python3 katalog.py
+uz оглавление без изменений HTTP Error 400: Bad Request
+ru оглавление без изменений HTTP Error 400: Bad Request
+kz оглавление без изменений HTTP Error 400: Bad Request
+qq оглавление без изменений HTTP Error 400: Bad Request
+tj оглавление без изменений HTTP Error 400: Bad Request
+en оглавление без изменений HTTP Error 400: Bad Request
