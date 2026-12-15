@@ -2631,3 +2631,15 @@ kz оглавление обновлено
 qq оглавление обновлено
 tj оглавление обновлено
 en оглавление без изменений HTTP Error 400: Bad Request
+=== 2026-12-15 12:01:39 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-15 12:00 UTC, опоздание 0:01:39.721032
+>> python3 post.py 2026-12-15 10:00 en --tz=Etc/GMT+2
+en: нет поста на 2026-12-15 10:00
+>> python3 katalog.py
+uz оглавление без изменений HTTP Error 400: Bad Request
+ru оглавление без изменений HTTP Error 400: Bad Request
+kz оглавление без изменений HTTP Error 400: Bad Request
+qq оглавление без изменений HTTP Error 400: Bad Request
+tj оглавление без изменений HTTP Error 400: Bad Request
+en оглавление без изменений HTTP Error 400: Bad Request
