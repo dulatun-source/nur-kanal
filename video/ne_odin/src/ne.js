@@ -13,7 +13,7 @@ fs.mkdirSync(out, {recursive:true});
   const man = 'data:image/jpeg;base64,' + fs.readFileSync(__dirname + '/man.jpg').toString('base64');
   const css = `<link rel="stylesheet" href="node_modules/@fontsource/montserrat/800.css"><link rel="stylesheet" href="node_modules/@fontsource/montserrat/600.css">
 <style>body{margin:0;width:1080px;height:1920px;background:transparent;position:relative;overflow:hidden}
-.bg{position:absolute;left:0;right:0;top:0;bottom:0;background:linear-gradient(#f3eae1,#f3eae1)}.bg img{position:absolute;left:0;top:150px;width:1080px;height:1920px;object-fit:cover;-webkit-mask-image:linear-gradient(transparent 0,#000 260px)}
+.bg{position:absolute;left:0;right:0;top:0;bottom:0;background:linear-gradient(#f3eae1,#f3eae1)}.bg img{position:absolute;left:0;top:110px;width:1080px;height:1920px;object-fit:cover;-webkit-mask-image:linear-gradient(transparent 0,#000 260px)}
 .top{position:absolute;top:90px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:10px}
 .top img{width:112px;height:112px;border-radius:50%;box-shadow:0 4px 16px #0003}
 .top div{font-family:Montserrat;font-weight:600;font-size:30px;color:#1d4a46;letter-spacing:1px}
