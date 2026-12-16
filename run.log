@@ -3504,3 +3504,19 @@ kz оглавление без изменений HTTP Error 400: Bad Request
 qq оглавление без изменений HTTP Error 400: Bad Request
 tj оглавление без изменений HTTP Error 400: Bad Request
 en оглавление без изменений HTTP Error 400: Bad Request
+=== 2026-12-16 16:01:03 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-16 16:00 UTC, опоздание 0:01:04.361241
+>> python3 post_video.py video/ne_odin ne_odin ru kz qq uz tj --tz=Asia/Tashkent
+ru OK message_id 95
+kz OK message_id 98
+qq OK message_id 96
+uz OK message_id 95
+tj OK message_id 91
+>> python3 katalog.py
+uz оглавление без изменений HTTP Error 400: Bad Request
+ru оглавление без изменений HTTP Error 400: Bad Request
+kz оглавление без изменений HTTP Error 400: Bad Request
+qq оглавление без изменений HTTP Error 400: Bad Request
+tj оглавление без изменений HTTP Error 400: Bad Request
+en оглавление без изменений HTTP Error 400: Bad Request
