@@ -35,10 +35,12 @@ function archPath(x, y, w, h, peak) {
 }
 function sizes(c) {
   const a = c.ar.length, t = c.text.length;
+  const tx = t < 60 ? 46 : t < 100 ? 42 : t < 150 ? 38 : 34;
   return {
     ar: a < 40 ? 80 : a < 70 ? 68 : a < 110 ? 58 : a < 160 ? 50 : 44,
-    tx: t < 60 ? 46 : t < 100 ? 42 : t < 150 ? 38 : 34,
-    tr: c.tr.length < 80 ? 28 : 25,
+    tx,
+    // транскрипция — того же размера, что и перевод (правило владельца, 17.12.2026)
+    tr: tx,
   };
 }
 const sun = (cx, cy, col) => `<g fill="${col}"><circle cx="${cx}" cy="${cy}" r="26"/>${Array.from({ length: 12 }, (_, i) => { const a = Math.PI / 6 * i; return `<rect x="${cx - 3}" y="${cy - 52}" width="6" height="16" rx="3" transform="rotate(${i * 30} ${cx} ${cy})"/>`; }).join('')}</g>`;
@@ -129,7 +131,12 @@ svg.bg{position:absolute;inset:0}
     fs.writeFileSync(tmp, html(c, night));
     await p.goto('file://' + tmp, { waitUntil: 'load' });
     await p.evaluate(() => document.fonts.ready);
-    const of = await p.evaluate(() => { const w = document.querySelector('.wrap'); return w.scrollHeight > w.clientHeight + 2; });
+    // если не помещается — равномерно уменьшаем арабский, транскрипцию и перевод
+    const of = await p.evaluate(() => {
+      const w = document.querySelector('.wrap'), els = [...w.querySelectorAll('.ar,.tr,.tx')];
+      const base = els.map(e => parseFloat(getComputedStyle(e).fontSize));
+      for (let k = 1; k > 0.6 && w.scrollHeight > w.clientHeight + 2; k -= 0.03) els.forEach((e, i) => e.style.fontSize = base[i] * k + 'px');
+      return w.scrollHeight > w.clientHeight + 2; });
     const f = path.join(outDir, `${d.date}_${c.slot.replace(':', '')}_${c.id}.png`);
     await p.screenshot({ path: f });
     console.log((of ? 'OVERFLOW ' : 'ok ') + f);
