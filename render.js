@@ -11,7 +11,7 @@ let variant = 'A';
 const data = JSON.parse(fs.readFileSync(file, 'utf8'));
 const brand = JSON.parse(fs.readFileSync(path.join(REPO, 'config.json'), 'utf8')).channels[lang].brand;
 fs.mkdirSync(outDir, { recursive: true });
-const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/ﷺ/g, '<span style="font-family:Amiri;font-weight:400">ﷺ</span>');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/،/g, '<span style="font-family:Amiri">،</span>').replace(/ﷺ/g, '<span style="font-family:Amiri;font-weight:400">ﷺ</span>');
 const W = 1080, H = 1350;
 
 const fonts = ['amiri/400.css', 'amiri/700.css', 'montserrat/500.css', 'montserrat/700.css', 'lora/500.css', 'lora/600.css', 'lora/400.css', 'lora/400-italic.css']
@@ -93,13 +93,13 @@ const V = {
 function html(c, night) {
   const { P, svg, defs, top } = V[variant](night);
   const z = sizes(c);
-  return `<!DOCTYPE html><html><head><meta charset="utf-8">${fonts}<style>
+  return `<!DOCTYPE html><html><head><meta charset="utf-8">${fonts}<style>@font-face{font-family:Hafs;src:url(fonts/hafs.ttf)}
 *{margin:0;box-sizing:border-box}
 body{width:${W}px;height:${H}px;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
 svg.bg{position:absolute;inset:0}
 .wrap{position:absolute;left:150px;right:150px;top:${top}px;bottom:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
 .label{font-family:Montserrat;font-weight:700;font-size:24px;letter-spacing:6px;color:${P.label};text-transform:uppercase}
-.ar{font-family:Amiri;font-weight:700;font-size:${z.ar}px;line-height:1.8;direction:rtl;color:${P.ar}}
+.ar{font-family:Hafs;font-weight:400;font-size:${Math.round(z.ar*1.12)}px;line-height:1.8;direction:rtl;color:${P.ar}}
 .tr{font-family:Lora;font-style:normal;font-weight:400;font-size:${z.tr}px;line-height:1.45;color:${P.tr}}
 .div{display:flex;align-items:center;gap:14px;color:${P.line}}.div i{display:block;width:110px;height:2px;background:${P.line}}.div b{width:10px;height:10px;transform:rotate(45deg);background:${P.line}}
 .tx{font-family:Lora;font-weight:600;font-size:${z.tx}px;line-height:1.4;color:${P.tx}}
