@@ -6040,3 +6040,8 @@ Traceback (most recent call last):
     tz = ZoneInfo(post.CFG['channels'][lang].get('timezone', post.CFG['timezone']))
                   ~~~~~~~~~~~~~~~~~~~~^^^^^^
 KeyError: 'tj'
+=== 2026-12-20 12:12:16 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-20 12:00 UTC, опоздание 0:12:17.159900
+>> python3 post.py 2026-12-20 10:00 en --tz=Etc/GMT+2 --dry
+en: нет поста на 2026-12-20 10:00
