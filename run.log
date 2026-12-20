@@ -6113,3 +6113,27 @@ KeyError: 'tj'
 Токен: OK @NurDuaZikr_bot
 Слот 2026-12-20 11:30 UTC, опоздание 2:08:35.007106
 Запуск опоздал больше чем на 2 часа — пропуск
+=== 2026-12-20 14:01:15 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-20 14:00 UTC, опоздание 0:01:15.551853
+>> python3 post_video.py video/dua_20dek dua_20dek ru kz qq uz --tz=Asia/Tashkent
+ru OK message_id 158
+kz OK message_id 160
+qq OK message_id 157
+uz OK message_id 156
+>> python3 katalog.py
+uz оглавление без изменений HTTP Error 400: Bad Request
+ru оглавление без изменений HTTP Error 400: Bad Request
+kz оглавление без изменений HTTP Error 400: Bad Request
+qq оглавление без изменений HTTP Error 400: Bad Request
+Traceback (most recent call last):
+  File "/home/runner/work/nur-kanal/nur-kanal/katalog.py", line 113, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/nur-kanal/nur-kanal/katalog.py", line 102, in main
+    text = build(lang, published_keys(lang, now))
+                       ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/runner/work/nur-kanal/nur-kanal/katalog.py", line 63, in published_keys
+    tz = ZoneInfo(post.CFG['channels'][lang].get('timezone', post.CFG['timezone']))
+                  ~~~~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'tj'
