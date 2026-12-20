@@ -6365,3 +6365,27 @@ Traceback (most recent call last):
     tz = ZoneInfo(post.CFG['channels'][lang].get('timezone', post.CFG['timezone']))
                   ~~~~~~~~~~~~~~~~~~~~^^^^^^
 KeyError: 'tj'
+=== 2026-12-20 17:30:59 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-20 17:30 UTC, опоздание 0:00:59.943445
+>> python3 post.py 2026-12-20 22:30 ru kz qq uz --tz=Asia/Tashkent
+ru OK
+kz OK
+qq OK
+uz OK
+>> python3 katalog.py
+uz оглавление без изменений HTTP Error 400: Bad Request
+ru оглавление без изменений HTTP Error 400: Bad Request
+kz оглавление без изменений HTTP Error 400: Bad Request
+qq оглавление без изменений HTTP Error 400: Bad Request
+Traceback (most recent call last):
+  File "/home/runner/work/nur-kanal/nur-kanal/katalog.py", line 113, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/nur-kanal/nur-kanal/katalog.py", line 102, in main
+    text = build(lang, published_keys(lang, now))
+                       ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/runner/work/nur-kanal/nur-kanal/katalog.py", line 63, in published_keys
+    tz = ZoneInfo(post.CFG['channels'][lang].get('timezone', post.CFG['timezone']))
+                  ~~~~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'tj'
