@@ -6750,3 +6750,27 @@ Traceback (most recent call last):
     tz = ZoneInfo(post.CFG['channels'][lang].get('timezone', post.CFG['timezone']))
                   ~~~~~~~~~~~~~~~~~~~~^^^^^^
 KeyError: 'tj'
+=== 2026-12-21 01:31:02 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-21 01:30 UTC, опоздание 0:01:03.043710
+>> python3 post.py 2026-12-21 06:30 ru kz qq uz --tz=Asia/Tashkent
+ru OK
+kz OK
+qq OK
+uz OK
+>> python3 katalog.py
+uz оглавление обновлено
+ru оглавление обновлено
+kz оглавление обновлено
+qq оглавление обновлено
+Traceback (most recent call last):
+  File "/home/runner/work/nur-kanal/nur-kanal/katalog.py", line 113, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/nur-kanal/nur-kanal/katalog.py", line 102, in main
+    text = build(lang, published_keys(lang, now))
+                       ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/runner/work/nur-kanal/nur-kanal/katalog.py", line 63, in published_keys
+    tz = ZoneInfo(post.CFG['channels'][lang].get('timezone', post.CFG['timezone']))
+                  ~~~~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'tj'
