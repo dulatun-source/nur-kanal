@@ -8848,3 +8848,7 @@ Traceback (most recent call last):
     tz = ZoneInfo(post.CFG['channels'][lang].get('timezone', post.CFG['timezone']))
                   ~~~~~~~~~~~~~~~~~~~~^^^^^^
 KeyError: 'tj'
+=== 2026-12-22 21:38:04 UTC · schedule
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-22 18:30 UTC, опоздание 3:08:07.113514
+Запуск опоздал больше чем на 2 часа — пропуск
