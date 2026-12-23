@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Публикация: python3 post.py 2026-12-11 06:30 [ru kz qq] [--dry]
 Токен бота берётся из переменной окружения TELEGRAM_BOT_TOKEN."""
-import datetime, json, os, sys, glob, time, urllib.request, uuid
+import datetime, json, os, sys, glob, time, urllib.request, urllib.error, uuid
 import tags
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -19,7 +19,19 @@ def api(method, fields, photo=None):
                  f'Content-Type: image/png\r\n\r\n').encode() + open(photo, 'rb').read() + b'\r\n'
     body += f'--{b}--\r\n'.encode()
     req = urllib.request.Request(url, body, {'Content-Type': f'multipart/form-data; boundary={b}'})
-    return json.load(urllib.request.urlopen(req, timeout=60))
+    return send(req, 60)
+
+def send(req, timeout):
+    """Запрос к Telegram с повтором: сбой связи (обрыв соединения, таймаут) повторяется до 3 раз."""
+    for attempt in range(3):
+        try:
+            return json.load(urllib.request.urlopen(req, timeout=timeout))
+        except urllib.error.HTTPError as e:   # ответ Telegram с ошибкой — не сбой связи, не повторяем
+            return json.load(e)
+        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+            print('сбой связи:', str(e)[:80], '— повтор' if attempt < 2 else '— сдаюсь', flush=True)
+            if attempt == 2: raise
+            time.sleep(10 * (attempt + 1))
 
 def week_post(lang, date, slot):
     # Ищем во всех неделях: content/week1_ru.json, content/week2_ru.json, ...
@@ -77,6 +89,15 @@ def tz_skip(lang):
         return True
     return False
 
+FAILED = []
+
+def safe(method, fields, photo=None):
+    """Ошибка одного канала не должна останавливать остальные."""
+    try:
+        return api(method, fields, photo)
+    except Exception as e:
+        return {'ok': False, 'description': str(e)[:120]}
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     dry = '--dry' in sys.argv
@@ -94,14 +115,16 @@ def main():
             if not img:
                 print(f'{lang}: нет поста на {date} {slot} (нет картинки карточки)'); continue
             if dry: print(lang, 'ФОТО', img, len(p['caption'])); continue
-            r = api('sendPhoto', {'chat_id': chat, 'caption': p['caption']}, img[0])
+            r = safe('sendPhoto', {'chat_id': chat, 'caption': p['caption']}, img[0])
         else:
             if dry:
                 print(lang, 'ТЕКСТ', len(p['caption']))
                 if p.get('more'): follow.append((lang, chat, p['more']))
                 continue
-            r = api('sendMessage', {'chat_id': chat, 'text': p['caption']})
-        print(lang, 'OK' if r.get('ok') else r)
+            r = safe('sendMessage', {'chat_id': chat, 'text': p['caption']})
+        print(lang, 'OK' if r.get('ok') else r, flush=True)
+        if not r.get('ok'):
+            FAILED.append(lang); continue
         if p.get('more'): follow.append((lang, chat, p['more']))
     # Длинные тексты (суры, аяты, зикры) — отдельными сообщениями, не разом, а с паузой
     # FOLLOWUP_GAP секунд между ними (по умолчанию 4 минуты); все языки идут одновременно.
@@ -112,8 +135,10 @@ def main():
         time.sleep(gap)
         for lang, chat, more in follow:
             if i < len(more):
-                r = api('sendMessage', {'chat_id': chat, 'text': more[i]})
+                r = safe('sendMessage', {'chat_id': chat, 'text': more[i]})
                 print(lang, f'+{i+1}', 'OK' if r.get('ok') else r, flush=True)
 
 if __name__ == '__main__':
     main()
+    if FAILED:
+        print('НЕ ОТПРАВЛЕНО:', ' '.join(FAILED)); sys.exit(1)

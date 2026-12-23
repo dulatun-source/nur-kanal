@@ -32,10 +32,8 @@ def send_video(chat, caption, path):
     body += f'--{b}--\r\n'.encode()
     req = urllib.request.Request(f'https://api.telegram.org/bot{token}/sendVideo', body,
                                  {'Content-Type': f'multipart/form-data; boundary={b}'})
-    try:
-        return json.load(urllib.request.urlopen(req, timeout=300))
-    except urllib.error.HTTPError as e:
-        return json.load(e)
+    import post
+    return post.send(req, 300)
 
 def tz_skip(lang):
     """Канал со своим часовым поясом публикуется только задачами с тем же --tz=..."""
