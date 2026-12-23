@@ -64,5 +64,11 @@
   "time": "10:00",
   "folder": "video/yengillik",
   "name": "yengillik"
+ },
+ {
+  "date": "2026-12-27",
+  "time": "10:00",
+  "folder": "video/dunyo",
+  "name": "dunyo"
  }
 ]
