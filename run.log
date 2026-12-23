@@ -9904,3 +9904,14 @@ Traceback (most recent call last):
   File "/usr/lib/python3.14/json/decoder.py", line 363, in raw_decode
     raise JSONDecodeError("Expecting value", s, err.value) from None
 json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+=== 2026-12-23 16:17:04 UTC · schedule
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-23 15:00 UTC, опоздание 1:17:05.088990
+Asia/Tashkent 2026-12-23 20:00: этот слот уже выполнен другим запуском — пропуск
+Etc/GMT+2 2026-12-23 13:00: этот слот уже выполнен другим запуском — пропуск
+>> python3 katalog.py
+uz Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+ru Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+kz Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+qq Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+en Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
