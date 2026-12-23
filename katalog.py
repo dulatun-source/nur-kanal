@@ -99,6 +99,8 @@ def build(lang, used):
 def main():
     now = datetime.datetime.now(datetime.timezone.utc)
     for lang, mid in K['message_id'].items():
+        if lang not in post.CFG['channels']:   # отключённый канал (tj)
+            continue
         text = build(lang, published_keys(lang, now))
         if DRY:
             print(lang, len(text), text.count('#'), 'тегов'); continue
