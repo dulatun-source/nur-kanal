@@ -2,10 +2,11 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 const lang = process.argv[2];
-const P = fs.readFileSync(`${__dirname}/script_${lang}.txt`,'utf8').trim().split('\n').map(l=>l.replace(/^\d+\.\s*/,''));
+const V = process.env.V||''; // V=2 -> script_<lang>_v2.txt, ov2/
+const P = fs.readFileSync(`${__dirname}/script_${lang}${V?'_v'+V:''}.txt`,'utf8').trim().split('\n').map(l=>l.replace(/^\d+\.\s*/,''));
 const H = {kz:'@nur_dua_kz',qq:'@nur_dua_qq',uz:'@nur_dua_uz',ru:'@nur_dua_ru'};
 const R = '/home/user/nur-kanal';
-const out = `${__dirname}/ov/${lang}`; fs.mkdirSync(out,{recursive:true});
+const out = `${__dirname}/ov${V}/${lang}`; fs.mkdirSync(out,{recursive:true});
 // split into sentences, keep quotes together; merge very short pieces
 function split(s){
   const parts = s.match(/[^.!?…]+(?:[.!?…]+[»"]?|$)\s*/g).map(x=>x.trim()).filter(Boolean);
