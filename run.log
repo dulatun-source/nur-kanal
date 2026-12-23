@@ -9809,3 +9809,13 @@ Traceback (most recent call last):
     tz = ZoneInfo(post.CFG['channels'][lang].get('timezone', post.CFG['timezone']))
                   ~~~~~~~~~~~~~~~~~~~~^^^^^^
 KeyError: 'tj'
+=== 2026-12-23 13:31:05 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-23 13:30 UTC, опоздание 0:01:05.481739
+>> python3 katalog.py
+uz Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+сбой связи: <urlopen error [Errno 104] Connection reset by peer> — повтор
+ru Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+kz Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+qq Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+en оглавление обновлено
