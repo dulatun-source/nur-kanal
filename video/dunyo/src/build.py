@@ -11,6 +11,8 @@ BREAK={8,17,30,40}   # longer pause after section ends
 FPS=30; tmp=f'/tmp/claude-0/s/946050129653/scratchpad/seg{V}_{L}'; os.makedirs(tmp,exist_ok=True)
 segs=[]
 for i in IDX:
+    o=f'{tmp}/{i:02d}.mp4'
+    if os.environ.get('RESUME') and os.path.exists(o): segs.append(o); continue
     a=f'{VO}/{L}/{i:02d}.mp3'; ad=dur(a); pre=0.5; post=1.4 if i in BREAK else 0.7
     T=round(pre+ad+post,3); n=int(T*FPS)+1
     ss=S[i]; w=[len(s) for s in ss]; tot=sum(w); t=pre; spans=[]
@@ -30,8 +32,8 @@ for i in IDX:
     f.append(f"{prev}fade=t=in:d=0.4,fade=t=out:st={T-0.4}:d=0.4,format=yuv420p[vv]")
     ai=len(ss)+2; ms=int(pre*1000)
     f.append(f"[{ai}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms},apad,atrim=0:{T}[a]")
-    o=f'{tmp}/{i:02d}.mp4'
-    subprocess.run(args+['-filter_complex',';'.join(f),'-map','[vv]','-map','[a]','-t',str(T),'-r',str(FPS),'-c:v','libx264','-crf','22','-preset','veryfast','-c:a','aac','-b:a','128k',o],check=True)
+    subprocess.run(args+['-filter_complex',';'.join(f),'-map','[vv]','-map','[a]','-t',str(T),'-r',str(FPS),'-c:v','libx264','-crf','22','-preset','veryfast','-c:a','aac','-b:a','128k',o+'.part.mp4'],check=True)
+    os.replace(o+'.part.mp4',o)
     segs.append(o); print(i,round(T,1),flush=True)
 lst=f'{tmp}/list.txt'; open(lst,'w').write(''.join(f"file '{s}'\n" for s in segs))
 cat=f'{tmp}/cat.mp4'
