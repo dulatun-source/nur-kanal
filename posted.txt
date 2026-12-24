@@ -376,3 +376,4 @@ Asia/Tashkent 2026-12-24 10:00
 Asia/Tashkent 2026-12-24 11:00
 Asia/Tashkent 2026-12-24 12:30
 Asia/Tashkent 2026-12-24 13:00
+Etc/GMT+2 2026-12-24 06:30
