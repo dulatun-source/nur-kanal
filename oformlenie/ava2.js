@@ -1,6 +1,6 @@
 const { chromium } = require('playwright'); const fs=require('fs');
 const star=(cx,cy,r,k)=>{let p=[];for(let i=0;i<16;i++){const a=Math.PI*i/8-Math.PI/2,rr=i%2?r*k:r;p.push((cx+rr*Math.cos(a)).toFixed(1)+','+(cy+rr*Math.sin(a)).toFixed(1))}return p.join(' ')};
-const L={ru:['НУР','дуа и зикр'],kz:['НҰР','дұға мен зікір'],qq:['NUR','duwa hám zikir'],uz:['NUR','duo va zikr']};
+const L={ru:['НУР','дуа и зикр'],kz:['НҰР','дұға мен зікір'],qq:['НУР','дуўа ҳәм зикир'],uz:['NUR','duo va zikr']};
 const html=([name,sub])=>`<!DOCTYPE html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Noto+Serif:wght@700&display=block" rel="stylesheet">
 <style>*{margin:0}body{width:640px;height:640px;background:radial-gradient(circle at 50% 45%,#21466b 0%,#0f2238 60%,#081422 100%);position:relative;overflow:hidden;font-family:'Noto Serif'}
