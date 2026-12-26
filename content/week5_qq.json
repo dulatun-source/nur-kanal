@@ -1,5 +1,5 @@
 {
- "week": "2027-01-08 — 2027-01-14 · Tema: turmıs jolındağı duwalar (sapar, ğázep, perzent kútiw, jaqınlar uşın duwa, Şaʼbannıń kiriwi)",
+ "week": "2027-01-08 — 2027-01-14 · Тема: турмыс жолындағы дуўалар (сапар, ғәзеп, перзент күтиў, жақынлар ушын дуўа, Шаъбанның кириўи)",
  "slots": [
   "06:30",
   "09:00",
@@ -11,381 +11,381 @@
  "days": [
   {
    "date": "2027-01-08",
-   "weekday": "juma",
-   "theme": "Allah — jaqın",
+   "weekday": "жума",
+   "theme": "Аллаҳ — жақын",
    "posts": [
     {
      "slot": "06:30",
      "type": "card",
      "id": "w5d1_morning",
-     "title": "ISLERDIŃ JAMANLIĞINAN",
+     "title": "ИСЛЕРДИҢ ЖАМАНЛЫҒЫНАН",
      "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ مَا عَمِلْتُ وَمِنْ شَرِّ مَا لَمْ أَعْمَلْ",
-     "tr": "Allahumma inni aʼuzu bika min şarri ma ʼamiltu wa min şarri ma lam aʼmal",
-     "text": "Allahım, islegen hám ele islemegen islerimniń jamanlığınan Sağan panalayman",
-     "src": "Muslim, 2716",
-     "caption": "☀️ Qayırlı tań!\n\nAyşa (razıyallahu anha) aytadı: Payğambarımız ﷺ duwalarında usı sözlerdi aytatuğın edi.\n📚 Muslim, 2716\n\nKeşegi islerimizdiń aqıbetin de, búgin ne isleytuğınımızdı da tolıq bilmeymiz. Ekewin de Allahğa tapsırıp, kúndi baslań 🤍"
+     "tr": "Аллаҳумма инни аъузу бика мин шарри ма амилту ўа мин шарри ма лам аъмал",
+     "text": "Аллаҳым, ислеген ҳәм еле ислемеген ислеримниң жаманлығынан Саған паналайман",
+     "src": "Муслим, 2716",
+     "caption": "☀️ Қайырлы таң!\n\nАйша (разыяллаҳу анҳа) айтады: Пайғамбарымыз ﷺ дуўаларында усы сөзлерди айтатуғын еди.\n📚 Муслим, 2716\n\nКешеги ислеримиздиң ақыбетин де, бүгин не ислейтуғынымызды да толық билмеймиз. Екеўин де Аллаҳға тапсырып, күнди баслаң 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w5d1_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Haqıyqatında, adamdı Biz jarattıq hám onıń nápsisi oğan neni waswasa etetuğının bilemiz. Biz oğan jan tamırınan da jaqınıraqpız».\n📚 «Qaf» súresi, 50:16\n\nDártińizdi ele heş kimge aytpağan bolsańız da, Allah onı biledi.\n\nDuwa — alıstağı birewdi şaqırıw emes, eń Jaqın Zatqa júz burıw 🤍"
+     "caption": "📖 Күнниң аяты\n\n«Ҳақыйқатында, адамды Биз жараттық ҳәм оның нәпсиси оған нени ўасўаса ететуғынын билемиз. Биз оған жан тамырынан да жақынырақпыз».\n📚 «Қаф» сүреси, 50:16\n\nДәртиңизди еле ҳеш кимге айтпаған болсаңыз да, Аллаҳ оны биледи.\n\nДуўа — алыстағы биреўди шақырыў емес, ең Жақын Затқа жүз бурыў 🤍"
     },
     {
      "slot": "11:00",
      "type": "text",
      "id": "w5d1_jumua",
-     "caption": "🕌 Juma múbárek!\n\nPayğambarımız ﷺ aytqan: «Kim şıraylı etip tahárat alsa, soń jumağa kelip, (xutbanı) tıńlasa hám únsiz tursa, oğan usı juma menen keyingi juma arasındağı hám jáne úş kúnlik gúnaları keşiriledi. Kim (xutba waqtında) mayda taslardı oynasa, biyhuda is islegen boladı».\n📚 Muslim, 857\n\nBúgin:\n✅ Ğusıl, şıraylı tahárat hám erte barıw\n✅ Xutba waqtında telefonnan, söylesiwden hám qol menen oynawdan saqlanıw\n✅ Kún dawamında — köp salawat hám duwa 🤲"
+     "caption": "🕌 Жума мүбәрек!\n\nПайғамбарымыз ﷺ айтқан: «Ким шырайлы етип таҳәрат алса, соң жумаға келип, (хутбаны) тыңласа ҳәм үнсиз турса, оған усы жума менен кейинги жума арасындағы ҳәм және үш күнлик гүналары кешириледи. Ким (хутба ўақтында) майда тасларды ойнаса, бийҳуда ис ислеген болады».\n📚 Муслим, 857\n\nБүгин:\n✅ Ғусыл, шырайлы таҳәрат ҳәм ерте барыў\n✅ Хутба ўақтында телефоннан, сөйлесиўден ҳәм қол менен ойнаўдан сақланыў\n✅ Күн даўамында — көп салаўат ҳәм дуўа 🤲"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w5d1_evening",
-     "caption": "🌆 Bos qaytarılmaytuğın qollar\n\nPayğambarımız ﷺ aytqan: «Haqıyqatında, Rábbińiz uyalıwşı hám saqıy. Bendesi Oğan qol köterse, olardı bos qaytarıwdan uyaladı».\n📚 Ábiw Dawıt, 1488; Termiziy, 3556\n\nAdamlar esigin köp qaqqan adamnan zerigedi. Al Allah Onıń esigin qaqpağan adamdı jaqtırmaydı.\n\nBúgin qolıńızdı köteriń — ol bos qaytpaydı 🤍"
+     "caption": "🌆 Бос қайтарылмайтуғын қоллар\n\nПайғамбарымыз ﷺ айтқан: «Ҳақыйқатында, Рәббиңиз уялыўшы ҳәм сақый. Бендеси Оған қол көтерсе, оларды бос қайтарыўдан уялады».\n📚 Әбиў Даўыт, 1488; Термизий, 3556\n\nАдамлар есигин көп қаққан адамнан зеригеди. Ал Аллаҳ Оның есигин қақпаған адамды жақтырмайды.\n\nБүгин қолыңызды көтериң — ол бос қайтпайды 🤍"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w5d1_story",
-     "caption": "🌧 Juma xutbasındağı duwa\n\nAnas (razıyallahu anhu) aytadı: Juma kúni Payğambarımız ﷺ xutba oqıp turğanda bir adam meşitke kirip: «Ey Allahtıń Rasulı, mallar qırıldı, jollar úzildi. Allahğa duwa etiń, bizge jawın jawdırsın», dedi. Ol ﷺ qolların köterip: «Allahumma asqina» (Allahım, bizge jawın jawdır), dep úş ret duwa etti.\n\nAnas aytadı: «Aspanda bir úzim bult ta joq edi». Biraz waqıttan soń taw artınan bult şığıp, jawın jawa basladı hám bir hápte quyaş körinbedi.\n\nKeyingi juma sol adam kirip: «Endi mallar qırılıp atır, jollar úzildi, jawındı toqtatıwın sorań», dedi. Ol ﷺ: «Allahumma hawalayna wa la ʼalayna» (Allahım, átirapımızğa jawdır, ústimizge emes), dedi. Jawın toqtadı, adamlar quyaş astında şığıp ketti.\n📚 Buxariy, 1013; Muslim, 897\n\nBir juma — soraw, keyingi juma — qabıl bolıw. Búgingi duwańızdı da kişi sanamań 🤍"
+     "caption": "🌧 Жума хутбасындағы дуўа\n\nАнас (разыяллаҳу анҳу) айтады: Жума күни Пайғамбарымыз ﷺ хутба оқып турғанда бир адам мешитке кирип: «Ей Аллаҳтың Расулы, маллар қырылды, жоллар үзилди. Аллаҳға дуўа етиң, бизге жаўын жаўдырсын», деди. Ол ﷺ қолларын көтерип: «Аллаҳумма асқина» (Аллаҳым, бизге жаўын жаўдыр), деп үш рет дуўа етти.\n\nАнас айтады: «Аспанда бир үзим булт та жоқ еди». Бираз ўақыттан соң таў артынан булт шығып, жаўын жаўа баслады ҳәм бир ҳәпте қуяш көринбеди.\n\nКейинги жума сол адам кирип: «Енди маллар қырылып атыр, жоллар үзилди, жаўынды тоқтатыўын сораң», деди. Ол ﷺ: «Аллаҳумма ҳаўалайна ўа ла алайна» (Аллаҳым, әтирапымызға жаўдыр, үстимизге емес), деди. Жаўын тоқтады, адамлар қуяш астында шығып кетти.\n📚 Бухарий, 1013; Муслим, 897\n\nБир жума — сораў, кейинги жума — қабыл болыў. Бүгинги дуўаңызды да киши санамаң 🤍"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w5d1_night",
-     "title": "TÁWEKEL DUWASI",
+     "title": "ТӘЎЕКЕЛ ДУЎАСЫ",
      "ar": "رَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ",
-     "tr": "Rabbana ʼalayka tawakkalna wa ilayka anabna wa ilaykal-masir",
-     "text": "Rábbimiz, Sağan táwekel ettik, Sağan júz burdıq hám aqırğı qaytıw da Sağan",
-     "src": "«Al-Mumtahana» súresi, 60:4",
-     "caption": "🌙 Ibrahimniń (oğan sálem bolsın) sözi\n\nIbrahim (oğan sálem bolsın) hám onıń menen birge bolğan möminler qáwiminen ajıralıp, jalğız qalğanda usı sözler menen Rábbine súyendi.\n📚 «Al-Mumtahana» súresi, 60:4\n\nKúnniń táşwişlerin jastıqqa alıp jatpań — Allahğa tapsırıń. Qayırlı tún 🤍"
+     "tr": "Раббана алайка таўаккална ўа илайка анабна ўа илайкал-масир",
+     "text": "Рәббимиз, Саған тәўекел еттик, Саған жүз бурдық ҳәм ақырғы қайтыў да Саған",
+     "src": "«Ал-Мумтаҳана» сүреси, 60:4",
+     "caption": "🌙 Ибраҳимниң (оған сәлем болсын) сөзи\n\nИбраҳим (оған сәлем болсын) ҳәм оның менен бирге болған мөминлер қәўиминен ажыралып, жалғыз қалғанда усы сөзлер менен Рәббине сүйенди.\n📚 «Ал-Мумтаҳана» сүреси, 60:4\n\nКүнниң тәшўишлерин жастыққа алып жатпаң — Аллаҳға тапсырың. Қайырлы түн 🤍"
     }
    ]
   },
   {
    "date": "2027-01-09",
-   "weekday": "şembi",
-   "theme": "Sapar hám Şaʼban ayı",
+   "weekday": "шемби",
+   "theme": "Сапар ҳәм Шаъбан айы",
    "posts": [
     {
      "slot": "06:30",
      "type": "card",
      "id": "w5d2_morning",
-     "title": "MÚBÁREK MÁNZIL",
+     "title": "МҮБӘРЕК МӘНЗИЛ",
      "ar": "رَبِّ أَنْزِلْنِي مُنْزَلًا مُبَارَكًا وَأَنْتَ خَيْرُ الْمُنْزِلِينَ",
-     "tr": "Rabbi anzilni munzalan mubarakan wa Anta xayrul-munzilin",
-     "text": "Rábbim, meni múbárek mánzilge túsir. Sen mánzilge túsiriwşilerdiń eń jaqsısısań",
-     "src": "«Al-Muʼminun» súresi, 23:29",
-     "caption": "☀️ Qayırlı tań!\n\nAllah bul duwanı Nuhqa (oğan sálem bolsın) kemege mingennen keyin úyretti: «Hám ayt: „Rábbim, meni múbárek mánzilge túsir…“»\n📚 «Al-Muʼminun» súresi, 23:28–29\n\nJolğa şığıp atırsız ba, jańa úyge köşip atırsız ba yamasa jańa jumısqa barıp atırsız ba — hár bir mánzildi usı duwa menen sorań 🤍"
+     "tr": "Рабби анзилни мунзалан мубаракан ўа Анта хайрул-мунзилин",
+     "text": "Рәббим, мени мүбәрек мәнзилге түсир. Сен мәнзилге түсириўшилердиң ең жақсысысаң",
+     "src": "«Ал-Муъминун» сүреси, 23:29",
+     "caption": "☀️ Қайырлы таң!\n\nАллаҳ бул дуўаны Нуҳқа (оған сәлем болсын) кемеге мингеннен кейин үйретти: «Ҳәм айт: „Рәббим, мени мүбәрек мәнзилге түсир…“»\n📚 «Ал-Муъминун» сүреси, 23:28–29\n\nЖолға шығып атырсыз ба, жаңа үйге көшип атырсыз ба ямаса жаңа жумысқа барып атырсыз ба — ҳәр бир мәнзилди усы дуўа менен сораң 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w5d2_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Ol sizler uşın jerdi boysındırıp qoyğan Zat. Endi onıń átiraplarında júrińler hám Onıń rızığınan jeńler. Qayta tiriliw de Onıń huzırında».\n📚 «Al-Mulk» súresi, 67:15\n\nRızıq izlep basqa qalağa yamasa basqa elge ketkenler köp. Jol — Allahtıń jeri, rızıq — Onıń rızığı.\n\nQay jerde bolsańız da, qaytıw Oğan ekenin umıtpań 🤍"
+     "caption": "📖 Күнниң аяты\n\n«Ол сизлер ушын жерди бойсындырып қойған Зат. Енди оның әтирапларында жүриңлер ҳәм Оның рызығынан жеңлер. Қайта тирилиў де Оның ҳузырында».\n📚 «Ал-Мулк» сүреси, 67:15\n\nРызық излеп басқа қалаға ямаса басқа елге кеткенлер көп. Жол — Аллаҳтың жери, рызық — Оның рызығы.\n\nҚай жерде болсаңыз да, қайтыў Оған екенин умытпаң 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w5d2_shaban",
-     "caption": "🌙 Şaʼban ayı kirip kiyatır\n\nUsı kúnleri (jańa aydıń köriniwine qaray) Şaʼban ayı kiredi — Ramazannan aldınğı aqırğı ay.\n\nAyşa (razıyallahu anha) aytadı: «Payğambarımızdıń ﷺ Ramazannan basqa birde-bir aydı tolıq oraza tutqanın körmedim. Şaʼbandağıdan köbirek oraza tutqan ayın da körmedim».\n📚 Buxariy, 1969; Muslim, 1156\n\nUsama ibn Zayd (razıyallahu anhu) onıń sebebin sorağanda, ol ﷺ ayttı: «Bul — Rajab penen Ramazan arasındağı, adamlar ğapıl qalatuğın ay. Onda ámeller álemlerdiń Rábbine köteriledi. Men ámelimniń oraza tutqan halımda köteriliwin jaqsı köremen».\n📚 Nasaiy, 2357\n\nŞaʼbanda:\n✅ Ramazannan qaza orazańız bolsa — áwele sonı tutıń\n✅ Múmkinşiligińiz barınşa nápil oraza: dúyşembi, piyşembi yamasa aydıń bir neşe kúni\n✅ Quran oqıwdı áste-aqırın köbeytiń — Ramazanğa tayarlıq 🤍"
+     "caption": "🌙 Шаъбан айы кирип киятыр\n\nУсы күнлери (жаңа айдың көриниўине қарай) Шаъбан айы киреди — Рамазаннан алдынғы ақырғы ай.\n\nАйша (разыяллаҳу анҳа) айтады: «Пайғамбарымыздың ﷺ Рамазаннан басқа бирде-бир айды толық ораза тутқанын көрмедим. Шаъбандағыдан көбирек ораза тутқан айын да көрмедим».\n📚 Бухарий, 1969; Муслим, 1156\n\nУсама ибн Зайд (разыяллаҳу анҳу) оның себебин сорағанда, ол ﷺ айтты: «Бул — Ражаб пенен Рамазан арасындағы, адамлар ғапыл қалатуғын ай. Онда әмеллер әлемлердиң Рәббине көтериледи. Мен әмелимниң ораза тутқан ҳалымда көтерилиўин жақсы көремен».\n📚 Насаий, 2357\n\nШаъбанда:\n✅ Рамазаннан қаза оразаңыз болса — әўеле соны тутың\n✅ Мүмкиншилигиңиз барынша нәпил ораза: дүйшемби, пийшемби ямаса айдың бир неше күни\n✅ Қуран оқыўды әсте-ақырын көбейтиң — Рамазанға таярлық 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w5d2_problem",
-     "caption": "🆘 Qıyınşılıqqa — duwa\n\nMaşqala: uzaq jolğa şığıp atırsız — basqa qalağa, jumıs uşın şet elge yamasa qısqı qáwipli jolğa. Şańaraq artta qaladı, kewil táşwişte.\n\nIbn Umar (razıyallahu anhuma) aytadı: Payğambarımız ﷺ saparğa şığıw uşın túyesine mingende úş ret «Allahu akbar» dep, soń sapar duwasın oqıytuğın edi. Qaytqanda da usı duwanı oqıp, oğan «Ayibuna, taʼibuna, ʼabiduna, li Rabbina hamidun» (qaytıwşımız, táwbe etiwşimiz, ibadat etiwşimiz, Rábbimizge hamd aytıwşımız) sözlerin qosatuğın edi.\n📚 Muslim, 1342\n\nQaşan hám qalay:\n✅ Maşina, avtobus, poezd yamasa samoletqa otırıp, jolğa şıqqanda\n✅ Úş tákbirden soń — duwanıń özi\n✅ Duwada şańarağıńızdı Allahğa amanat etesiz: «Sen şańaraqtağı xalifaseń»\n✅ Jolda — qáwipsizlik qağıydalarına ámel etiń: duwa abaylılıqtı biykarlamaydı 🤍\n\nDuwanıń tolıq teksti 👇",
+     "caption": "🆘 Қыйыншылыққа — дуўа\n\nМашқала: узақ жолға шығып атырсыз — басқа қалаға, жумыс ушын шет елге ямаса қысқы қәўипли жолға. Шаңарақ артта қалады, кеўил тәшўиште.\n\nИбн Умар (разыяллаҳу анҳума) айтады: Пайғамбарымыз ﷺ сапарға шығыў ушын түйесине мингенде үш рет «Аллаҳу акбар» деп, соң сапар дуўасын оқыйтуғын еди. Қайтқанда да усы дуўаны оқып, оған «Айибуна, таъибуна, абидуна, ли Раббина ҳамидун» (қайтыўшымыз, тәўбе етиўшимиз, ибадат етиўшимиз, Рәббимизге ҳамд айтыўшымыз) сөзлерин қосатуғын еди.\n📚 Муслим, 1342\n\nҚашан ҳәм қалай:\n✅ Машина, автобус, поезд ямаса самолетқа отырып, жолға шыққанда\n✅ Үш тәкбирден соң — дуўаның өзи\n✅ Дуўада шаңарағыңызды Аллаҳға аманат етесиз: «Сен шаңарақтағы халифасең»\n✅ Жолда — қәўипсизлик қағыйдаларына әмел етиң: дуўа абайлылықты бийкарламайды 🤍\n\nДуўаның толық тексти 👇",
      "more": [
-      "🤲 Sapar duwası\n\nاللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ. اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى. اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ. اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمَنْظَرِ، وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ\n\nAllahu akbar, Allahu akbar, Allahu akbar. Subhanallazi saxxara lana haza wa ma kunna lahu muqrinin, wa inna ila Rabbina lamunqalibun. Allahumma inna nasʼaluka fi safarina hazal-birra wat-taqwa, wa minal-ʼamali ma tarza. Allahumma hawwin ʼalayna safarana haza watwi ʼanna buʼdah. Allahumma Antas-sahibu fis-safar, wal-xalifatu fil-ahl. Allahumma inni aʼuzu bika min waʼsaʼis-safar, wa kaʼabatil-manzar, wa suʼil-munqalabi fil-mali wal-ahl\n\n«Allah ullı (úş ret). Bunı bizge boysındırıp qoyğan Zat pák, áytpese biz oğan qúdiretli emes edik. Haqıyqatında, biz Rábbimizge qaytıwşımız. Allahım, usı saparımızda Sennen jaqsılıq hám taqwa hámde Sen razı bolatuğın ámeldi soraymız. Allahım, usı saparımızdı bizge jeńil et, onıń alıslığın qısqart. Allahım, saparda joldas ta, şańaraqta (bizdiń ornımızğa) qorğawşı da Senseń. Allahım, sapardıń maşaqatınan, qayğılı körinisten, malğa hám şańaraqqa jaman halda qaytıwdan Sağan panalayman»\n📚 Muslim, 1342"
+      "🤲 Сапар дуўасы\n\nاللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ. اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى. اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ. اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمَنْظَرِ، وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ\n\nАллаҳу акбар, Аллаҳу акбар, Аллаҳу акбар. Субҳаналлази саххара лана ҳаза ўа ма кунна лаҳу муқринин, ўа инна ила Раббина ламунқалибун. Аллаҳумма инна насъалука фи сафарина ҳазал-бирра ўат-тақўа, ўа минал-амали ма тарза. Аллаҳумма ҳаўўин алайна сафарана ҳаза ўатўи анна буъдаҳ. Аллаҳумма Антас-саҳибу фис-сафар, ўал-халифату фил-аҳл. Аллаҳумма инни аъузу бика мин ўаъсаъис-сафар, ўа каъабатил-манзар, ўа суъил-мунқалаби фил-мали ўал-аҳл\n\n«Аллаҳ уллы (үш рет). Буны бизге бойсындырып қойған Зат пәк, әйтпесе биз оған қүдиретли емес едик. Ҳақыйқатында, биз Рәббимизге қайтыўшымыз. Аллаҳым, усы сапарымызда Сеннен жақсылық ҳәм тақўа ҳәмде Сен разы болатуғын әмелди сораймыз. Аллаҳым, усы сапарымызды бизге жеңил ет, оның алыслығын қысқарт. Аллаҳым, сапарда жолдас та, шаңарақта (биздиң орнымызға) қорғаўшы да Сенсең. Аллаҳым, сапардың машақатынан, қайғылы көринистен, малға ҳәм шаңараққа жаман ҳалда қайтыўдан Саған паналайман»\n📚 Муслим, 1342"
      ]
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w5d2_road",
-     "caption": "🛣 Joldağı zikir hám tez qaytıw\n\nJabir (razıyallahu anhu) aytadı: «Biz (saparda) biyiklikke köterilsek — „Allahu akbar“, tömenge tússek — „Subhanallah“ deytuğın edik».\n📚 Buxariy, 2993\n\nPayğambarımız ﷺ aytqan: «Sapar — azaptıń bir bölegi: ol sizlerden birińizdi tamağınan, işimliginen hám uyqısınan tosadı. Kim sapardağı isin pitirse, şańarağına tezirek qaytsın».\n📚 Buxariy, 1804; Muslim, 1927\n\nAlısta islep júrgen bolsańız:\n✅ Jolda waqıttı zikir menen ötkeriń\n✅ Şańarağıńız benen baylanıstı úzbeń\n✅ Maqsetińizge jetkennen keyin qaytıwdı sozbań — şańarağıńızğa tek pulıńız emes, siz kereksiz 🤍"
+     "caption": "🛣 Жолдағы зикир ҳәм тез қайтыў\n\nЖабир (разыяллаҳу анҳу) айтады: «Биз (сапарда) бийикликке көтерилсек — „Аллаҳу акбар“, төменге түссек — „Субҳаналлаҳ“ дейтуғын едик».\n📚 Бухарий, 2993\n\nПайғамбарымыз ﷺ айтқан: «Сапар — азаптың бир бөлеги: ол сизлерден бириңизди тамағынан, ишимлигинен ҳәм уйқысынан тосады. Ким сапардағы исин питирсе, шаңарағына тезирек қайтсын».\n📚 Бухарий, 1804; Муслим, 1927\n\nАлыста ислеп жүрген болсаңыз:\n✅ Жолда ўақытты зикир менен өткериң\n✅ Шаңарағыңыз бенен байланысты үзбең\n✅ Мақсетиңизге жеткеннен кейин қайтыўды созбаң — шаңарағыңызға тек пулыңыз емес, сиз керексиз 🤍"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w5d2_night",
-     "title": "JATIWDAN ALDIN",
+     "title": "ЖАТЫЎДАН АЛДЫН",
      "ar": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
-     "tr": "Bismika Rabbi wazaʼtu janbi wa bika arfaʼuh, in amsakta nafsi farhamha, wa in arsaltaha fahfazha bima tahfazu bihi ʼibadakas-salihin",
-     "text": "Rábbim, Seniń atıń menen jatıp, járdemiń menen turaman. Janımdı alsań — rahim et, qaytarsań — salih bendelerińdi saqlağanday saqla",
-     "src": "Buxariy, 6320",
-     "caption": "🌙 Tösekke jatqanda\n\nPayğambarımız ﷺ aytqan: «Sizlerden birińiz tösegine jatpaqşı bolsa, onı izarınıń şeti menen qaqıp alsın — sebebi oğan ne túskenin bilmeydi. Soń usı duwanı aytsın».\n📚 Buxariy, 6320; Muslim, 2714\n\nÚyde bolsańız da, jolda bolsańız da, janımızdı Allahğa tapsırıp jatamız. Qayırlı tún 🤍"
+     "tr": "Бисмика Рабби ўазаъту жанби ўа бика арфаъуҳ, ин амсакта нафси фарҳамҳа, ўа ин арсалтаҳа фаҳфазҳа бима таҳфазу биҳи ибадакас-салиҳин",
+     "text": "Рәббим, Сениң атың менен жатып, жәрдемиң менен тураман. Жанымды алсаң — раҳим ет, қайтарсаң — салиҳ бенделериңди сақлағандай сақла",
+     "src": "Бухарий, 6320",
+     "caption": "🌙 Төсекке жатқанда\n\nПайғамбарымыз ﷺ айтқан: «Сизлерден бириңиз төсегине жатпақшы болса, оны изарының шети менен қақып алсын — себеби оған не түскенин билмейди. Соң усы дуўаны айтсын».\n📚 Бухарий, 6320; Муслим, 2714\n\nҮйде болсаңыз да, жолда болсаңыз да, жанымызды Аллаҳға тапсырып жатамыз. Қайырлы түн 🤍"
     }
    ]
   },
   {
    "date": "2027-01-10",
-   "weekday": "ekşembi",
-   "theme": "Jalbarınıwdıń kúşi",
+   "weekday": "екшемби",
+   "theme": "Жалбарыныўдың күши",
    "posts": [
     {
      "slot": "06:30",
      "type": "card",
      "id": "w5d3_morning",
-     "title": "HIDAYAT HÁM DURISLIQ",
+     "title": "ҲЫДАЯТ ҲӘМ ДУРЫСЛЫҚ",
      "ar": "اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي",
-     "tr": "Allahummahdini wa saddidni",
-     "text": "Allahım, mağan hidayat ber hám meni (sözimde hám isimde) durıs qıl",
-     "src": "Muslim, 2725",
-     "caption": "☀️ Qayırlı tań!\n\nPayğambarımız ﷺ Áliyge (razıyallahu anhu) ayttı: «„Allahummahdini wa saddidni“ de. Hidayattı sorağanda joldı durıs tabıwdı, durıslıqtı sorağanda oqtıń nışanağa dál tiyiwin köz aldıńa keltir».\n📚 Muslim, 2725\n\nQısqa duwa, biraq búgingi hár bir şeşimińiz uşın jetkilikli 🤍"
+     "tr": "Аллаҳуммаҳдини ўа саддидни",
+     "text": "Аллаҳым, маған ҳидаят бер ҳәм мени (сөзимде ҳәм исимде) дурыс қыл",
+     "src": "Муслим, 2725",
+     "caption": "☀️ Қайырлы таң!\n\nПайғамбарымыз ﷺ Әлийге (разыяллаҳу анҳу) айтты: «„Аллаҳуммаҳдини ўа саддидни“ де. Ҳидаятты сорағанда жолды дурыс табыўды, дурыслықты сорағанда оқтың нышанаға дәл тийиўин көз алдыңа келтир».\n📚 Муслим, 2725\n\nҚысқа дуўа, бирақ бүгинги ҳәр бир шешимиңиз ушын жеткиликли 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w5d3_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Yamasa sizlerden aldın ötkenlerdiń halı sıyaqlı hal sizlerge kelmey turıp jánnetke kiriwdi oyladıńızlar ma? Olarğa sonday jarlılıq hám ziyan jetti, olar qattı silkindi. Hátte payğambar hám onıń menen birge iyman keltirgenler: „Allahtıń járdemi qaşan?“ dedi. Bilińler, Allahtıń járdemi jaqın».\n📚 «Al-Baqara» súresi, 2:214\n\nJárdem keşikkendey sezilgen waqıt — köbinese ol eń jaqınlağan waqıt 🤍"
+     "caption": "📖 Күнниң аяты\n\n«Ямаса сизлерден алдын өткенлердиң ҳалы сыяқлы ҳал сизлерге келмей турып жәннетке кириўди ойладыңызлар ма? Оларға сондай жарлылық ҳәм зиян жетти, олар қатты силкинди. Ҳәтте пайғамбар ҳәм оның менен бирге ийман келтиргенлер: „Аллаҳтың жәрдеми қашан?“ деди. Билиңлер, Аллаҳтың жәрдеми жақын».\n📚 «Ал-Бақара» сүреси, 2:214\n\nЖәрдем кешиккендей сезилген ўақыт — көбинесе ол ең жақынлаған ўақыт 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w5d3_qadar",
-     "caption": "🛡 Duwa — qalqan\n\nPayğambarımız ﷺ aytqan: «Taqdirdi tek duwa qaytaradı, ömirdi tek jaqsılıq uzartadı».\n📚 Termiziy, 2139\n\nĞalımlar aytadı: duwa da Allahtıń taqdirinen. Allah bendesine bir báleden saqlanıwdı jazğan bolsa, onıń sebebin — duwanı da jazıp qoyğan.\n\nSonıń uşın «Taqdirde ne bolsa, sol boladı» dep duwanı taslamań. Duwa — taqdirge qarsı şığıw emes, Allah körsetken jol menen júriw 🤍"
+     "caption": "🛡 Дуўа — қалқан\n\nПайғамбарымыз ﷺ айтқан: «Тақдирди тек дуўа қайтарады, өмирди тек жақсылық узартады».\n📚 Термизий, 2139\n\nҒалымлар айтады: дуўа да Аллаҳтың тақдиринен. Аллаҳ бендесине бир бәледен сақланыўды жазған болса, оның себебин — дуўаны да жазып қойған.\n\nСоның ушын «Тақдирде не болса, сол болады» деп дуўаны тасламаң. Дуўа — тақдирге қарсы шығыў емес, Аллаҳ көрсеткен жол менен жүриў 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w5d3_evening",
-     "caption": "🌆 Sorawdı jaqsı köretuğın Zat\n\nPayğambarımız ﷺ aytqan: «Kim Allahtan soramasa, Allah oğan ğázeplenedi».\n📚 Termiziy, 3373\n\nAdamlardan bir nárse sorasańız, olar renjiydi. Al Allah Onnan soramağanıńızğa narazı boladı.\n\nÚlken mútájlik te, kişi mútájlik te — áwele Onnan sorań 🤍"
+     "caption": "🌆 Сораўды жақсы көретуғын Зат\n\nПайғамбарымыз ﷺ айтқан: «Ким Аллаҳтан сорамаса, Аллаҳ оған ғәзепленеди».\n📚 Термизий, 3373\n\nАдамлардан бир нәрсе сорасаңыз, олар ренжийди. Ал Аллаҳ Оннан сорамағаныңызға наразы болады.\n\nҮлкен мүтәжлик те, киши мүтәжлик те — әўеле Оннан сораң 🤍"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w5d3_power",
-     "caption": "💫 Duwanıń kúşi\n\nBadr kúnindegi jalbarınıw\n\nUmar ibn al-Xattab (razıyallahu anhu) ráwiyat etedi: Badr kúni Payğambarımız ﷺ muşriklerge qaradı — olar mıń adam edi, al sahabalar úş júzden sál köbirek. Ol ﷺ qıblağa júz burıp, qolların sozdı hám Rábbine jalbarına basladı: «Allahım, mağan bergen wádeńdi orınla! Allahım, wáde etkenińdi ber! Allahım, eger musılmanlardıń usı toparı halak bolsa, jer júzinde Sağan ibadat etilmey qaladı».\n\nOl ﷺ sonşelli uzaq jalbarındı, hátte ridası iyninen túsip ketti. Ábiw Bákir (razıyallahu anhu) kelip, ridanı iynine qoydı hám artınan quşaqlap: «Ey Allahtıń Payğambarı, Rábbińizge etken jalbarınıwıńız jetkilikli. Ol sizge wádesin álbette orınlaydı», dedi.\n\nSonda Allah ayat túsirdi: «Eske alıń, Rábbińizden járdem sorağan edińiz, Ol bolsa sizlerge: „Men sizlerge izbe-iz keletuğın mıń perişte menen járdem beriwşimen“ dep juwap berdi».\n📚 Muslim, 1763; «Al-Anfal» súresi, 8:9\n\nAzşılıq köpşilikti jeńdi. Sebebi — qural emes, Allahğa etilgen jalbarınıw edi.\n\nSizdiń «Badrıńız» qaysı? Onı Allahğa aytıń 🤍"
+     "caption": "💫 Дуўаның күши\n\nБадр күниндеги жалбарыныў\n\nУмар ибн ал-Хаттаб (разыяллаҳу анҳу) рәўият етеди: Бадр күни Пайғамбарымыз ﷺ мушриклерге қарады — олар мың адам еди, ал саҳабалар үш жүзден сәл көбирек. Ол ﷺ қыблаға жүз бурып, қолларын созды ҳәм Рәббине жалбарына баслады: «Аллаҳым, маған берген ўәдеңди орынла! Аллаҳым, ўәде еткениңди бер! Аллаҳым, егер мусылманлардың усы топары ҳалак болса, жер жүзинде Саған ибадат етилмей қалады».\n\nОл ﷺ соншелли узақ жалбарынды, ҳәтте ридасы ийнинен түсип кетти. Әбиў Бәкир (разыяллаҳу анҳу) келип, риданы ийнине қойды ҳәм артынан қушақлап: «Ей Аллаҳтың Пайғамбары, Рәббиңизге еткен жалбарыныўыңыз жеткиликли. Ол сизге ўәдесин әлбетте орынлайды», деди.\n\nСонда Аллаҳ аят түсирди: «Еске алың, Рәббиңизден жәрдем сораған едиңиз, Ол болса сизлерге: „Мен сизлерге избе-из келетуғын мың периште менен жәрдем бериўшимен“ деп жуўап берди».\n📚 Муслим, 1763; «Ал-Анфал» сүреси, 8:9\n\nАзшылық көпшиликти жеңди. Себеби — қурал емес, Аллаҳға етилген жалбарыныў еди.\n\nСиздиң «Бадрыңыз» қайсы? Оны Аллаҳға айтың 🤍"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w5d3_night",
-     "title": "QÁTELERIMIZDI KEŞIR",
+     "title": "ҚӘТЕЛЕРИМИЗДИ КЕШИР",
      "ar": "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
-     "tr": "Rabbanağfir lana zunubana wa israfana fi amrina wa sabbit aqdamana wansurna ʼalal-qawmil-kafirin",
-     "text": "Rábbimiz, gúnalarımızdı hám isimizdegi şekten şığıwımızdı keşir, qádemimizdi bekkem et, kápirlerge qarsı bizge járdem ber",
-     "src": "«Ali ʼImran» súresi, 3:147",
-     "caption": "🌙 Bekkemlik — áwele táwbeden\n\nQuran bul duwanı payğambarlar menen birge sawaş qılğan, qıyınşılıqta álsiremegen möminlerdiń sözi retinde keltiredi. Olar jeńisti sorawdan aldın gúnaları uşın keşirim soradı. Al Allah olarğa dúnya sawabın da, aqırettiń gözzal sawabın da berdi.\n📚 «Ali ʼImran» súresi, 3:146–148\n\nQayırlı tún 🤍"
+     "tr": "Раббанағфир лана зунубана ўа исрафана фи амрина ўа саббит ақдамана ўансурна алал-қаўмил-кафирин",
+     "text": "Рәббимиз, гүналарымызды ҳәм исимиздеги шектен шығыўымызды кешир, қәдемимизди беккем ет, кәпирлерге қарсы бизге жәрдем бер",
+     "src": "«Али Имран» сүреси, 3:147",
+     "caption": "🌙 Беккемлик — әўеле тәўбеден\n\nҚуран бул дуўаны пайғамбарлар менен бирге саўаш қылған, қыйыншылықта әлсиремеген мөминлердиң сөзи ретинде келтиреди. Олар жеңисти сораўдан алдын гүналары ушын кеширим сорады. Ал Аллаҳ оларға дүнья саўабын да, ақыреттиң гөззал саўабын да берди.\n📚 «Али Имран» сүреси, 3:146–148\n\nҚайырлы түн 🤍"
     }
    ]
   },
   {
    "date": "2027-01-11",
-   "weekday": "dúyşembi",
-   "theme": "Ğázepti jeńiw",
+   "weekday": "дүйшемби",
+   "theme": "Ғәзепти жеңиў",
    "posts": [
     {
      "slot": "06:30",
      "type": "card",
      "id": "w5d4_morning",
-     "title": "EKI JEŃIL SÖZ",
+     "title": "ЕКИ ЖЕҢИЛ СӨЗ",
      "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
-     "tr": "Subhanallahi wa bihamdihi, subhanallahil-ʼAzim",
-     "text": "Allahtı hamd penen pákleymen. Ullı Allahtı pákleymen",
-     "src": "Buxariy, 6406",
-     "caption": "☀️ Qayırlı tań!\n\nPayğambarımız ﷺ aytqan: «Eki söz bar — tilge jeńil, tárezide awır, Rahmanğa súykimli: „Subhanallahi wa bihamdihi, subhanallahil-ʼAzim“».\n📚 Buxariy, 6406; Muslim, 2694\n\nJolda, gezekte, jumıs arasında — bir sekund jetkilikli 🤍"
+     "tr": "Субҳаналлаҳи ўа биҳамдиҳи, субҳаналлаҳил-Азим",
+     "text": "Аллаҳты ҳамд пенен пәклеймен. Уллы Аллаҳты пәклеймен",
+     "src": "Бухарий, 6406",
+     "caption": "☀️ Қайырлы таң!\n\nПайғамбарымыз ﷺ айтқан: «Еки сөз бар — тилге жеңил, тәрезиде аўыр, Раҳманға сүйкимли: „Субҳаналлаҳи ўа биҳамдиҳи, субҳаналлаҳил-Азим“».\n📚 Бухарий, 6406; Муслим, 2694\n\nЖолда, гезекте, жумыс арасында — бир секунд жеткиликли 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w5d4_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«…Olar keńşilikte de, tarlıqta da (Allah jolında) sarp etedi, ğázeplerin jutadı hám adamlardı keşiredi. Al Allah jaqsılıq etiwşilerdi jaqsı köredi».\n📚 «Ali ʼImran» súresi, 3:134\n\nĞázeplenbew hámme waqıt ta qolımızda emes. Biraq onı jutıw — qolımızda.\n\nBúgin bir ğázepti jutıń hám bir adamdı keşiriń 🤍"
+     "caption": "📖 Күнниң аяты\n\n«…Олар кеңшиликте де, тарлықта да (Аллаҳ жолында) сарп етеди, ғәзеплерин жутады ҳәм адамларды кеширеди. Ал Аллаҳ жақсылық етиўшилерди жақсы көреди».\n📚 «Али Имран» сүреси, 3:134\n\nҒәзепленбеў ҳәмме ўақыт та қолымызда емес. Бирақ оны жутыў — қолымызда.\n\nБүгин бир ғәзепти жутың ҳәм бир адамды кешириң 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w5d4_strong",
-     "caption": "💪 Haqıyqıy kúşli kim?\n\nPayğambarımız ﷺ aytqan: «Kúşli adam — gúreste (qarsılasın) jığatuğın adam emes. Kúşli adam — ğázep waqtında özin tuta alatuğın adam».\n📚 Buxariy, 6114; Muslim, 2609\n\nDawısın kötergen, esikti tarsıldatıp japqan, telefonda baqırğan adam kúşli emes — ol ğázeptiń tutqını.\n\nÚnsiz turıp, keyin tınış söylegen adam — jeńimpaz 🤍"
+     "caption": "💪 Ҳақыйқый күшли ким?\n\nПайғамбарымыз ﷺ айтқан: «Күшли адам — гүресте (қарсыласын) жығатуғын адам емес. Күшли адам — ғәзеп ўақтында өзин тута алатуғын адам».\n📚 Бухарий, 6114; Муслим, 2609\n\nДаўысын көтерген, есикти тарсылдатып жапқан, телефонда бақырған адам күшли емес — ол ғәзептиң тутқыны.\n\nҮнсиз турып, кейин тыныш сөйлеген адам — жеңимпаз 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w5d4_problem",
-     "caption": "🆘 Qıyınşılıqqa — duwa\n\nMaşqala: tez aşıwlanasız. Bir awız sözden qanıńız qaynaydı, keyin aytqan sözlerińizge ökinesiz — şańaraqta, jumısta, jolda.\n\nSulayman ibn Surad (razıyallahu anhu) aytadı: Payğambarımızdıń ﷺ qasında eki adam urısıp qaldı. Olardıń biriniń júzi qızarıp, tamırları isip ketti. Ol ﷺ ayttı: «Men bir sözdi bilemen — eger ol sonı aytsa, bul halı basıladı: „Aʼuzu billahi minaş-şaytanir-rajim“».\n📚 Buxariy, 3282; Muslim, 2610\n\nPayğambarımız ﷺ jáne ayttı: «Sizlerden birińiz tik turğan halda ğázeplense, otırsın. Eger ğázebi ketse — jaqsı, áytpese qaptalına jatsın».\n📚 Ábiw Dawıt, 4782\n\nQaşan hám qalay:\n✅ Aşıw kelgen zamatta — dawıs şığarıp yamasa işińizden panalanıń\n✅ Tik turğan bolsańız — otırıń, otırğan bolsańız — qaptalıńızğa jatıń\n✅ Ğázep basılğanşa juwap bermeń, xabar jazbań 🤍\n\nDuwanıń tolıq teksti 👇",
+     "caption": "🆘 Қыйыншылыққа — дуўа\n\nМашқала: тез ашыўланасыз. Бир аўыз сөзден қаныңыз қайнайды, кейин айтқан сөзлериңизге өкинесиз — шаңарақта, жумыста, жолда.\n\nСулайман ибн Сурад (разыяллаҳу анҳу) айтады: Пайғамбарымыздың ﷺ қасында еки адам урысып қалды. Олардың бириниң жүзи қызарып, тамырлары исип кетти. Ол ﷺ айтты: «Мен бир сөзди билемен — егер ол соны айтса, бул ҳалы басылады: „Аъузу биллаҳи минаш-шайтанир-ражим“».\n📚 Бухарий, 3282; Муслим, 2610\n\nПайғамбарымыз ﷺ және айтты: «Сизлерден бириңиз тик турған ҳалда ғәзепленсе, отырсын. Егер ғәзеби кетсе — жақсы, әйтпесе қапталына жатсын».\n📚 Әбиў Даўыт, 4782\n\nҚашан ҳәм қалай:\n✅ Ашыў келген заматта — даўыс шығарып ямаса ишиңизден паналаның\n✅ Тик турған болсаңыз — отырың, отырған болсаңыз — қапталыңызға жатың\n✅ Ғәзеп басылғанша жуўап бермең, хабар жазбаң 🤍\n\nДуўаның толық тексти 👇",
      "more": [
-      "🤲 Ğázep kelgende\n\nأَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\n\nAʼuzu billahi minaş-şaytanir-rajim\n\n«Quwılğan şaytannan Allahğa panalayman»\n📚 Buxariy, 3282; Muslim, 2610"
+      "🤲 Ғәзеп келгенде\n\nأَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\n\nАъузу биллаҳи минаш-шайтанир-ражим\n\n«Қуўылған шайтаннан Аллаҳға паналайман»\n📚 Бухарий, 3282; Муслим, 2610"
      ]
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w5d4_advice",
-     "caption": "🗝 «Ğázeplenbe»\n\nÁbiw Hurayra (razıyallahu anhu) aytadı: Bir adam Payğambarımızğa ﷺ: «Mağan násiyat etiń», dedi. Ol ﷺ: «Ğázeplenbe», dedi. Adam bir neşe ret qaytalap soradı, Payğambarımız ﷺ hár ret: «Ğázeplenbe», dedi.\n📚 Buxariy, 6116\n\nBul adam uzın násiyat kútken edi. Biraq bir söz köp gúnalardıń esigin jabadı: ajırasıwlar, buzılğan tuwısqanlıq, aytılıp qoyğan sözler, qol köteriw…\n\nBúgin birewge aşıwıńız kelse, usı bir sözdi eske alıń 🤍"
+     "caption": "🗝 «Ғәзепленбе»\n\nӘбиў Ҳурайра (разыяллаҳу анҳу) айтады: Бир адам Пайғамбарымызға ﷺ: «Маған нәсият етиң», деди. Ол ﷺ: «Ғәзепленбе», деди. Адам бир неше рет қайталап сорады, Пайғамбарымыз ﷺ ҳәр рет: «Ғәзепленбе», деди.\n📚 Бухарий, 6116\n\nБул адам узын нәсият күткен еди. Бирақ бир сөз көп гүналардың есигин жабады: ажырасыўлар, бузылған туўысқанлық, айтылып қойған сөзлер, қол көтериў…\n\nБүгин биреўге ашыўыңыз келсе, усы бир сөзди еске алың 🤍"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w5d4_night",
-     "title": "MUSA (A.S.) ISTIĞFARI",
+     "title": "МУСА (А.С.) ЫСТЫҒФАРЫ",
      "ar": "رَبِّ اغْفِرْ لِي وَلِأَخِي وَأَدْخِلْنَا فِي رَحْمَتِكَ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ",
-     "tr": "Rabbiğfir li wa li-axi wa adxilna fi rahmatik, wa Anta arhamur-rahimin",
-     "text": "Rábbim, meni hám ağamdı keşir hám bizdi rahmetińe kirgiz. Sen rahim etiwşilerdiń eń rahimlisiseń",
-     "src": "«Al-Aʼraf» súresi, 7:151",
-     "caption": "🌙 Ğázepten keyingi duwa\n\nMusa (oğan sálem bolsın) qáwiminiń buzawğa tabınğanın körip, qattı ğázeplendi hám ağası Harunnıń basınan uslap tarttı. Haqıyqattı bilgennen keyin ğázebi basıldı hám dárhal usı duwanı etti.\n📚 «Al-Aʼraf» súresi, 7:150–151\n\nBirewge qattı söylegen bolsańız, uyıqlawdan aldın istiğfar aytıń hám erteń keşirim sorań. Qayırlı tún 🤍"
+     "tr": "Раббиғфир ли ўа ли-ахи ўа адхилна фи раҳматик, ўа Анта арҳамур-раҳимин",
+     "text": "Рәббим, мени ҳәм ағамды кешир ҳәм бизди раҳметиңе киргиз. Сен раҳим етиўшилердиң ең раҳимлисисең",
+     "src": "«Ал-Аъраф» сүреси, 7:151",
+     "caption": "🌙 Ғәзептен кейинги дуўа\n\nМуса (оған сәлем болсын) қәўиминиң бузаўға табынғанын көрип, қатты ғәзепленди ҳәм ағасы Ҳарунның басынан услап тартты. Ҳақыйқатты билгеннен кейин ғәзеби басылды ҳәм дәрҳал усы дуўаны етти.\n📚 «Ал-Аъраф» сүреси, 7:150–151\n\nБиреўге қатты сөйлеген болсаңыз, уйықлаўдан алдын истиғфар айтың ҳәм ертең кеширим сораң. Қайырлы түн 🤍"
     }
    ]
   },
   {
    "date": "2027-01-12",
-   "weekday": "siyşembi",
-   "theme": "Jaqınlarıńız uşın duwa",
+   "weekday": "сийшемби",
+   "theme": "Жақынларыңыз ушын дуўа",
    "posts": [
     {
      "slot": "06:30",
      "type": "card",
      "id": "w5d5_morning",
-     "title": "RAHMET HÁM DURIS JOL",
+     "title": "РАҲМЕТ ҲӘМ ДУРЫС ЖОЛ",
      "ar": "رَبَّنَا آتِنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
-     "tr": "Rabbana atina min ladunka rahmatan wa hayyiʼ lana min amrina raşada",
-     "text": "Rábbimiz, bizge Öz huzırıńnan rahmet ber hám isimizdi durıs jolğa salıp qoy",
-     "src": "«Al-Kahf» súresi, 18:10",
-     "caption": "☀️ Qayırlı tań!\n\nÚńgir iyeleri — dinin saqlap qalıw uşın qaladan şığıp ketken jigitler — úńgirge kirgende usı duwanı etti. Allah olardı saqladı hám qıssasın Quranda máńgi etti.\n\nIsińiz şiyelenisken, keleşek belgisiz bolsa, usı duwa menen kúndi baslań 🤍"
+     "tr": "Раббана атина мин ладунка раҳматан ўа ҳаййиъ лана мин амрина рашада",
+     "text": "Рәббимиз, бизге Өз ҳузырыңнан раҳмет бер ҳәм исимизди дурыс жолға салып қой",
+     "src": "«Ал-Каҳф» сүреси, 18:10",
+     "caption": "☀️ Қайырлы таң!\n\nҮңгир ийелери — динин сақлап қалыў ушын қаладан шығып кеткен жигитлер — үңгирге киргенде усы дуўаны етти. Аллаҳ оларды сақлады ҳәм қыссасын Қуранда мәңги етти.\n\nИсиңиз шийеленискен, келешек белгисиз болса, усы дуўа менен күнди баслаң 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w5d5_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Biz adamğa ata-anası haqqında ösiyet ettik: anası onı álsizlik ústine álsizlik penen köterip júrdi, emşekten ayırılıwı eki jılda boldı. (Hám ayttıq:) „Mağan hám ata-anańa şúkir et. Qaytıw Mağan“».\n📚 «Luqman» súresi, 31:14\n\nAllah Özine şúkirdi ata-anağa şúkir menen bir ayatta eske aldı.\n\nBúgin olarğa qońıraw etiń yamasa olar uşın duwa etiń 🤍"
+     "caption": "📖 Күнниң аяты\n\n«Биз адамға ата-анасы ҳаққында өсийет еттик: анасы оны әлсизлик үстине әлсизлик пенен көтерип жүрди, емшектен айырылыўы еки жылда болды. (Ҳәм айттық:) „Маған ҳәм ата-анаңа шүкир ет. Қайтыў Маған“».\n📚 «Луқман» сүреси, 31:14\n\nАллаҳ Өзине шүкирди ата-анаға шүкир менен бир аятта еске алды.\n\nБүгин оларға қоңыраў етиң ямаса олар ушын дуўа етиң 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w5d5_deeds",
-     "caption": "📿 Úzilmeytuğın ámel\n\nPayğambarımız ﷺ aytqan: «Adam qaytıs bolsa, onıń ámeli úzilip qaladı, tek úş nárseden basqa: dawamlı sadaqa, paydalanılatuğın bilim yamasa oğan duwa etetuğın salih perzent».\n📚 Muslim, 1631\n\nAta-anańız tiri bolsa — olardıń duwasın alıń. Qaytıs bolğan bolsa — olardıń úzilmeytuğın ámeli bolıń.\n\nHár namazdan keyin olardı bir eske alıń 🤲"
+     "caption": "📿 Үзилмейтуғын әмел\n\nПайғамбарымыз ﷺ айтқан: «Адам қайтыс болса, оның әмели үзилип қалады, тек үш нәрседен басқа: даўамлы садақа, пайдаланылатуғын билим ямаса оған дуўа ететуғын салиҳ перзент».\n📚 Муслим, 1631\n\nАта-анаңыз тири болса — олардың дуўасын алың. Қайтыс болған болса — олардың үзилмейтуғын әмели болың.\n\nҲәр намаздан кейин оларды бир еске алың 🤲"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w5d5_evening",
-     "caption": "🌆 Jaqınlarıńızdıń atın atap duwa etiń\n\nAnastıń (razıyallahu anhu) anası: «Ey Allahtıń Rasulı, xızmetkerińiz Anas uşın Allahğa duwa etiń», dedi. Ol ﷺ: «Allahım, onıń malın hám perzentin köbeyt hám oğan bergenińe bereket ber», dedi.\n📚 Buxariy, 6334; Muslim, 2480\n\nAna perzenti uşın duwa soradı, al Payğambarımız ﷺ onıń atın atap duwa etti. Anas uzaq ömir súrdi, perzentleri hám aqlıqları köbeydi.\n\nBúgin duwańızda perzentlerińizdi, ata-anańızdı, ömirlik joldasıńızdı birme-bir, atın atap aytıń 🤍"
+     "caption": "🌆 Жақынларыңыздың атын атап дуўа етиң\n\nАнастың (разыяллаҳу анҳу) анасы: «Ей Аллаҳтың Расулы, хызметкериңиз Анас ушын Аллаҳға дуўа етиң», деди. Ол ﷺ: «Аллаҳым, оның малын ҳәм перзентин көбейт ҳәм оған бергениңе берекет бер», деди.\n📚 Бухарий, 6334; Муслим, 2480\n\nАна перзенти ушын дуўа сорады, ал Пайғамбарымыз ﷺ оның атын атап дуўа етти. Анас узақ өмир сүрди, перзентлери ҳәм ақлықлары көбейди.\n\nБүгин дуўаңызда перзентлериңизди, ата-анаңызды, өмирлик жолдасыңызды бирме-бир, атын атап айтың 🤍"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w5d5_story",
-     "caption": "🚪 Aşılğan esik\n\nÁbiw Hurayra (razıyallahu anhu) anasın Islamğa şaqıratuğın edi, biraq ol bas tartatuğın edi. Bir kúni anası Payğambarımız ﷺ haqqında jağımsız söz ayttı. Ábiw Hurayra jılap onıń ﷺ qasına keldi hám anasınıń hidayatı uşın duwa etiwin soradı.\n\nPayğambarımız ﷺ: «Allahım, Ábiw Hurayranıń anasın hidayat et», dedi.\n\nÁbiw Hurayra quwanıp úyine juwırdı. Esik jabıq edi. Anası onıń ayaq dawısın esitip: «Ornıńda tur, ey Ábiw Hurayra», dedi. Işten suwdıń şılpıldağanı esitildi. Anası ğusıl etip, kiyinip, oramalın oranıwdı da kútpey esikti aştı hám ayttı: «Aşhadu an la ilaha illallah, wa aşhadu anna Muhammadan ʼabduhu wa rasuluh».\n\nÁbiw Hurayra quwanıştan jılap artqa qayttı. Payğambarımız ﷺ Allahğa hamd ayttı.\n📚 Muslim, 2491\n\nJaqınıńız sizdi tıńlamay atır ma? Onı Allahğa aytıwdı dawam ettiriń. Júrekler Onıń qolında 🤍"
+     "caption": "🚪 Ашылған есик\n\nӘбиў Ҳурайра (разыяллаҳу анҳу) анасын Исламға шақыратуғын еди, бирақ ол бас тартатуғын еди. Бир күни анасы Пайғамбарымыз ﷺ ҳаққында жағымсыз сөз айтты. Әбиў Ҳурайра жылап оның ﷺ қасына келди ҳәм анасының ҳидаяты ушын дуўа етиўин сорады.\n\nПайғамбарымыз ﷺ: «Аллаҳым, Әбиў Ҳурайраның анасын ҳидаят ет», деди.\n\nӘбиў Ҳурайра қуўанып үйине жуўырды. Есик жабық еди. Анасы оның аяқ даўысын еситип: «Орныңда тур, ей Әбиў Ҳурайра», деди. Иштен суўдың шылпылдағаны еситилди. Анасы ғусыл етип, кийинип, орамалын ораныўды да күтпей есикти ашты ҳәм айтты: «Ашҳаду ан ла илаҳа иллаллаҳ, ўа ашҳаду анна Муҳаммадан абдуҳу ўа расулуҳ».\n\nӘбиў Ҳурайра қуўаныштан жылап артқа қайтты. Пайғамбарымыз ﷺ Аллаҳға ҳамд айтты.\n📚 Муслим, 2491\n\nЖақыныңыз сизди тыңламай атыр ма? Оны Аллаҳға айтыўды даўам еттириң. Жүреклер Оның қолында 🤍"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w5d5_night",
-     "title": "ATA-ANA MAĞFIRATI",
+     "title": "АТА-АНА МАҒФЫРАТЫ",
      "ar": "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
-     "tr": "Rabbanağfir li wa li-walidayya wa lil-muʼminina yawma yaqumul-hisab",
-     "text": "Rábbimiz, esap bolatuğın kúni meni, ata-anamdı hám möminlerdi keşir",
-     "src": "«Ibrahim» súresi, 14:41",
-     "caption": "🌙 Ibrahimniń (oğan sálem bolsın) duwası\n\nIbrahim (oğan sálem bolsın) qartayğan şağında Allahğa hamd aytıp, özi hám urpağı uşın duwa etti. Soń ata-anasın hám barlıq möminlerdi de qostı.\n📚 «Ibrahim» súresi, 14:39–41\n\nUyıqlawdan aldın ata-anańızdı duwadan şette qaldırmań. Qayırlı tún 🤍"
+     "tr": "Раббанағфир ли ўа ли-ўалидайя ўа лил-муъминина яўма яқумул-ҳисаб",
+     "text": "Рәббимиз, есап болатуғын күни мени, ата-анамды ҳәм мөминлерди кешир",
+     "src": "«Ибраҳим» сүреси, 14:41",
+     "caption": "🌙 Ибраҳимниң (оған сәлем болсын) дуўасы\n\nИбраҳим (оған сәлем болсын) қартайған шағында Аллаҳға ҳамд айтып, өзи ҳәм урпағы ушын дуўа етти. Соң ата-анасын ҳәм барлық мөминлерди де қосты.\n📚 «Ибраҳим» сүреси, 14:39–41\n\nУйықлаўдан алдын ата-анаңызды дуўадан шетте қалдырмаң. Қайырлы түн 🤍"
     }
    ]
   },
   {
    "date": "2027-01-13",
-   "weekday": "sárşembi",
-   "theme": "Perzent kútip júrgenler",
+   "weekday": "сәршемби",
+   "theme": "Перзент күтип жүргенлер",
    "posts": [
     {
      "slot": "06:30",
      "type": "card",
      "id": "w5d6_morning",
-     "title": "SALIH PERZENT DUWASI",
+     "title": "САЛЫҲ ПЕРЗЕНТ ДУЎАСЫ",
      "ar": "رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ",
-     "tr": "Rabbi hab li minas-salihin",
-     "text": "Rábbim, mağan salihlerden (bolğan perzent) ber",
-     "src": "«As-Saffat» súresi, 37:100",
-     "caption": "☀️ Qayırlı tań!\n\nIbrahim (oğan sálem bolsın) elin taslap, jańa jerge hijrat etkende usı duwanı etti. Allah oğan Ismayildı sıyladı: «Sonda Biz oğan sabırlı bir ul haqqında xoş xabar berdik».\n📚 «As-Saffat» súresi, 37:100–101\n\nOl jay ğana perzent emes — salih perzent soradı 🤍"
+     "tr": "Рабби ҳаб ли минас-салиҳин",
+     "text": "Рәббим, маған салиҳлерден (болған перзент) бер",
+     "src": "«Ас-Саффат» сүреси, 37:100",
+     "caption": "☀️ Қайырлы таң!\n\nИбраҳим (оған сәлем болсын) елин таслап, жаңа жерге ҳижрат еткенде усы дуўаны етти. Аллаҳ оған Исмайилды сыйлады: «Сонда Биз оған сабырлы бир ул ҳаққында хош хабар бердик».\n📚 «Ас-Саффат» сүреси, 37:100–101\n\nОл жай ғана перзент емес — салиҳ перзент сорады 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w5d6_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Aspanlar menen jerdiń múlki Allahtıki. Ol qálegenin jaratadı: qálegenine qızlar, qálegenine ullar sıylaydı yamasa olardı ul hám qız etip juplaydı, qálegenin bolsa perzentsiz etip qoyadı. Haqıyqatında, Ol Biliwşi, Qúdiretli».\n📚 «Aş-Şura» súresi, 42:49–50\n\nPerzent — Allahtıń sıylığı. Onıń keşigiwi heş kimniń ayıbı yamasa jazası emes.\n\nPerzent kútip júrgen şańaraqlardı söz benen emes, duwa menen qollap-quwatlań 🤍"
+     "caption": "📖 Күнниң аяты\n\n«Аспанлар менен жердиң мүлки Аллаҳтыки. Ол қәлегенин жаратады: қәлегенине қызлар, қәлегенине уллар сыйлайды ямаса оларды ул ҳәм қыз етип жуплайды, қәлегенин болса перзентсиз етип қояды. Ҳақыйқатында, Ол Билиўши, Қүдиретли».\n📚 «Аш-Шура» сүреси, 42:49–50\n\nПерзент — Аллаҳтың сыйлығы. Оның кешигиўи ҳеш кимниң айыбы ямаса жазасы емес.\n\nПерзент күтип жүрген шаңарақларды сөз бенен емес, дуўа менен қоллап-қуўатлаң 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w5d6_sara",
-     "caption": "🌸 Úmitsizlikke orın joq\n\nPerişteler Ibrahimniń (oğan sálem bolsın) úyine qonaq bolıp kelip, Sarağa Ishaq, onnan keyin Yaqub haqqında xoş xabar berdi. Ol tań qaldı: «Way, men kempir bolsam, mına kúyewim de ğarrı bolsa, tuwaman ba? Bul, álbette, tańlanarlıq nárse!»\n\nPerişteler ayttı: «Allahtıń buyrığına tańlanasań ba? Ey úy iyeleri, sizlerge Allahtıń rahmeti hám berekeleri bolsın…»\n📚 «Hud» súresi, 11:71–73\n\nAdamlardıń esabında «keş» bolğan nárse Allahtıń buyrığı aldında keş emes.\n\nJıllar ötken bolsa da, duwadan toqtamań 🤍"
+     "caption": "🌸 Үмитсизликке орын жоқ\n\nПериштелер Ибраҳимниң (оған сәлем болсын) үйине қонақ болып келип, Сараға Исҳақ, оннан кейин Яқуб ҳаққында хош хабар берди. Ол таң қалды: «Ўай, мен кемпир болсам, мына күйеўим де ғарры болса, туўаман ба? Бул, әлбетте, таңланарлық нәрсе!»\n\nПериштелер айтты: «Аллаҳтың буйрығына таңланасаң ба? Ей үй ийелери, сизлерге Аллаҳтың раҳмети ҳәм берекелери болсын…»\n📚 «Ҳуд» сүреси, 11:71–73\n\nАдамлардың есабында «кеш» болған нәрсе Аллаҳтың буйрығы алдында кеш емес.\n\nЖыллар өткен болса да, дуўадан тоқтамаң 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w5d6_problem",
-     "caption": "🆘 Qıyınşılıqqa — duwa\n\nMaşqala: jıllar ötip atır, perzent joq. Emleniw, kútiw, sorawlar, adamlardıń gáp-sözi… kewil túsip ketedi.\n\nZakariya (oğan sálem bolsın) qartayıp qalğan, hayalı bolsa perzent körmeytuğın edi. Bir kúni Maryamnıń mehrabında máwsimi bolmağan rızıqtı körip: «Bul sağan qayaqtan?» dep soradı. Maryam: «Bul Allahtıń huzırınan. Allah qálegen adamına esapsız rızıq beredi», dedi. Sol jerde Zakariya Rábbine duwa etti. Ol mehrabta namaz oqıp turğanda perişteler oğan Yahya haqqında xoş xabar berdi.\n📚 «Ali ʼImran» súresi, 3:37–39\n\nQaşan hám qalay:\n✅ Er-hayal birge — namazdan keyin, sájdede, túnniń aqırında\n✅ Istiğfardı köbeytiń\n✅ Emleniwdi de dawam ettiriń — bul táwekelge qarsı emes\n✅ Basqalardıń perzentine haset emes, «Barakallah» deń 🤍\n\nDuwanıń tolıq teksti 👇",
+     "caption": "🆘 Қыйыншылыққа — дуўа\n\nМашқала: жыллар өтип атыр, перзент жоқ. Емлениў, күтиў, сораўлар, адамлардың гәп-сөзи… кеўил түсип кетеди.\n\nЗакария (оған сәлем болсын) қартайып қалған, ҳаялы болса перзент көрмейтуғын еди. Бир күни Марямның меҳрабында мәўсими болмаған рызықты көрип: «Бул саған қаяқтан?» деп сорады. Марям: «Бул Аллаҳтың ҳузырынан. Аллаҳ қәлеген адамына есапсыз рызық береди», деди. Сол жерде Закария Рәббине дуўа етти. Ол меҳрабта намаз оқып турғанда периштелер оған Яҳя ҳаққында хош хабар берди.\n📚 «Али Имран» сүреси, 3:37–39\n\nҚашан ҳәм қалай:\n✅ Ер-ҳаял бирге — намаздан кейин, сәждеде, түнниң ақырында\n✅ Истиғфарды көбейтиң\n✅ Емлениўди де даўам еттириң — бул тәўекелге қарсы емес\n✅ Басқалардың перзентине ҳасет емес, «Баракаллаҳ» дең 🤍\n\nДуўаның толық тексти 👇",
      "more": [
-      "🤲 Perzent sorap etiletuğın duwa\n\nرَبِّ هَبْ لِي مِنْ لَدُنْكَ ذُرِّيَّةً طَيِّبَةً إِنَّكَ سَمِيعُ الدُّعَاءِ\n\nRabbi hab li min ladunka zurriyyatan tayyibah, innaka samiʼud-duʼa\n\n«Rábbim, mağan Öz huzırıńnan pák urpaq ber. Haqıyqatında, Sen duwanı esitiwşiseń»\n📚 «Ali ʼImran» súresi, 3:38"
+      "🤲 Перзент сорап етилетуғын дуўа\n\nرَبِّ هَبْ لِي مِنْ لَدُنْكَ ذُرِّيَّةً طَيِّبَةً إِنَّكَ سَمِيعُ الدُّعَاءِ\n\nРабби ҳаб ли мин ладунка зуррийятан таййибаҳ, иннака самиъуд-дуъа\n\n«Рәббим, маған Өз ҳузырыңнан пәк урпақ бер. Ҳақыйқатында, Сен дуўаны еситиўшисең»\n📚 «Али Имран» сүреси, 3:38"
      ]
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w5d6_istigfor",
-     "caption": "🌧 Istiğfar hám perzent\n\nNuh (oğan sálem bolsın) qáwimine ayttı: «Rábbińizden keşirim sorańlar, haqıyqatında, Ol keşiriwşi. Ol aspannan sizlerge jawındı toqtawsız jawdıradı, mallar hám perzentler menen járdem beredi, sizler uşın bağlar hám dáryalar payda etedi».\n📚 «Nuh» súresi, 71:10–12\n\nIstiğfar — gúnanı juwadı hám rızıq, perzent sıyaqlı nığmetlerdiń sebebi boladı. Nátiyje bolsa tek Allahtıń ruqsatı menen.\n\nBúginnen baslap kúnine júz ret «Astağfirullah» dewdi ádetke aylandırıń 🤍"
+     "caption": "🌧 Истиғфар ҳәм перзент\n\nНуҳ (оған сәлем болсын) қәўимине айтты: «Рәббиңизден кеширим сораңлар, ҳақыйқатында, Ол кешириўши. Ол аспаннан сизлерге жаўынды тоқтаўсыз жаўдырады, маллар ҳәм перзентлер менен жәрдем береди, сизлер ушын бағлар ҳәм дәрьялар пайда етеди».\n📚 «Нуҳ» сүреси, 71:10–12\n\nИстиғфар — гүнаны жуўады ҳәм рызық, перзент сыяқлы нығметлердиң себеби болады. Нәтийже болса тек Аллаҳтың руқсаты менен.\n\nБүгиннен баслап күнине жүз рет «Астағфируллаҳ» деўди әдетке айландырың 🤍"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w5d6_night",
-     "title": "URPAQTIŃ SALIHLIĞI",
+     "title": "УРПАҚТЫҢ САЛЫҲЛЫҒЫ",
      "ar": "وَأَصْلِحْ لِي فِي ذُرِّيَّتِي إِنِّي تُبْتُ إِلَيْكَ وَإِنِّي مِنَ الْمُسْلِمِينَ",
-     "tr": "Wa aslih li fi zurriyyati, inni tubtu ilayka wa inni minal-muslimin",
-     "text": "(Rábbim,) urpağımdı men uşın salih et. Haqıyqatında, men Sağan táwbe ettim hám men musılmanlardanman",
-     "src": "«Al-Ahqaf» súresi, 46:15",
-     "caption": "🌙 Perzenti barlar hám joqlar uşın\n\nQuran bul duwanı qırıq jasqa jetip, Rábbine şúkir etken mömin bendeniń sözi retinde keltiredi.\n\nPerzentińiz bolsa — onıń salih bolıwın sorań. Ele bolmasa — keleşektegi urpağıńız uşın házirden duwa etiń. Qayırlı tún 🤍"
+     "tr": "Ўа аслиҳ ли фи зуррийяти, инни тубту илайка ўа инни минал-муслимин",
+     "text": "(Рәббим,) урпағымды мен ушын салиҳ ет. Ҳақыйқатында, мен Саған тәўбе еттим ҳәм мен мусылманларданман",
+     "src": "«Ал-Аҳқаф» сүреси, 46:15",
+     "caption": "🌙 Перзенти барлар ҳәм жоқлар ушын\n\nҚуран бул дуўаны қырық жасқа жетип, Рәббине шүкир еткен мөмин бендениң сөзи ретинде келтиреди.\n\nПерзентиңиз болса — оның салиҳ болыўын сораң. Еле болмаса — келешектеги урпағыңыз ушын ҳәзирден дуўа етиң. Қайырлы түн 🤍"
     }
    ]
   },
   {
    "date": "2027-01-14",
-   "weekday": "piyşembi",
-   "theme": "Júrek hám waswasa",
+   "weekday": "пийшемби",
+   "theme": "Жүрек ҳәм ўасўаса",
    "posts": [
     {
      "slot": "06:30",
      "type": "card",
      "id": "w5d7_morning",
-     "title": "JÚREKLERDI BURIWŞI",
+     "title": "ЖҮРЕКЛЕРДИ БУРЫЎШЫ",
      "ar": "اللَّهُمَّ مُصَرِّفَ الْقُلُوبِ صَرِّفْ قُلُوبَنَا عَلَى طَاعَتِكَ",
-     "tr": "Allahumma musarrifal-qulub, sarrif qulubana ʼala taʼatik",
-     "text": "Ey júreklerdi burıwşı Allah, júreklerimizdi Özińe boysınıwğa bur",
-     "src": "Muslim, 2654",
-     "caption": "☀️ Qayırlı tań!\n\nPayğambarımız ﷺ usı duwanı etetuğın edi.\n📚 Muslim, 2654\n\nBúgin ıntalı, erteń jalqaw; búgin jumsaq, erteń qattı… Júregimiz tez özgeredi. Onı ibadatta saqlawdı tek Allahtan soraymız 🤍"
+     "tr": "Аллаҳумма мусаррифал-қулуб, сарриф қулубана ала таъатик",
+     "text": "Ей жүреклерди бурыўшы Аллаҳ, жүреклеримизди Өзиңе бойсыныўға бур",
+     "src": "Муслим, 2654",
+     "caption": "☀️ Қайырлы таң!\n\nПайғамбарымыз ﷺ усы дуўаны ететуғын еди.\n📚 Муслим, 2654\n\nБүгин ынталы, ертең жалқаў; бүгин жумсақ, ертең қатты… Жүрегимиз тез өзгереди. Оны ибадатта сақлаўды тек Аллаҳтан сораймыз 🤍"
     },
     {
      "slot": "09:00",
      "type": "text",
      "id": "w5d7_ayah",
-     "caption": "📖 Kúnniń ayatı\n\n«Eger sizdi şaytannan bir waswasa qozğasa, Allahğa panalanıń. Haqıyqatında, Ol Esitiwşi, Biliwşi. Taqwa etkenlerge şaytannan bir waswasa tiyse, (Allahtı) eske aladı hám sol zamatta (haqtı) köre baslaydı».\n📚 «Al-Aʼraf» súresi, 7:200–201\n\nWaswasanıń keliwi — ayıp emes. Oğan ilesip ketiw — qátelik.\n\nEske alıw — şığıw jolı 🤍"
+     "caption": "📖 Күнниң аяты\n\n«Егер сизди шайтаннан бир ўасўаса қозғаса, Аллаҳға паналаның. Ҳақыйқатында, Ол Еситиўши, Билиўши. Тақўа еткенлерге шайтаннан бир ўасўаса тийсе, (Аллаҳты) еске алады ҳәм сол заматта (ҳақты) көре баслайды».\n📚 «Ал-Аъраф» сүреси, 7:200–201\n\nЎасўасаның келиўи — айып емес. Оған илесип кетиў — қәтелик.\n\nЕске алыў — шығыў жолы 🤍"
     },
     {
      "slot": "13:00",
      "type": "text",
      "id": "w5d7_waswas",
-     "caption": "🧠 Jaman oylar qıynasa\n\nPayğambarımız ﷺ aytqan: «Şaytan sizlerden birińizge kelip: „Bunı kim jarattı? Bunı kim jarattı?“ deydi. Hátte: „Rábbińdi kim jarattı?“ deydi. Is soğan jetse, Allahğa panalansın hám (bul oydı) toqtatsın».\n📚 Buxariy, 3276\n\nBir topar sahabalar: «Işimizde sonday nárselerdi tabamız, olardı aytıwdı da awır sanaymız», dedi. Ol ﷺ: «Haqıyqatında sonday sezip atırsızlar ma?» dedi. «Awa», dedi. Ol ﷺ: «Bul — anıq iyman», dedi.\n📚 Muslim, 132\n\nJaman oydan qorqıwıńızdıń özi — júregińizde iyman bar ekeniniń belgisi.\n\nOğan berilmeń, talaspań: Allahğa panalanıń hám basqa iske ötiń 🤍"
+     "caption": "🧠 Жаман ойлар қыйнаса\n\nПайғамбарымыз ﷺ айтқан: «Шайтан сизлерден бириңизге келип: „Буны ким жаратты? Буны ким жаратты?“ дейди. Ҳәтте: „Рәббиңди ким жаратты?“ дейди. Ис соған жетсе, Аллаҳға паналансын ҳәм (бул ойды) тоқтатсын».\n📚 Бухарий, 3276\n\nБир топар саҳабалар: «Ишимизде сондай нәрселерди табамыз, оларды айтыўды да аўыр санаймыз», деди. Ол ﷺ: «Ҳақыйқатында сондай сезип атырсызлар ма?» деди. «Аўа», деди. Ол ﷺ: «Бул — анық ийман», деди.\n📚 Муслим, 132\n\nЖаман ойдан қорқыўыңыздың өзи — жүрегиңизде ийман бар екениниң белгиси.\n\nОған берилмең, таласпаң: Аллаҳға паналаның ҳәм басқа иске өтиң 🤍"
     },
     {
      "slot": "16:30",
      "type": "text",
      "id": "w5d7_evening",
-     "caption": "🌆 Hámmesi júrekten baslanadı\n\nPayğambarımız ﷺ aytqan: «Bilińler, denede bir túyir et bar: ol durıs bolsa, pútkil dene durıs boladı; ol buzılsa, pútkil dene buzıladı. Bilińler, ol — júrek».\n📚 Buxariy, 52; Muslim, 1599\n\nTilimiz, közimiz, qolımız júregimizge ilesedi.\n\nUsı háptede úyrengen duwalardıń birin búgin júregińiz uşın etiń 🤲"
+     "caption": "🌆 Ҳәммеси жүректен басланады\n\nПайғамбарымыз ﷺ айтқан: «Билиңлер, денеде бир түйир ет бар: ол дурыс болса, пүткил дене дурыс болады; ол бузылса, пүткил дене бузылады. Билиңлер, ол — жүрек».\n📚 Бухарий, 52; Муслим, 1599\n\nТилимиз, көзимиз, қолымыз жүрегимизге илеседи.\n\nУсы ҳәптеде үйренген дуўалардың бирин бүгин жүрегиңиз ушын етиң 🤲"
     },
     {
      "slot": "20:00",
      "type": "text",
      "id": "w5d7_friday",
-     "caption": "🌙 Juma túni: sarań bolmań\n\nPayğambarımız ﷺ aytqan: «Haqıyqıy sarań — qasında meniń atım eske alınğanda mağan salawat aytpağan adam».\n📚 Termiziy, 3546\n\nBul tún — juma túni:\n✅ Köp salawat: Allahumma salli ʼala Muhammadin wa ʼala ali Muhammad\n✅ «Al-Kahf» súresi\n✅ Usı hápteniń duwaları: sapar, ğázep, perzent — kereklilerin saqlap qoyıń hám jaqınlarıńızğa jiberiń 🤲"
+     "caption": "🌙 Жума түни: сараң болмаң\n\nПайғамбарымыз ﷺ айтқан: «Ҳақыйқый сараң — қасында мениң атым еске алынғанда маған салаўат айтпаған адам».\n📚 Термизий, 3546\n\nБул түн — жума түни:\n✅ Көп салаўат: Аллаҳумма салли ала Муҳаммадин ўа ала али Муҳаммад\n✅ «Ал-Каҳф» сүреси\n✅ Усы ҳәптениң дуўалары: сапар, ғәзеп, перзент — кереклилерин сақлап қойың ҳәм жақынларыңызға жибериң 🤲"
     },
     {
      "slot": "22:30",
      "type": "card",
      "id": "w5d7_night",
-     "title": "ÖMIR HÁM ÖLIM",
+     "title": "ӨМИР ҲӘМ ӨЛИМ",
      "ar": "اللَّهُمَّ خَلَقْتَ نَفْسِي وَأَنْتَ تَوَفَّاهَا، لَكَ مَمَاتُهَا وَمَحْيَاهَا، إِنْ أَحْيَيْتَهَا فَاحْفَظْهَا، وَإِنْ أَمَتَّهَا فَاغْفِرْ لَهَا، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ",
-     "tr": "Allahumma xalaqta nafsi wa Anta tawaffaha, laka mamatuha wa mahyaha, in ahyaytaha fahfazha, wa in amattaha fağfir laha. Allahumma inni asʼalukal-ʼafiyah",
-     "text": "Allahım, janımdı Sen jarattıń hám onı Sen alasań. Tiri qaldırsań — saqla, öltirseń — keşir. Sennen salamatlıq sorayman",
-     "src": "Muslim, 2712",
-     "caption": "🌙 Abdullah ibn Umar (razıyallahu anhuma) bir adamğa jatarda usı duwanı aytıwdı buyırdı hám: «Bunı Payğambarımızdan ﷺ esittim», dedi.\n📚 Muslim, 2712\n\nUyqı — kişi ölim. Janımızdı Iyesine tapsırıp uyıqlayıq. Qayırlı tún 🤍"
+     "tr": "Аллаҳумма халақта нафси ўа Анта таўаффаҳа, лака маматуҳа ўа маҳяҳа, ин аҳяйтаҳа фаҳфазҳа, ўа ин аматтаҳа фағфир лаҳа. Аллаҳумма инни асъалукал-афияҳ",
+     "text": "Аллаҳым, жанымды Сен жараттың ҳәм оны Сен аласаң. Тири қалдырсаң — сақла, өлтирсең — кешир. Сеннен саламатлық сорайман",
+     "src": "Муслим, 2712",
+     "caption": "🌙 Абдуллаҳ ибн Умар (разыяллаҳу анҳума) бир адамға жатарда усы дуўаны айтыўды буйырды ҳәм: «Буны Пайғамбарымыздан ﷺ еситтим», деди.\n📚 Муслим, 2712\n\nУйқы — киши өлим. Жанымызды Ийесине тапсырып уйықлайық. Қайырлы түн 🤍"
     }
    ]
   }

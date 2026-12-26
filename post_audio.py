@@ -7,7 +7,7 @@ import tags
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
 DATA = json.load(open(os.path.join(ROOT, 'audio', 'nochnoe.json')))
-PERFORMER = {'ru': 'Махир аль-Муаккили', 'kz': 'Махир әл-Муайқили', 'qq': 'Maxir al-Muayqiliy',
+PERFORMER = {'ru': 'Махир аль-Муаккили', 'kz': 'Махир әл-Муайқили', 'qq': 'Махир ал-Муайқилий',
              'uz': 'Mohir al-Muayqiliy', 'tj': 'Моҳир ал-Муайқилӣ', 'en': 'Maher al-Muaiqly'}
 
 def send_audio(chat, caption, title, performer, path, thumb):
