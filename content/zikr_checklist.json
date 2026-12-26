@@ -9,7 +9,7 @@
    "uz": "🌅 TONGGI ZIKR · bugun 3 ta",
    "ru": "🌅 УТРЕННИЙ ЗИКР · три на сегодня",
    "kz": "🌅 ТАҢҒЫ ЗІКІР · бүгінгі үшеу",
-   "qq": "🌅 TAŃĞI ZIKIR · búgin úş zikir",
+   "qq": "🌅 ТАҢҒЫ ЗИКИР · бүгин үш зикир",
    "tj": "🌅 ЗИКРИ СУБҲ · се зикри имрӯз",
    "en": "🌅 MORNING DHIKR · three for today"
   },
@@ -17,7 +17,7 @@
    "uz": "🌙 KEÇKI ZIKR · bugun 3 ta",
    "ru": "🌙 ВЕЧЕРНИЙ ЗИКР · три на сегодня",
    "kz": "🌙 КЕШКІ ЗІКІР · бүгінгі үшеу",
-   "qq": "🌙 KEŞKI ZIKIR · búgin úş zikir",
+   "qq": "🌙 КЕШКИ ЗИКИР · бүгин үш зикир",
    "tj": "🌙 ЗИКРИ ШОМ · се зикри имрӯз",
    "en": "🌙 EVENING DHIKR · three for today"
   }
@@ -27,7 +27,7 @@
    "uz": "🤍 Ikki daqiqa — kun böyi baraka.",
    "ru": "🤍 Две минуты — и благодать на весь день.",
    "kz": "🤍 Екі минут — күні бойы береке.",
-   "qq": "🤍 Eki minut — kún boyı bereket.",
+   "qq": "🤍 Еки минут — күн бойы берекет.",
    "tj": "🤍 Ду дақиқа — баракат барои тамоми рӯз.",
    "en": "🤍 Two minutes — blessing for the whole day."
   },
@@ -35,7 +35,7 @@
    "uz": "🤍 Kunni Allohning zikri bilan yakunlang.",
    "ru": "🤍 Завершите день поминанием Аллаха.",
    "kz": "🤍 Күнді Алланы зікір етумен аяқтаңыз.",
-   "qq": "🤍 Kúndi Allahtı zikir etiw menen juwmaqlań.",
+   "qq": "🤍 Күнди Аллаҳты зикир етиў менен жуўмақлаң.",
    "tj": "🤍 Рӯзро бо зикри Аллоҳ ба поён расонед.",
    "en": "🤍 End your day with the remembrance of Allah."
   }
@@ -57,9 +57,9 @@
    "рет"
   ],
   "qq": [
-   "ret",
-   "ret",
-   "ret"
+   "рет",
+   "рет",
+   "рет"
   ],
   "tj": [
    "бор",
@@ -167,9 +167,9 @@
     "src": "Әбу Дәуіт, 5088; Тирмизи, 3388"
    },
    "qq": {
-    "tr": "Bismillahillazi la yadurru maʼasmihi şayʼun fil-ardi wa la fis-samaʼ, wa huwas-Samiʼul-ʼAlim",
-    "text": "Allahtıń atı menen. Onıń atı menen birge jerde de, aspanda da heş nárse ziyan jetkere almaydı. Ol — Esitiwşi, Biliwşi",
-    "src": "Ábiw Dawıt, 5088; Termiziy, 3388"
+    "tr": "Бисмиллаҳиллази ла ядурру маъасмиҳи шайъун фил-арди ўа ла фис-самаъ, ўа ҳуўас-Самиъул-Алим",
+    "text": "Аллаҳтың аты менен. Оның аты менен бирге жерде де, аспанда да ҳеш нәрсе зиян жеткере алмайды. Ол — Еситиўши, Билиўши",
+    "src": "Әбиў Даўыт, 5088; Термизий, 3388"
    },
    "tj": {
     "tr": "Бисмиллоҳиллазӣ ло язурру маъасмиҳӣ шайъун фил-арзи ва ло фис-самоъ, ва ҳувас-Самиъул-Ъалим",
@@ -200,9 +200,9 @@
     "src": "Әбу Дәуіт, 5090"
    },
    "qq": {
-    "tr": "Allahumma ʼafini fi badani, Allahumma ʼafini fi samʼi, Allahumma ʼafini fi basari, la ilaha illa Ant",
-    "text": "Allahım, deneme salamatlıq ber. Allahım, qulağıma salamatlıq ber. Allahım, közime salamatlıq ber. Sennen basqa ilah joq",
-    "src": "Ábiw Dawıt, 5090"
+    "tr": "Аллаҳумма афини фи бадани, Аллаҳумма афини фи самъи, Аллаҳумма афини фи басари, ла илаҳа илла Ант",
+    "text": "Аллаҳым, денеме саламатлық бер. Аллаҳым, қулағыма саламатлық бер. Аллаҳым, көзиме саламатлық бер. Сеннен басқа илаҳ жоқ",
+    "src": "Әбиў Даўыт, 5090"
    },
    "tj": {
     "tr": "Аллоҳумма ъофинӣ фӣ баданӣ, Аллоҳумма ъофинӣ фӣ самъӣ, Аллоҳумма ъофинӣ фӣ басарӣ, ло илоҳа илло Ант",
@@ -233,9 +233,9 @@
     "src": "Мүслим, 2726"
    },
    "qq": {
-    "tr": "Subhanallahi wa bihamdihi ʼadada xalqihi wa rida nafsihi wa zinata ʼarşihi wa midada kalimatih",
-    "text": "Allahtı hamd penen pákleymen — maqluqatlarınıń sanınşa, Öziniń razılığınşa, Arşınıń salmağınşa hám sözleriniń siyasınşa",
-    "src": "Muslim, 2726"
+    "tr": "Субҳаналлаҳи ўа биҳамдиҳи адада халқиҳи ўа рида нафсиҳи ўа зината аршиҳи ўа мидада калиматиҳ",
+    "text": "Аллаҳты ҳамд пенен пәклеймен — мақлуқатларының санынша, Өзиниң разылығынша, Аршының салмағынша ҳәм сөзлериниң сиясынша",
+    "src": "Муслим, 2726"
    },
    "tj": {
     "tr": "Субҳоналлоҳи ва биҳамдиҳӣ ъадада халқиҳӣ ва ризо нафсиҳӣ ва зината ъаршиҳӣ ва мидода калимотиҳ",
@@ -266,9 +266,9 @@
     "src": "Мүслим, 2692"
    },
    "qq": {
-    "tr": "Subhanallahi wa bihamdihi",
-    "text": "Allah pák hám Oğan hamd bolsın",
-    "src": "Muslim, 2692"
+    "tr": "Субҳаналлаҳи ўа биҳамдиҳи",
+    "text": "Аллаҳ пәк ҳәм Оған ҳамд болсын",
+    "src": "Муслим, 2692"
    },
    "tj": {
     "tr": "Субҳоналлоҳи ва биҳамдиҳӣ",
@@ -299,9 +299,9 @@
     "src": "Тирмизи, 3391"
    },
    "qq": {
-    "tr": "Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu, wa ilaykan-nuşur",
-    "text": "Allahım, Seniń qúdiretiń menen tańğa hám keşke jettik, Seniń qúdiretiń menen jasaymız hám ölemiz. Qayta tiriliw de Sağan",
-    "src": "Termiziy, 3391"
+    "tr": "Аллаҳумма бика асбаҳна, ўа бика амсайна, ўа бика наҳя, ўа бика намуту, ўа илайкан-нушур",
+    "text": "Аллаҳым, Сениң қүдиретиң менен таңға ҳәм кешке жеттик, Сениң қүдиретиң менен жасаймыз ҳәм өлемиз. Қайта тирилиў де Саған",
+    "src": "Термизий, 3391"
    },
    "tj": {
     "tr": "Аллоҳумма бика асбаҳно, ва бика амсайно, ва бика наҳё, ва бика намуту, ва илайкан-нушур",
@@ -332,9 +332,9 @@
     "src": "Мүслим, 2709; Тирмизи, 3604"
    },
    "qq": {
-    "tr": "Aʼuzu bikalimatillahit-tammati min şarri ma xalaq",
-    "text": "Ol jaratqan nárselerdiń jamanlığınan Allahtıń kámil sözlerine sıyınıp pana tileymen",
-    "src": "Muslim, 2709; Termiziy, 3604"
+    "tr": "Аъузу бикалиматиллаҳит-таммати мин шарри ма халақ",
+    "text": "Ол жаратқан нәрселердиң жаманлығынан Аллаҳтың кәмил сөзлерине сыйынып пана тилеймен",
+    "src": "Муслим, 2709; Термизий, 3604"
    },
    "tj": {
     "tr": "Аъузу бикалимотиллоҳит-томмоти мин шарри мо халақ",
@@ -365,9 +365,9 @@
     "src": "Ибн Мәжә, 3871"
    },
    "qq": {
-    "tr": "Allahumma inni asʼalukal-ʼafwa wal-ʼafiya fid-dunya wal-axira",
-    "text": "Allahım, Sennen dúnya hám aqırette keşirim hám salamatlıq sorayman",
-    "src": "Ibn Maja, 3871"
+    "tr": "Аллаҳумма инни асъалукал-афўа ўал-афия фид-дунья ўал-ахира",
+    "text": "Аллаҳым, Сеннен дүнья ҳәм ақыретте кеширим ҳәм саламатлық сорайман",
+    "src": "Ибн Мажа, 3871"
    },
    "tj": {
     "tr": "Аллоҳумма иннӣ асъалукал-ъафва вал-ъофията фид-дунё вал-охира",
@@ -398,9 +398,9 @@
     "src": "Ибн Мәжә, 925"
    },
    "qq": {
-    "tr": "Allahumma inni asʼaluka ʼilman nafiʼan, wa rizqan tayyiban, wa ʼamalan mutaqabbala",
-    "text": "Allahım, Sennen paydalı bilim, pák rızıq hám qabıl bolğan ámel sorayman",
-    "src": "Ibn Maja, 925"
+    "tr": "Аллаҳумма инни асъалука илман нафиъан, ўа ризқан таййибан, ўа амалан мутақаббала",
+    "text": "Аллаҳым, Сеннен пайдалы билим, пәк рызық ҳәм қабыл болған әмел сорайман",
+    "src": "Ибн Мажа, 925"
    },
    "tj": {
     "tr": "Аллоҳумма иннӣ асъалука ъилман нофиъан, ва ризқан тайибан, ва ъамалан мутақаббало",
