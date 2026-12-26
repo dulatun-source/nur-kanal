@@ -11679,3 +11679,14 @@ en Bad Request: message is not modified: specified new message content and reply
 Токен: OK @NurDuaZikr_bot
 Слот 2026-12-26 11:30 UTC, опоздание 2:52:42.673374
 Запуск опоздал больше чем на 2 часа — пропуск
+=== 2026-12-26 14:31:04 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-26 14:30 UTC, опоздание 0:01:05.109398
+>> python3 post.py 2026-12-26 12:30 en --tz=Etc/GMT+2
+en OK
+>> python3 katalog.py
+uz Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+ru Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+kz Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+qq Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+en Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
