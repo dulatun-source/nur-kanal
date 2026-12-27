@@ -90,7 +90,7 @@ window.draw=function(t){const L=T.L,E=TL.end;g.setTransform(1,0,0,1,0,0);A(1);g.
  const py=mix(mix(765,884,ss(T.push0,T.push1,t)),872,ss(T.ch1,T.ring1,t));
  // сигнал
  {const q=(t-T.sig);if(q>0&&q<2.4)for(let i=0;i<3;i++){const r=(q*230-i*70);if(r>0){A((1-q/2.4)*.9);g.strokeStyle='#fff6d6';g.lineWidth=6;g.beginPath();g.arc(540,mf,r,0,7);g.stroke()}}A(1);tag(540,mf-105,'ХАЛИДТІҢ БЕЛГІСІ',null,win(t,T.sig,T.sig+2))}
- {const aa=Math.min(cl((t-L[1]-.1)/.35),cl((L[6]+2.1-t)/.3)),R='#ff5a4d',M='#3dffc0',fl=win(t,T.adv0+.5,T.ch0-.2),dn=60*ss(T.adv0,T.adv0+.6,t)*(1-ss(T.ch0,T.ch0+.6,t));
+ {const aa=Math.min(cl((t-L[1]-.1)/.35),cl((L[6]+2.1-t)/.3))*(1-win(t,L[1]+3.4,T.night0+.2)),R='#ff5a4d',M='#3dffc0',fl=win(t,T.adv0+.5,T.ch0-.2),dn=60*ss(T.adv0,T.adv0+.6,t)*(1-ss(T.ch0,T.ch0+.6,t));
  mark(540,py,610,py-(t<L[5]?150:0)-(t<L[5]?0:165),'ӘНДӘРЗАҒАР',R,aa,t<L[1]+3.4?'Парсылардың қолбасшысы':null);
  mark2(430,py+88,-70,'ХАЗАРМАРД',R,win(t,T.hit+.5,L[4]-.05),'Жекпе-жекте Халидтен жеңілді');
  mark2(250,mf+6,92,'АСЫМ ИБН АМР (р.а.)',M,fl,t<T.hit+1.5?'Қанат қолбасшысы':null);mark2(830,mf+6,92,'АДИ ИБН ХАТИМ (р.а.)',M,fl,t<T.hit+1.5?'Қанат қолбасшысы':null);
