@@ -2,7 +2,7 @@
 const W=1080,H=1920,g=c.getContext('2d');let TL,BG,titles;
 const F='"DejaVu Sans",Amiri',cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ss=(a,b,t)=>{t=cl((t-a)/(b-a));return t*t*(3-2*t)},mix=(a,b,t)=>a+(b-a)*t;
 let sd=7;const R=()=>{sd=(sd*1664525+1013904223)>>>0;return sd/4294967296};
-const U=[],T={},RED='#ff5a4d',GRN='#3dffc0';
+const IMG={},U=[],T={},RED='#ff5a4d',GRN='#3dffc0';
 // юнит: s 'p'|'m'|'h'|'q'(вражеская конница), k:[[t,x,y,линейно?]..], d задержка, die, fr(t) бьётся, face(t,x,y)->[dx,dy], fl цвет знамени
 function pos(u,t){t-=u.d;const k=u.k;let i=0;while(i<k.length-1&&k[i+1][0]<t)i++;const a=k[i],b=k[Math.min(i+1,k.length-1)];if(a===b||b[0]<=a[0])return[b[1],b[2],0,0];
  let s=cl((t-a[0])/(b[0]-a[0]));if(!b[3])s=s*s*(3-2*s);return[mix(a[1],b[1],s),mix(a[2],b[2],s),(b[1]-a[1])/(b[0]-a[0]),(b[2]-a[2])/(b[0]-a[0])]}
@@ -32,7 +32,7 @@ function route(P,s,al,col='#f6e7c6',w=16){const o=curve(P,Math.max(.12,s));fat(o
 function drawUnits(t){
  for(const u of U)if(t>u.die&&t<u.die+7){const p=pos(u,u.die);A(.6*cl((u.die+7-t)/4));const f=cl((t-u.die)/.35)*1.45*(u.ph>3.5?1:-1);ST(Math.cos(f)*.42,Math.sin(f)*.30,-Math.sin(f)*.42,Math.cos(f)*.42*(1-.35*Math.abs(f)),p[0],p[1]+7);g.drawImage(SPR[u.s=='q'||u.s=='p'?'p':'m'][u.v][1][0],-32,-52,64,64)}
  A(1);const vis=[];for(const u of U)if(t<=u.die){const p=pos(u,t);if(p[1]<1480&&p[1]>200){p[0]=part(p[0],t);vis.push([u,p])}}vis.sort((a,b)=>a[1][1]-b[1][1]);
- for(const[u,p]of vis){const cav=u.s=='h'||u.s=='q',mv=Math.hypot(p[2],p[3])>6,fg=!mv&&u.fr&&u.fr(t);let x=p[0],y=p[1],[dx,dy]=mv?[p[2],p[3]]:u.face(t,x,y);
+ for(const[u,p]of vis){const cav=u.s=='h'||u.s=='q',mv=Math.hypot(p[2],p[3])>6,fg=!mv&&u.fr&&u.fr(t);let x=p[0],y=p[1]-(u.lift?u.lift(t):0),[dx,dy]=mv?[p[2],p[3]]:u.face(t,x,y);
   const d=Math.abs(dx)>Math.abs(dy)*1.15?2:dy<0?0:1,fl=d==2&&dx<0?-1:1;let f=mv||cav&&fg?Math.floor(t*(cav?11:7)+u.ph)&3:1;
   if(fg&&!cav){const q=(t*1.7+u.ph)%1.6;f=q<.35?4:q<.62?5:f;x+=Math.sin(t*5+u.ph)*1.6}
   const z=(cav?.8:CFG.scale||.52)*(.95+.1*(u.ph/7));ST(z*fl,0,0,z,x,y+7+(mv&&!cav&&f%2?-.8:0));g.drawImage(SPR[u.s][u.v][d][f],-32,-52,64,64);
@@ -78,7 +78,7 @@ window.draw=function(t){const L=T.L,E=TL.end;g.setTransform(1,0,0,1,0,0);A(1);g.
  txt('САНДАР ШАМАМЕН АЛЫНҒАН · ШАРТТЫ КӨРСЕТІЛІМ',34,301,17,'rgba(255,255,255,.8)');
  // финальная карточка
  const e=ss(E-.2,E+.6,t),c=CFG.card;if(e>0){A(e*.9);g.fillStyle='#050508';g.fillRect(0,270,W,1200);A(e);let z=72;g.font=`bold ${z}px ${F}`;while(g.measureText(CFG.title).width>980)g.font=`bold ${--z}px ${F}`;txt(CFG.title,540,700,z,'#fff','center');g.fillStyle='#e5b25d';g.fillRect(390,740,300,5);txt(c.date,540,802,36,'#e5b25d','center');txt(c.sub,540,860,34,'#e8e8e8','center');
-  g.direction='rtl';c.ar.forEach((s,i)=>txt(s,540,990+i*92,c.arSize||62,'#fff','center','normal','Hafs'));g.direction='ltr';const y=990+c.ar.length*92;c.tr.forEach((s,i)=>txt(s,540,y+i*44,32,'#e8e8e8','center','normal'));txt(c.ref,540,y+c.tr.length*44+6,25,'#b9b9b9','center','normal');txt(c.src,540,Math.max(1335,y+c.tr.length*44+58),22,'#a8a8a8','center','normal');A(1)}
+  g.direction='rtl';c.ar.forEach((s,i)=>txt(s,540,990+i*(c.arGap||92),c.arSize||62,'#fff','center','normal','Hafs'));g.direction='ltr';const y=990+c.ar.length*(c.arGap||92);c.tr.forEach((s,i)=>txt(s,540,y+i*44,32,'#e8e8e8','center','normal'));txt(c.ref,540,y+c.tr.length*44+6,25,'#b9b9b9','center','normal');txt(c.src,540,Math.max(1335,y+c.tr.length*44+58),22,'#a8a8a8','center','normal');A(1)}
  // нижняя плашка
  G=g.createLinearGradient(0,1365,0,1432);G.addColorStop(0,'rgba(5,5,8,0)');G.addColorStop(1,'#050508');g.fillStyle=G;g.fillRect(0,1365,W,67);g.fillStyle='#050508';g.fillRect(0,1431,W,489);
  const n=L.length;let p=0;for(let i=0;i<n;i++)if(t>=L[i]-.28)p=i;const ln=TL.lines[p];let ci=0;ln.c.forEach((q,i)=>{if(t>=ln.t+q[0]-.05)ci=i});
@@ -87,4 +87,4 @@ window.draw=function(t){const L=T.L,E=TL.end;g.setTransform(1,0,0,1,0,0);A(1);g.
  A(p||ci?cl((t-(ln.t+ln.c[ci][0]-.05))/.2):1);wrap(ln.c[ci][1],900,35).forEach((s,i)=>txt(s,34,1636+i*46,35,'#d2d2d2','left','normal'));A(1);
  const bw=(1010-(n-1)*8)/n;for(let i=0;i<n;i++){const a=i?L[i]-.28:0,b=i<n-1?L[i+1]-.28:E,x=34+i*(bw+8);g.fillStyle='#4a4a4e';g.fillRect(x,1572,bw,7);g.fillStyle='#e5b25d';g.fillRect(x,1572,bw*cl((t-a)/(b-a)),7)}
 }
-window.ready=(async()=>{TL=await(await fetch('timeline.json')).json();titles=(await(await fetch('script.json')).json()).kz_titles;BG=new Image;BG.src='terrain.jpg';await BG.decode();await document.fonts.load('60px Hafs','النصر');await document.fonts.load('35px Amiri','ﷺ');T.L=TL.lines.map(l=>l.t);setup(T.L,TL.end);draw(+(new URLSearchParams(location.search).get('t')||0));return TL.total})();
+window.ready=(async()=>{TL=await(await fetch('timeline.json')).json();titles=(await(await fetch('script.json')).json()).kz_titles;BG=new Image;BG.src='terrain.jpg';await BG.decode();for(const k in CFG.img||{}){IMG[k]=new Image;IMG[k].src=CFG.img[k];await IMG[k].decode()}await document.fonts.load('60px Hafs','النصر');await document.fonts.load('35px Amiri','ﷺ');T.L=TL.lines.map(l=>l.t);setup(T.L,TL.end);draw(+(new URLSearchParams(location.search).get('t')||0));return TL.total})();
