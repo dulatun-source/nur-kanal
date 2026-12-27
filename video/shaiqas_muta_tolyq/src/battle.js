@@ -38,7 +38,7 @@ function setup(L,E){Object.assign(T,{c1:L[1]-.25,c2:L[2]-.25,c3:L[3]-.25,c5:L[5]
  for(let i=0;i<14;i++){const cc=i%7,r=i/7|0,x=472+cc*22+j(3),y=1082+r*26,f=i==3,J=R(),fx0=f?520:x,fy=f?905:y;const k=[[-9,x,y],[c,x,y],[c+.02,x,y+620],[T.mar+.3,x,y+430],[T.mar2+3,x,y],[T.hit,x,y],[T.hit+1,x,y-34],[L[10]+.3,x,y-34],[T.take-.8,x,y-34],[T.take,fx0,f?935:y-34],[T.push,fx0,f?930:y-34],[T.push+2.2,fx0,f?884:y-60],[T.out,fx0,f?925:y-34],[T.ng+.8,fx0,f?940:y],[T.go+1.8+J*.4,fx0,f?940:y],[T.go+7,520+(cc-3)*24,f?1130:1112+r*26],[E,520+(cc-3)*24,1290+r*26]];const un={s:'h',v:f?1:i%4,k,d:0,die:1e9,ph:R()*7,face:()=>[0,-1],fr:t=>f&&t>T.take&&t<T.out-.8};if(f)T.kh=un;U.push(un)}
 }
 const night=t=>.62*ss(T.ng-.4,T.ng+.8,t)*(1-ss(T.dawn-.4,T.dawn+1.4,t));
-const mPos=t=>.3+ss(L3(0),L3(6.3),t)*.68,L3=q=>T.L[3]+q,m2Pos=t=>.44+ss(T.L[4]+9.4,T.L[5]-.3,t)*.36,fPos=t=>.2+ss(L3(3.4),L3(7.4),t)*.42+ss(T.L[4]+9.4,T.L[5]-.3,t)*.24,aPos=t=>.6+ss(T.L[2]+8.6,T.L[2]+12,t)*.24;
+const mPos=t=>.3+ss(L3(0),L3(6.3),t)*.68,L3=q=>T.L[3]+q,m2Pos=t=>.44+ss(T.L[4]+9.4,T.L[5]-.3,t)*.36,fPos=t=>.2+ss(L3(3.4),L3(7.4),t)*.42+ss(T.L[4]+9.4,T.L[5]-.3,t)*.24,aPos=t=>.6+ss(T.L[2]+8.6,T.L[2]+12,t)*.07;
 function under(t){const L=T.L,bg=i=>{A(1);ST(1,0,0,1,0,0);g.drawImage(i,0,0)};
  if(t<T.c1){bg(IMG.hij);return}
  if(t<T.c2){bg(IMG.reg);return}
@@ -86,11 +86,11 @@ function fade(t){for(const s of[T.c1,T.c2,T.c3,T.c5,T.c9,T.c10,T.c14]){const k=1
 function sword(x,y,b,al){A(al);g.save();g.translate(x,y);g.lineCap='butt';const s=(X,Y,x2,y2,w,c)=>{g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(X,Y);g.lineTo(x2,y2);g.stroke()};s(0,22,0,34,5,'#7a5426');s(-10,21,10,21,4,'#d1a452');const m=b>0?-4:-34;s(0,20,0,m,6,'#cfd6d8');s(-1.2,20,-1.2,m,1.6,'#fff');
  if(b>0){g.save();g.translate(b*13,-6+b*9);g.rotate(b*1.1);A(al*(1-b*.45));s(0,0,0,-28,6,'#cfd6d8');g.restore();A(al)}g.restore();A(1)}
 function over(t){const L=T.L,E=TL.end,M=(x,y,...r)=>{const[a,b]=at(x,y);mark2(a,b,...r)},G=(x,y,...r)=>{const[a,b]=at(x,y);tag(a,b,...r)},P=a=>a.map(p=>at(...p));
- if(t<T.c1){const e=T.c1-.35,s=ss(L[0]+.3,L[0]+4.6,t),p=along(HJ.kh,s);G(800,1290,'МЕККЕ',null,win(t,.2,L[0]+5));G(760,470,'МӘДИНА',null,win(t,.2,e));G(170,900,'ҚЫЗЫЛ ТЕҢІЗ',null,win(t,.3,L[0]+4));
+ if(t<T.c1){const e=T.c1-.35,s=ss(L[0]+.3,L[0]+4.6,t),p=along(HJ.kh,s);G(800,1290,'МЕККЕ',null,win(t,.2,L[0]+5));G(790,560,'МӘДИНА',null,win(t,.2,e));G(170,900,'ҚЫЗЫЛ ТЕҢІЗ',null,win(t,.3,L[0]+4));
   route(P(HJ.kh),s,win(t,L[0]+.3,L[0]+5.2)*.5,'#3dffc0',8);
   M(p[0],p[1]-12,s<1?-100:120,'ХАЛИД ИБН УӘЛИД (р.а.)',GRN,win(t,L[0]+.5,L[0]+5.5),s<1?'Меккеден Мәдинаға жол тартты':'Исламды қабылдады',24);
   const a=win(t,L[0]+5.9,e);tag(330,1010,'АМР ИБН АС (р.а.)','Кейін — Мысырды ашқан қолбасшы',win(t,L[0]+6.2,e));tag(330,1110,'ОСМАН ИБН ТАЛХА (р.а.)','Қағбаның кілтін сақтаушы',win(t,L[0]+7.4,e));tag(330,910,'ХАЛИД ИБН УӘЛИД (р.а.)','Үшеуі жолда кездесті',a)}
- else if(t<T.c2){const e=T.c2-.35,s=ss(L[1]+.4,L[1]+7,t),p=along(RN.env,s);G(880,1290,'МӘДИНА',null,win(t,T.c1+.3,L[1]+5));G(620,425,'БУСРА',t<L[1]+6?'Ғассан әміршісінің қаласы':null,win(t,L[1]+1.6,L[1]+6.2));G(330,1000,'ҚЫЗЫЛ ТЕҢІЗ',null,win(t,T.c1+.4,L[1]+4.6));
+ else if(t<T.c2){const e=T.c2-.35,s=ss(L[1]+.4,L[1]+7,t),p=along(RN.env,s);G(880,1290,'МӘДИНА',null,win(t,T.c1+.3,L[1]+5));G(620,425,'БУСРА',t<L[1]+6?'Ғассан әміршісінің қаласы':null,win(t,L[1]+1.6,L[1]+6.2));G(330,1000,'ҚЫЗЫЛ ТЕҢІЗ',null,win(t,T.c1+.4,L[1]+2.2));
   route(P(RN.env),s,win(t,L[1]+.4,L[1]+6.8)*.5,'#3dffc0',8);
   G(345,545,'МУТА',null,win(t,L[1]+5.8,e));
   M(p[0],p[1]-6,t<T.kill1+.2?100:100,'ХАРИС ИБН ҰМАЙР (р.а.)',t>T.kill1+.4?'#cfd6d0':GRN,win(t,L[1]+.7,e),t>T.kill1+.4?'Шаһид болды':'Пайғамбарымыздың ﷺ елшісі',24);
@@ -98,9 +98,9 @@ function over(t){const L=T.L,E=TL.end,M=(x,y,...r)=>{const[a,b]=at(x,y);mark2(a,
  else if(t<T.c3){const e=T.c3-.3;G(560,1330,'МӘДИНА',null,win(t,T.c2+.3,L[2]+2.6));tag(300,420,'ҮШ МЫҢ ЖАУЫНГЕР',null,win(t,L[2]+.2,L[2]+2.4));
   const q=aPos(t),f=(d,dy,s,b,a)=>{const p=along(MD.go,q-d);M(p[0],p[1]-6,dy,s,GRN,win(t,a,e),b,22)};
   f(.01,-120,'ЗӘЙД ИБН ХАРИСА (р.а.)','1-қолбасшы',L[2]+5);f(.16,-120,'ЖАҒФАР ИБН ӘБУ ТӘЛІП (р.а.)','2-қолбасшы',L[2]+6.6);f(.34,110,'АБДУЛЛА ИБН РАУАХА (р.а.)','3-қолбасшы',L[2]+8.9);
-  tag(540,430,'ҮШЕУІ ДЕ ШАҺИД БОЛСА…','Қолбасшыны әскер өзі сайлайды',win(t,L[2]+10.4,e))}
+  tag(540,1240,'ҮШЕУІ ДЕ ШАҺИД БОЛСА…','Қолбасшыны әскер өзі сайлайды',win(t,L[2]+9.7,e))}
  else if(t<T.c5){const e=T.c5-.3,A4=t>L[4]-.05,p=A4?along(RN.m2,m2Pos(t)-.02):along(RN.mus,mPos(t)-.12);
-  G(880,1290,'МӘДИНА',null,win(t,T.c3+.3,L[3]+3.4));G(640,870,'ТӘБУК',null,win(t,L[3]+.4,L[3]+5));
+  G(985,1235,'МӘДИНА',null,win(t,T.c3+.3,L[3]+3.4));G(640,870,'ТӘБУК',null,win(t,L[3]+.4,L[3]+3.8));
   M(p[0],p[1]-6,t<L[4]?110:120,'ХАЛИД ИБН УӘЛИД (р.а.)',GRN,Math.max(win(t,L[3]+.3,L[4]-.2),win(t,L[4]+.3,L[4]+2.5)),'Қатардағы жауынгер',24);
   G(t<L[4]?290:322,676,'МААН',null,win(t,L[3]+2.8,L[4]+9.6));G(322,580,'МУТА',null,win(t,L[4]+9.4,e));
   tag(560,410,'ЖҮЗ МЫҢНАН АСТАМ ЖАУ','Ғассан мен Византия әскері',win(t,L[3]+4.7,L[4]+2.2));
