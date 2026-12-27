@@ -82,7 +82,7 @@ window.draw=function(t){const L=T.L,E=TL.end;g.setTransform(1,0,0,1,0,0);A(1);g.
  // нижняя плашка
  G=g.createLinearGradient(0,1365,0,1432);G.addColorStop(0,'rgba(5,5,8,0)');G.addColorStop(1,'#050508');g.fillStyle=G;g.fillRect(0,1365,W,67);g.fillStyle='#050508';g.fillRect(0,1431,W,489);
  const n=L.length;let p=0;for(let i=0;i<n;i++)if(t>=L[i]-.28)p=i;const ln=TL.lines[p];let ci=0;ln.c.forEach((q,i)=>{if(t>=ln.t+q[0]-.05)ci=i});
- txt(`КЕЗЕҢ 0${p+1} / 0${n}`,34,1468,25,'#e5b25d');txt(CFG.date,1044,1468,25,'#e8e8e8','right');
+ txt(`КЕЗЕҢ ${String(p+1).padStart(2,0)} / ${String(n).padStart(2,0)}`,34,1468,25,'#e5b25d');txt(CFG.date,1044,1468,25,'#e8e8e8','right');
  A(p?cl((t-(L[p]-.28))/.3):1);let z=56;g.font=`bold ${z}px ${F}`;while(g.measureText(titles[p]).width>1010)g.font=`bold ${--z}px ${F}`;txt(titles[p],34,1540,z);
  A(p||ci?cl((t-(ln.t+ln.c[ci][0]-.05))/.2):1);wrap(ln.c[ci][1],900,35).forEach((s,i)=>txt(s,34,1636+i*46,35,'#d2d2d2','left','normal'));A(1);
  const bw=(1010-(n-1)*8)/n;for(let i=0;i<n;i++){const a=i?L[i]-.28:0,b=i<n-1?L[i+1]-.28:E,x=34+i*(bw+8);g.fillStyle='#4a4a4e';g.fillRect(x,1572,bw,7);g.fillStyle='#e5b25d';g.fillRect(x,1572,bw*cl((t-a)/(b-a)),7)}
