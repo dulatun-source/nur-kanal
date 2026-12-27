@@ -1,0 +1,9 @@
+turn=L[1]+5.6;hz1,hz2=L[5]+1.9,L[5]+4;adv,hit,k1,k3=L[6]-.6,L[6]+.9,L[6]+2,L[6]+5.1;hm=L[7]+5;rout,ride,hill,off,rear=L[8]+.3,L[9]+1.7,L[9]+3.6,L[9]+5.8,L[9]+8.3
+press,fall,safe,up,go=L[10]+1.8,L[13]-.8,L[13]+2.2,L[13]+2.8,L[14]+3.2
+march(.8,L[1]-.6,.03,4);march(L[1]+.2,L[1]+4.4,.035,4);march(turn,L[2]-.5,.035,4);march(L[2]+.3,L[2]+4,.045,5);march(L[2]+6.4,L[2]+9.4,.025,3);march(L[3]-1.4,L[3]+2.4,.06,7)
+horn(L[4]+.1);swords(L[4]+1.3,L[4]+4.2,3,.022);swords(L[4]+5,L[4]+6.9,3,.022);gallop(L[5]+.2,hz1,.035,3);swords(hz2-1,hz2,2.4,.02)
+horn(adv);march(adv,hit,.06,7);gallop(k1,k3+1.8,.045,11);arrows(k1+.3,k3+1,.2);arrows(adv+.2,hit+.6,.3)
+swords(hit,L[7],7,.013);swords(L[7]+1.1,hm-.2,3,.02);swords(L[7],rout,4,.007);arrows(hm,hm+.5,.25)
+march(rout,rout+3,.05,8);march(L[8]+3,L[8]+7,.03,4);horn(ride-.3);gallop(ride,hill+.2,.055,14);swords(hill,off,5,.015);gallop(off,rear+.8,.055,14)
+march(L[10]+.4,press+1,.06,7);swords(rear,fall,7,.012);arrows(L[11],fall,.35);gallop(up,up+4.4,.04,9);arrows(up+.8,up+3.6,.25);swords(up+1.6,up+2.9,4,.014);march(go,go+5,.04,5)
+roar([(0,0),(L[4],0),(L[4]+4.2,.008),(L[4]+4.8,.018),(L[5],.008),(hz1+.3,.016),(L[5]+5,.004),(adv,.012),(hit+.5,.036),(L[7]-.3,.032),(L[7]+.8,.014),(rout,.02),(rout+1.2,.032),(rout+5,.008),(ride,.006),(hill,.024),(off,.02),(rear+.4,.032),(press+1,.04),(L[11],.024),(L[12],.02),(safe,.024),(safe+3,.012),(L[14]+1,.003),(E,0)])

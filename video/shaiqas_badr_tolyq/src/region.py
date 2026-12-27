@@ -25,7 +25,10 @@ wv=np.sin((Y*.8+X*.35+fbm([(60,46),(22,12)]))/4.2); dp=np.clip(-ld/240,0,1)[...,
 sea=(np.array([42,132,140],'f4')*(1-dp)+np.array([8,44,74],'f4')*dp)*(.92+.1*noise(30)[...,None])+wv[...,None]*3.2
 fo=np.exp(-((ld+5+3*np.sin(Y/9))/3.2)**2)[...,None]*.6; sea=sea*(1-fo)+np.array([222,232,224])*fo
 img=(base*sh[...,None])*land[...,None]+sea*(1-land[...,None]); img*=.94+.12*r.random((H,W,1))
-im=Image.fromarray(np.clip(img,0,255).astype('u1')); d=ImageDraw.Draw(im,'RGBA'); q=np.random.default_rng(3)
+im=Image.fromarray(np.clip(img,0,255).astype('u1')).point([int(255*(i/255)**1.28*.95) for i in range(256)]*3)
+# поход должен читаться: рельеф темнее, спокойнее и холоднее, чем войско
+a=np.asarray(im).astype('f4')*.45+np.asarray(im.filter(ImageFilter.GaussianBlur(3))).astype('f4')*.55; mu=a.mean(-1,keepdims=True)
+q_=(58+((a+mu)*.5-95)*.42)*np.array([1.06,.97,.88]); a=q_*land[...,None]+a*.72*(1-land[...,None]); im=Image.fromarray(np.clip(a,0,255).astype('u1')); d=ImageDraw.Draw(im,'RGBA'); q=np.random.default_rng(3)
 def palms(x,y,n,s):
     for _ in range(n):
         a,b=q.normal(x,s),q.normal(y,s*.7); d.ellipse([a-3,b-1,a+7,b+5],fill=(16,10,4,110)); c=q.uniform(.7,1.2)
@@ -37,5 +40,5 @@ def town(x,y,n,s,walls=0):
         d.polygon([(a+w,b-l),(a+w+8,b-l+6),(a+w+8,b+l+z),(a+w,b+l+z)],fill=(20,12,6,130)); d.rectangle([a-w,b+l-1,a+w,b+l+z],fill=C((122,94,66))); d.rectangle([a-w,b-l,a+w,b+l],fill=C((216,184,138)),outline=C((150,118,82))); d.rectangle([a-1,b+l+2,a+2,b+l+z],fill=(44,30,20,255))
 palms(608,507,70,42); town(608,505,26,24); town(657,1249,40,28); palms(432,668,16,20)
 for a,b in((424,678),(440,672)): d.ellipse([a-6,b-5,a+6,b+5],fill=(180,162,132,255)); d.ellipse([a-3,b-3,a+3,b+3],fill=(26,76,96,255))
-im=im.point([int(255*(i/255)**1.28*.95) for i in range(256)]*3); ImageEnhance.Color(im).enhance(.95).save('region.jpg',quality=92)
+im.save('region.jpg',quality=93)
 im.crop((0,250,1080,1435)).resize((857,940)).save('/tmp/claude-0/s/702691869157/scratchpad/m1.jpg')

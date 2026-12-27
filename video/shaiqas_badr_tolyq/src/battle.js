@@ -1,22 +1,10 @@
 // Бадр, полная версия одним файлом (2 г. х.; Бухари, Муслим, Ибн Хишам). Пророк ﷺ на карте не изображается и не отмечается. Халида при Бадре не было.
-const CFG={title:'БӘДІР ШАЙҚАСЫ',year:'624 ЖЫЛ',date:'17 РАМАЗАН · ҺИЖРИ 2',north:'up',scale:.6,img:{reg:'region.jpg',wadi:'wadi.jpg'},
+const CFG={title:'БӘДІР ШАЙҚАСЫ',year:'624 ЖЫЛ',date:'17 РАМАЗАН · ҺИЖРИ 2',north:'up',scale:.6,glow:1,img:{reg:'region.jpg',wadi:'wadi.jpg'},
  cam:t=>{const K=T.cam;let i=0;while(i<K.length-1&&K[i+1][0]<=t)i++;const a=K[i],b=K[Math.min(i+1,K.length-1)],s=a===b||b[4]?0:ss(a[0],b[0],t);return[1,mix(a[1],b[1],s),mix(a[2],b[2],s),mix(a[3],b[3],s)]},
  gap:t=>{const k=ss(T.chal-.6,T.chal+.4,t)*(1-ss(T.back-.3,T.back+.5,t)),q=ss(T.asw-.5,T.asw+.3,t)*(1-ss(T.aEnd-.2,T.aEnd+.5,t));return[[330,k],[540,Math.max(k,q)],[750,k]]},
  sides:[{name:t=>t>T.out-.4&&t<T.back?'ШӘЙБА · УӘЛИД · УТБА':'ҚҰРАЙЫШ',n:1000,loss:t=>ss(T.a2,T.a2+.4,t)+3*ss(T.k1,T.k3+.3,t)+66*ss(T.hit,T.rout+1,t)+70*ss(T.L[13]+1.8,T.L[13]+3.8,t)},{name:t=>t>T.out-.4&&t<T.back?'ХАМЗА · ӘЛИ · УБАЙДА (р.а.)':'МҰСЫЛМАНДАР',n:313,loss:t=>14*ss(T.hit,T.rout,t)}],
  card:{date:'624 ЖЫЛ  |  ҺИЖРИ 2 ЖЫЛ',sub:'ИМАН МЕН САБЫР ЖЕҢІСІ',arSize:58,ar:['وَلَقَدْ نَصَرَكُمُ ٱللَّهُ بِبَدْرٍ وَأَنتُمْ أَذِلَّةٌ','فَٱتَّقُوا ٱللَّهَ لَعَلَّكُمْ تَشْكُرُونَ'],tr:['«Расында, сендер әлсіз кезде','Алла сендерге Бәдірде жеңіс берді.','Алладан қорқыңдар, мүмкін шүкір етерсіңдер»'],ref:'«Әли Имран» сүресі, 123-аят',src:'Дереккөз: Бұхари, Мүслим, Ибн Һишам; А. И. Акрам, «Алланың қылышы»'}};
 const DY=930,HX=540,HY=838;   // линия поединков; хауыз (водоём) перед строем
-// верблюд сбоку, смотрит вправо; r: 'l' тюки | 'm' всадник | ''
-const camel=(f,r,v)=>cv(x=>{shadow(x,26,15);const g0=[4,1,-4,-1][f%4],a=['#b98a52','#a3763f','#caa069'][v],b=['#7d5628','#6b4820','#93693a'][v],d=['#4a3114','#3c2710','#5c3f1e'][v];x.translate(0,[0,-1,0,-1][f%4]);
- for(const[p,s]of[[-9,1],[-6,-1],[7,-1],[10,1]]){seg(x,p,-9,p+g0*s*.7,-2,2.4,d);seg(x,p+g0*s*.7,-2,p+g0*s*1.3,5,1.9,d)}
- seg(x,-13,-14,-16,-6,1.6,d);el(x,0,-13,13.5,6,b);el(x,0,-15,12,4.4,a);el(x,-1,-19.5,6.4,5.4,a);x.strokeStyle=b;x.lineWidth=4.4;x.lineCap='round';x.beginPath();x.moveTo(11,-13);x.quadraticCurveTo(19,-10,19.5,-24);x.stroke();el(x,22,-25.5,4.6,2.5,a,.15);seg(x,18.5,-27,18,-30,1.4,b);x.lineCap='butt';
- if(r=='l'){el(x,-3,-14,7,6.5,'#7b2a1c');el(x,-3,-15,6,5,'#a8432c');el(x,5,-14,5.4,6,'#c4a15c');el(x,0,-22,7,4,'#8d6b34');seg(x,-9,-15,3,-15,1,'#e0c48a');seg(x,-3,-20,-3,-9,1,'#e0c48a')}
- if(r=='m'){poly(x,[[-8,-22],[6,-22],[8,-12],[-10,-12]],'#6d2a20');x.save();x.translate(-1,-15);x.scale(.86,.86);torso(x,'m',v,2);head(x,'m',v);x.restore()}});
-const CML={};for(const r of['l','m',''])CML[r]=[0,1,2].map(v=>[0,1,2,3].map(f=>camel(f,r,v)));
-// точка на сглаженном пути, доля s
-function along(P,s){const c=P.c||(P.c=curve(P,1,240));const q=cl(s)*(c.length-1),i=Math.min(c.length-2,q|0),f=q-i,a=c[i],b=c[i+1];return[mix(a[0],b[0],f),mix(a[1],b[1],f),b[0]-a[0],b[1]-a[1]]}
-// отряд в пути: members [вид,вариант,отставание,вбок,фаза]
-function party(t,P,s,mem,al,z,moving){if(al<=0)return;const O=[];for(const m of mem){const q=s-m[2];if(q<0||q>1)continue;const p=along(P,q),n=Math.hypot(p[2],p[3])||1;O.push([p[0]-p[3]/n*m[3],p[1]+p[2]/n*m[3],p[2],p[3],m,Math.min(1,q*30)])}
- O.sort((a,b)=>a[1]-b[1]);for(const[x,y,dx,dy,m,e]of O){A(al*e);const cam=m[0][0]=='c',d=cam?2:Math.abs(dx)>Math.abs(dy)*.9?2:dy<0?0:1,fl=d==2&&dx<0?-1:1,f=moving?Math.floor(t*(cam?5:7)+m[4])&3:1;ST(z*fl,0,0,z,x,y);g.drawImage(cam?CML[m[0].slice(1)][m[1]%3][f]:SPR[m[0]][m[1]][d][f],-32,-52,64,64)}ST(1,0,0,1,0,0);A(1)}
 const RC={cara:[[318,262],[332,340],[352,430],[372,520]],flee:[[372,520],[318,610],[372,712],[424,810],[468,915],[508,1050],[556,1180],[640,1240]],mus:[[606,508],[560,556],[508,606],[455,652]],qur:[[655,1240],[612,1130],[566,985],[520,860],[470,745],[448,706]],old:[[372,520],[410,600],[430,665],[480,800],[545,960],[600,1120],[655,1235]]};
 let CAR,MUS,QUR,CNC;
 function setup(L,E){Object.assign(T,{c1:L[3]-.25,sw:L[4]-.25,wells:L[4]+4.2,q1:L[4]+6.4,line:L[6]+1.8,down:L[6]+4.4,asw:L[7]+.2,a1:L[7]+5.4,a2:L[7]+8.6,aEnd:L[7]+9.9,chal:L[8]+.5,ans:L[8]+4.4,ansB:L[8]+8.9,out:L[9]+.4,meet:L[9]+2.6,k1:L[9]+5.0,k2:L[9]+6.0,k3:L[9]+9.3,back:L[10]+.6,adv:L[10]+1.0,hit:L[10]+6.5,um0:L[11]+5.2,um1:L[11]+8.9,jahl:L[12]+2.9,uma:L[12]+6.2,rout:L[12]+7.2});
@@ -48,12 +36,12 @@ function fire(x,y,t,al){if(al<=0)return;A(al);const r=34+4*Math.sin(t*9+x),G=g.c
 function under(t){const L=T.L;CFG.date=(t<L[6]-.28?'':'17 ')+'РАМАЗАН · ҺИЖРИ 2';
  if(t<T.c1){bg(IMG.reg);
   dash(RC.old,1,win(t,L[0]+7.2,L[1]-.2)*.8);
-  const a0=ss(0,6.6,t)*.55+ss(L[0]+6.6,L[1]-.4,t)*.45;if(t<L[2]-.2)party(t,RC.cara,.42+a0*.58,CAR,1,.42,t<L[1]-.4);
-  const m=ss(L[1]+.3,L[2]-.6,t);party(t,RC.mus,.12+m*.62,MUS,win(t,L[1]+.1,T.c1+1),.42,t<L[2]-.6);
-  if(t>=L[2]-.2)party(t,RC.flee,.16+ss(L[2]-.4,L[2]+7.4,t)*.8,CAR.map(q=>[q[0],q[1],q[2]*.36,q[3],q[4]]),1,.42,1);
-  const q=ss(L[2]+3.6,L[2]+5,t)*.32+ss(L[2]+6.7,T.c1+.4,t)*.62;party(t,RC.qur,.2+q,QUR,win(t,L[2]+3.2,T.c1+1),.42,1);return}
- if(t<T.sw){bg(IMG.wadi);const O=CNC.slice().sort((a,b)=>a[1]-b[1]);for(const[x,y,f,v,ph]of O){ST(.62*f,0,0,.62,x,y+Math.sin(t*1.3+ph)*.7);g.drawImage(SPR.m[v][2][1],-32,-52,64,64)}
-  for(const[x,y,v]of[[560,330,0],[592,322,1],[846,332,2],[812,322,0]]){ST(.62*(x>700?-1:1),0,0,.62,x,y);g.drawImage(CML[''][v][1],-32,-52,64,64)}ST(1,0,0,1,0,0);return}
+  const a0=ss(0,6.6,t)*.55+ss(L[0]+6.6,L[1]-.4,t)*.45;if(t<L[2]-.2)party(t,RC.cara,.42+a0*.58,CAR,1,.46,t<L[1]-.4,'r');
+  const m=ss(L[1]+.3,L[2]-.6,t);party(t,RC.mus,.12+m*.62,MUS,win(t,L[1]+.1,T.c1+1),.46,t<L[2]-.6,'g');
+  if(t>=L[2]-.2)party(t,RC.flee,.16+ss(L[2]-.4,L[2]+7.4,t)*.8,CAR.map(q=>[q[0],q[1],q[2]*.36,q[3],q[4]]),1,.46,1,'r');
+  const q=ss(L[2]+3.6,L[2]+5,t)*.32+ss(L[2]+6.7,T.c1+.4,t)*.62;party(t,RC.qur,.2+q,QUR,win(t,L[2]+3.2,T.c1+1),.46,1,'r');return}
+ if(t<T.sw){bg(IMG.wadi);const O=CNC.slice().sort((a,b)=>a[1]-b[1]);for(const[x,y,f,v,ph]of O){ST(.62*f,0,0,.62,x,y+Math.sin(t*1.3+ph)*.7);g.drawImage(outl(SPR.m[v][2][1],'#35e8b4'),-32,-52,64,64)}
+  for(const[x,y,v]of[[560,330,0],[592,322,1],[846,332,2],[812,322,0]]){ST(.62*(x>700?-1:1),0,0,.62,x,y);g.drawImage(outl(CML[''][v][1],'#ffe2b0'),-32,-52,64,64)}ST(1,0,0,1,0,0);return}
  // водоём из камней (хауыз) и засыпанные дальние колодцы
  const h=ss(T.wells+.3,T.wells+2.2,t);if(h>0){A(h);el(g,HX+3,HY+4,33,15,'rgba(20,10,2,.45)');el(g,HX,HY,31,14,'#a8916c');el(g,HX,HY,25,10,'#123f52');el(g,HX-4,HY-1,17*h,5,'#2f7f97');for(let i=0;i<18;i++){const b=i*.349;el(g,HX+Math.cos(b)*28,HY+Math.sin(b)*12,4,2.8,i%2?'#cbb48b':'#8f7a58')}A(1)}
  const a=win(t,L[11]-.4,T.rout,1);if(a>0){const G=g.createRadialGradient(540,740,20,540,740,430);G.addColorStop(0,`rgba(255,240,190,${.42*a*(.9+.1*Math.sin(t*2))})`);G.addColorStop(1,'rgba(255,240,190,0)');g.fillStyle=G;g.fillRect(0,300,W,900)}}
@@ -76,7 +64,7 @@ function fx(t){const L=T.L;if(t<T.sw)return;
 function over(t){const L=T.L,M=(x,y,...r)=>{const[a,b]=at(x,y);mark2(a,b,...r)},G=(x,y,...r)=>{const[a,b]=at(x,y);tag(a,b,...r)},P=a=>a.map(p=>at(...p)),e=T.c1-.35;
  if(t<T.c1){
   G(690,470,'МӘДИНА',null,win(t,.4,e));G(500,690,'БӘДІР',null,Math.max(win(t,1.2,L[1]-.4),win(t,L[2]+1.4,e)));
-  G(330,300,'ШАМ ЖАҒЫ',null,win(t,.6,L[0]+4.4));G(200,1010,'ҚЫЗЫЛ ТЕҢІЗ',null,Math.max(win(t,.4,L[1]-.4),win(t,L[2]+1.4,e)));G(790,1240,'МЕККЕ',null,win(t,L[2]+1.2,e));
+  G(455,285,'ШАМ ЖАҒЫ',null,win(t,.6,L[0]+4.4));G(200,t<L[2]?1010:1200,'ҚЫЗЫЛ ТЕҢІЗ',null,Math.max(win(t,.4,L[1]-.4),win(t,L[2]+1.4,e)));G(790,1240,'МЕККЕ',null,win(t,L[2]+1.2,e));
   {const p=along(RC.cara,.42+(ss(0,6.6,t)*.55+ss(L[0]+6.6,L[1]-.4,t)*.45)*.58);M(p[0],p[1],96,'ҚҰРАЙЫШ КЕРУЕНІ',RED,win(t,L[0]+4.6,L[1]-.3),'Шамнан Меккеге қайтып барады')}
   {const p=along(RC.mus,.12+ss(L[1]+.3,L[2]-.6,t)*.5);M(p[0],p[1],150,'МҰСЫЛМАНДАР',GRN,win(t,L[1]+1.2,L[2]-.5),'≈313 адам · 2 ат · 70 түйе')}
   tag(540,1300,'БІР ТҮЙЕГЕ — ҮШ АДАМ','кезектесіп мінді',win(t,L[1]+8.9,L[2]-.3));

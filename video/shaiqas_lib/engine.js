@@ -35,7 +35,7 @@ function drawUnits(t){
  for(const[u,p]of vis){const cav=u.s=='h'||u.s=='q',mv=Math.hypot(p[2],p[3])>6,fg=!mv&&u.fr&&u.fr(t);let x=p[0],y=p[1]-(u.lift?u.lift(t):0),[dx,dy]=mv?[p[2],p[3]]:u.face(t,x,y);
   const d=Math.abs(dx)>Math.abs(dy)*1.15?2:dy<0?0:1,fl=d==2&&dx<0?-1:1;let f=mv||cav&&fg?Math.floor(t*(cav?11:7)+u.ph)&3:1;
   if(fg&&!cav){const q=(t*1.7+u.ph)%1.6;f=q<.35?4:q<.62?5:f;x+=Math.sin(t*5+u.ph)*1.6}
-  const z=(cav?.8:CFG.scale||.52)*(.95+.1*(u.ph/7));ST(z*fl,0,0,z,x,y+7+(mv&&!cav&&f%2?-.8:0));g.drawImage(SPR[u.s][u.v][d][f],-32,-52,64,64);
+  const z=(cav?.8:CFG.scale||.52)*(.95+.1*(u.ph/7));ST(z*fl,0,0,z,x,y+7+(mv&&!cav&&f%2?-.8:0));{const im=SPR[u.s][u.v][d][f];g.drawImage(CFG.glow?outl(im,u.s=='p'||u.s=='q'?'#e3302a':'#22d6a2'):im,-32,-52,64,64)}
   if(u.fl){ST(1,0,0,1,x,y);seg(g,0,2,0,-30,2,'#2b1a0e');g.fillStyle=u.fl;g.beginPath();g.moveTo(0,-31);for(let i=0;i<=5;i++)g.lineTo(i*4.4,-31+Math.sin(t*7+u.ph+i*.9)*i*.45);for(let i=5;i>=0;i--)g.lineTo(i*4.4,-18+Math.sin(t*7+u.ph+i*.9)*i*.45);g.fill();g.fillStyle='rgba(255,235,170,.75)';g.fillRect(8,-27,4,4)}}
  ST(1,0,0,1,0,0)}
 // камера: CFG.cam(t) -> [приближение 0..1, z, cx, cy]; at() переводит точку карты в точку экрана
