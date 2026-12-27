@@ -76,7 +76,14 @@ def find(lang, date, slot):
     if z:
         return z
     # Ежедневные короткие напоминания (content/napominaniya.json)
-    rem = json.load(open(os.path.join(ROOT, 'content', 'napominaniya.json')))['slots'].get(rem_slot, {})
+    N = json.load(open(os.path.join(ROOT, 'content', 'napominaniya.json')))
+    # 18:00 и 21:30 — круг из 14 дуа, по одной теме в день
+    rot = N.get('rotation', {}).get(rem_slot)
+    if rot and date >= N['rotation_start']:
+        e = rot[(datetime.date.fromisoformat(date) - datetime.date.fromisoformat(N['rotation_start'])).days % len(rot)]
+        if lang in e:
+            return {'slot': slot, 'type': 'text', 'id': e['id'], 'caption': e[lang]}
+    rem = N['slots'].get(rem_slot, {})
     if lang in rem:
         return {'slot': slot, 'type': 'text', 'id': 'rem_' + rem_slot.replace(':', ''), 'caption': rem[lang]}
 
