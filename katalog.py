@@ -67,7 +67,7 @@ def published_keys(lang, now):
     keys, day = set(), since.astimezone(tz).date()
     while day <= now.astimezone(tz).date():
         d = day.isoformat()
-        times = [(t, None) for t in autopost.SLOTS] + [(autopost.AUDIO, 'audio')] + \
+        times = [(t, None) for t in autopost.slots(d)] + [(autopost.AUDIO, 'audio')] + \
                 [(v['time'], 'video_' + v['name']) for v in videos if v['date'] == d]
         for t, kind in times:
             inst = datetime.datetime.fromisoformat(f'{d}T{t}').replace(tzinfo=tz)

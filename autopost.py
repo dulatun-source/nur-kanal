@@ -13,8 +13,17 @@ from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, 'config.json')))
-SLOTS = ['06:30', '07:00', '07:30', '09:00', '10:00', '11:00', '12:30', '13:00', '15:00',
-         '16:00', '16:30', '18:00', '20:00', '21:30', '22:30']
+SLOTS_OLD = ['06:30', '07:00', '07:30', '09:00', '10:00', '11:00', '12:30', '13:00', '15:00',
+             '16:00', '16:30', '18:00', '20:00', '21:30', '22:30']
+# С 28.12.2026 по решению владельца — меньше постов: утренняя карточка, аят дня, салават,
+# вечерний зикр, дуа 18:00, дуа за семью (+ ночное аудио 22:00, ролики и посты о месяцах в 10:00).
+SLOTS_NEW = ['06:30', '09:00', '10:00', '12:30', '16:00', '18:00', '21:30']
+SLOTS_FROM = '2026-12-28'
+SLOTS = SLOTS_NEW
+
+
+def slots(d):
+    return SLOTS_NEW if d >= SLOTS_FROM else SLOTS_OLD
 AUDIO = '22:00'
 MAX_LATE = datetime.timedelta(hours=2)
 
@@ -81,10 +90,10 @@ def main():
             print(f'{key}: уже опубликовано вручную — пропуск'); continue
         if key in posted:
             print(f'{key}: этот слот уже выполнен другим запуском — пропуск'); continue
-        if not dry and pf and (t in SLOTS or t == AUDIO or any(v['date'] == d and v['time'] == t for v in videos)):
+        if not dry and pf and (t in slots(d) or t == AUDIO or any(v['date'] == d and v['time'] == t for v in videos)):
             with open(pf, 'a') as f:
                 f.write(key + '\n')
-        if t in SLOTS:
+        if t in slots(d):
             rc |= run(['post.py', d, t] + langs + flag, dry)
         if t == AUDIO:
             rc |= run(['post_audio.py', d] + langs + flag, dry)
