@@ -1,9 +1,12 @@
 // Ухуд, 3 г. х. (Акрам, гл. 3). Север сверху. Пророк ﷺ на карте не изображается и не отмечается.
 const CFG={title:'УХУД ШАЙҚАСЫ',year:'625 ЖЫЛ',date:'ШӘУУӘЛ · ҺИЖРИ 3',north:'up',scale:.56,
- sides:[{name:'ҚҰРАЙЫШ',n:3000,loss:t=>22*ss(T.hit,T.L[5],t)},{name:'МҰСЫЛМАНДАР',n:700,loss:t=>70*(.12*ss(T.hit,T.L[3],t)+.88*ss(T.rear,T.L[6],t))}],
+ cam:t=>[ss(T.L[2],T.out+.7,t)*(1-ss(T.back0-.6,T.back0+.4,t)),1.85,480,930],
+ gap:t=>[[480,ss(T.out-.6,T.out+.3,t)*(1-ss(T.back0-.4,T.back0+.3,t))]],
+ sides:[{name:t=>t>T.out&&t<T.back0-.2?'ТАЛХА ИБН ӘБУ ТАЛХА':'ҚҰРАЙЫШ',n:3000,loss:t=>22*ss(T.hit,T.L[5],t)},{name:t=>t>T.out&&t<T.back0-.2?'ӘЛИ (р.а.)':'МҰСЫЛМАНДАР',n:700,loss:t=>70*(.12*ss(T.hit,T.L[3],t)+.88*ss(T.rear,T.L[6],t))}],
  card:{date:'625 ЖЫЛ  |  ҺИЖРИ 3 ЖЫЛ',sub:'БҰЙРЫҚҚА БЕРІКТІК САБАҒЫ',arSize:60,ar:['وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنتُمُ','ٱلْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ'],tr:['«Босаңсымаңдар, қайғырмаңдар.','Егер мүмін болсаңдар, сендер үстемсіңдер»'],ref:'«Әли Имран» сүресі, 139-аят',src:'Дереккөз: Ибн Һишам, ат-Табари; А. И. Акрам, «Алланың қылышы»'}};
 const HX=850,HY=790;
-function setup(L,E){Object.assign(T,{climb0:L[1]+.4,climb1:L[1]+4,adv:L[2]+.2,hit:L[2]+2.4,rout:L[2]+7.2,camp:L[3]+1.4,leave:L[3]+2.1,ride:L[4]+3.7,rear:L[4]+7.6,back:L[4]+8.2,press:L[5]+1.2,fall:L[5]+3.2,safe:L[6]+.6,go:L[6]+5});
+function setup(L,E){Object.assign(T,{climb0:L[1]+.4,climb1:L[1]+4,out:L[2]+.4,meet:L[2]+2.1,kill:L[2]+5.3,back0:L[2]+7,adv:L[2]+6.7,hit:L[2]+8.4,rout:L[2]+13,camp:L[3]+1.4,leave:L[3]+2.1,ride:L[4]+3.7,rear:L[4]+7.6,back:L[4]+8.2,press:L[5]+1.2,fall:L[5]+3.2,safe:L[6]+.6,go:L[6]+5});
+ T.D=[{x:480,y:930,my:770,py:1090,t0:T.out,t1:T.meet,t2:T.kill,t3:T.back0,nm:'ӘЛИ (р.а.)',sm:'Әбу Тәліп ұлы',np:'ТАЛХА ИБН ӘБУ ТАЛХА',sp:'Құрайыштың ту ұстаушысы'}];
  const j=(a=6)=>(R()-.5)*a,wav=u=>8*Math.sin(u*7+1)+6*Math.sin(u*17);
  // курайшиты: пехота
  const PC=54,PR=16;for(let r=0;r<PR;r++)for(let q=0;q<PC;q++){const u=q/(PC-1)*2-1,v=r/(PR-1),x=497+u*258+j(),y=1050+v*150+j()+wav(u),jj=R(),rx=475+u*330+j(70),ry=1235+v*110+j(40);
@@ -34,6 +37,7 @@ function under(t){A(1);
  // лагерь курайшитов: шатры
  for(let i=0;i<13;i++){const x=235+i%7*82+(i>6?40:0),y=1262+(i/7|0)*46+hs(i)*12;A(cl((t-T.L[0]-1.5-i*.1)/.4)*.95);g.fillStyle='rgba(20,10,2,.4)';g.beginPath();g.ellipse(x+9,y+6,24,8,0,0,7);g.fill();const c=['#6e2a20','#7d5a35','#54382a'][i%3];g.fillStyle=c;g.beginPath();g.moveTo(x-22,y+4);g.lineTo(x,y-22);g.lineTo(x+22,y+4);g.fill();g.fillStyle='rgba(0,0,0,.35)';g.beginPath();g.moveTo(x,y-22);g.lineTo(x+22,y+4);g.lineTo(x+5,y+4);g.fill()}A(1)}
 function fx(t){const L=T.L,X=(a,b)=>i=>mix(a,b,hs(i));
+ duels(t,T.D);
  dust(t,34,200,740,888,50,.2*win(t,T.hit-.6,T.rout+1,.8));dust(t,26,200,740,1130,120,.22*win(t,T.rout+.5,T.camp+2,.8));
  {const s=(t-T.ride)/3.6;if(s>0&&t<T.press)for(const P of[[[868,1080],[975,960],[990,780],[880,668],[650,760],[480,930]],[[165,1080],[240,905],[560,885],[820,850],[820,850]]]){const p=curve(P,1)[Math.round(cl(s*.9)*60)];dust(t,18,p[0]-60,p[0]+60,p[1]+20,60,.34)}}
  dust(t,40,220,740,1040,240,.2*win(t,T.rear,T.safe,.8));dust(t,30,250,700,820,120,.14*win(t,T.fall+2,T.go,.8));
@@ -45,7 +49,7 @@ function fx(t){const L=T.L,X=(a,b)=>i=>mix(a,b,hs(i));
  volley(t,T.adv+.4,T.rout,10,i=>[mix(230,720,hs(i)),985],i=>[mix(230,720,hs(i)),815],'#e0523c');
  volley(t,T.ride+1.6,T.rear+.6,8,i=>[HX-30+hs(i)*70,HY],i=>[HX-60+hs(i)*160,HY+120],'#3cc7a0');
  volley(t,T.fall+1,T.safe+.6,12,i=>[mix(230,700,hs(i)),960],i=>[mix(380,540,hs(i)),790],'#e0523c')}
-function over(t){const L=T.L,E=TL.end,later='Кейін мұсылман болды (р.а.)';
+function over(t){const L=T.L,E=TL.end,far=1-cl(CFG.cam(t)[0]*4),later='Кейін мұсылман болды (р.а.)';
  // стрелки
  fat(line(660,800,770,800,Math.max(.2,ss(T.climb0,T.climb1,t))),win(t,T.climb0,T.climb1+1)*.95,16);
  {const a=win(t,T.adv,T.hit+.8);for(const x of[300,475,650])fat(line(x,1010,x,930,Math.max(.2,ss(T.adv,T.hit,t))),a*.95,18,'#e8674f')}
@@ -55,19 +59,20 @@ function over(t){const L=T.L,E=TL.end,later='Кейін мұсылман бол�
  route([[200,1020],[270,900],[520,868],[745,840]],ss(T.ride+.4,T.rear,t),win(t,T.ride+.4,T.back+.2),'#e8674f',14);
  {const a=win(t,T.press,T.press+2.6);for(const x of[330,475,620])fat(line(x,1290,x,1205,1),a*.95,20,'#e8674f')}
  route([[450,960],[450,840],[435,690]],ss(T.fall+.6,T.safe,t),win(t,T.fall+.6,T.safe+1.2),undefined,20);
+ duelNames(t,T.D);tag(540,390,'ШАЙҚАС АЛДЫНДАҒЫ ЖЕКПЕ-ЖЕК',null,win(t,T.out+.2,T.back0-.5));
  // местность
  tag(700,420,'УХУД ТАУЫ',null,win(t,.8,L[2]-.2));tag(870,1335,'МӘДИНА ЖАҒЫ',null,win(t,1.2,L[1]-.1));tag(475,1330,'ҚҰРАЙЫШ ҚОСЫНЫ',null,Math.max(win(t,L[0]+6.5,L[1]+3),win(t,L[3]+.3,L[4]+1)));
  // мусульмане
- mark2(HX+6,HY-14,-62,'АБДУЛЛА ИБН ЖҮБӘЙР (р.а.)',GRN,Math.max(win(t,L[1]+4.6,L[2]+.4),win(t,L[3]+4.6,T.ride+1),win(t,T.rear+.8,T.rear+3.6)),t<L[2]+1?'Елу садақшының басшысы':t>T.rear?'Шаһид болды':'Орнында қалды');
+ mark2(HX+6,HY-14,-62,'АБДУЛЛА ИБН ЖҮБӘЙР (р.а.)',GRN,Math.max(win(t,L[1]+4.6,L[2]+.1),win(t,L[3]+4.6,T.ride+1),win(t,T.rear+.8,T.rear+3.6)),t<L[2]+1?'Елу садақшының басшысы':t>T.rear?'Шаһид болды':'Орнында қалды');
  tag(850,905,'САДАҚШЫЛАР ТӨБЕСІ',null,Math.max(win(t,L[1]+.6,L[2]),win(t,L[3]+.2,L[4]-.2)));
  mark2(330,775,-60,'МҰСҒАБ ИБН УМАЙР (р.а.)',GRN,win(t,L[1]+1,L[2]-.1),'Мұсылмандардың ту ұстаушысы');
- {const a=win(t,L[2]+1.3,T.rout+.2),y=mix(790,868,ss(T.adv,T.rout,t));mark2(250,y,-78,'ХАМЗА (р.а.)',GRN,a);mark2(460,y,-128,'ӘЛИ (р.а.)',GRN,a);mark2(665,y,-78,'ӘБУ ДУЖАНА (р.а.)',GRN,a)}
+ {const a=win(t,T.adv+.6,T.rout+.2),y=mix(790,868,ss(T.adv,T.rout,t));mark2(250,y,-78,'ХАМЗА (р.а.)',GRN,a);mark2(460,y,-128,'ӘЛИ (р.а.)',GRN,a);mark2(665,y,-78,'ӘБУ ДУЖАНА (р.а.)',GRN,a)}
  {const a=win(t,T.fall+.4,T.safe+.6),s=ss(T.fall+1.6,T.safe+1.4,t);mark2(mix(540,470,s),mix(850,640,s),mix(-150,-72,s),'ТАЛХА ИБН УБАЙДУЛЛА (р.а.)',GRN,a,'Пайғамбарымызды ﷺ қорғады')}
  tag(455,755,'ХАМЗА · МҰСҒАБ (р.а.)','Ухуд шаһидтері',win(t,L[6]+1.9,L[6]+7));
  // курайшиты
- {const a=win(t,L[0]+6.6,L[2]+.8);mark2(497,1125,-122,'ӘБУ СУФИЯН',RED,a,t<L[1]+.4?'Құрайыш қолбасшысы':later);
+ {const a=win(t,L[0]+6.6,L[2]+.1);mark2(497,1125,-122,'ӘБУ СУФИЯН',RED,a,t<L[1]+.4?'Құрайыш қолбасшысы':later);
   mark2(165,1080,78,'ИКРИМА',RED,a,later)}
- {const early=win(t,L[0]+6.6,T.ride+.6),two=win(t,T.press+1,T.go+.3);
+ {const early=far*win(t,L[0]+6.6,T.ride+.6),two=win(t,T.press+1,T.go+.3);
   mark2(868,1080,90,'ХАЛИД ИБН УӘЛИД',RED,early,t<L[4]?later:'Әлі мұсылман болмаған еді',24);
   mark2(mix(700,775,ss(T.press+1.4,T.safe,t)),mix(960,948,ss(T.press+1.4,T.safe,t)),92,'ХАЛИД ИБН УӘЛИД',RED,two*(t<L[6]+1?1:cl((L[6]+1.6-t)/.4)),null,24)}
  {const a=win(t,T.ride+.5,T.rear+.25);if(a>0){const p=pos(T.kh,t);mark2(p[0],p[1],-96,'ХАЛИД ИБН УӘЛИД',RED,a,null,24)}}

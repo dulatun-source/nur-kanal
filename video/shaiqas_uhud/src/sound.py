@@ -1,4 +1,5 @@
-adv,hit,rout=L[2]+.2,L[2]+2.4,L[2]+7.2
+adv,hit,rout=L[2]+6.7,L[2]+8.4,L[2]+13
+horn(L[2]+.1);swords(L[2]+2.1,L[2]+5.3,2.6,.024)
 ride,rear,press,fall,safe=L[4]+3.7,L[4]+7.6,L[5]+1.2,L[5]+3.2,L[6]+.6
 march(L[0]+3,L[0]+7.5);march(L[1]+.6,L[1]+4,.03,3);march(adv,hit,.06,6);march(press-.8,press+1,.06,6)
 roar([(0,0),(hit-1,0),(hit+.5,.032),(rout,.03),(rout+2,.008),(ride,.006),(rear,.03),(press+1,.042),(safe,.03),(safe+3,.004),(E,0)])
