@@ -1172,6 +1172,94 @@
   "w5d7_night": [
    "uyqu",
    "kasallik"
+  ],
+  "dua_gam": [
+   "gam",
+   "xavotir"
+  ],
+  "dua_ogriq": [
+   "kasallik"
+  ],
+  "dua_qorquv_odam": [
+   "himoya",
+   "xavotir"
+  ],
+  "dua_gazab": [
+   "qalb",
+   "odob"
+  ],
+  "dua_yoqotish": [
+   "sabr",
+   "gam"
+  ],
+  "dua_yunus": [
+   "muammo",
+   "istigfor"
+  ],
+  "dua_hasbuna": [
+   "himoya",
+   "xavotir"
+  ],
+  "dua_imtihon": [
+   "ilm",
+   "ish"
+  ],
+  "dua_rizq": [
+   "rizq",
+   "ish"
+  ],
+  "dua_iymon": [
+   "qalb"
+  ],
+  "dua_himoya": [
+   "himoya"
+  ],
+  "dua_ota_ona": [
+   "oila"
+  ],
+  "dua_magfirat_ota_ona": [
+   "oila",
+   "istigfor"
+  ],
+  "dua_namozli_farzand": [
+   "farzand"
+  ],
+  "dua_solih_farzand": [
+   "farzand"
+  ],
+  "dua_farzand_kutish": [
+   "farzand"
+  ],
+  "dua_shukr_zurriyot": [
+   "shukr",
+   "farzand"
+  ],
+  "dua_yangi_oila": [
+   "oila"
+  ],
+  "dua_bola_himoya": [
+   "farzand",
+   "himoya"
+  ],
+  "dua_vafot_etgan": [
+   "oxirat",
+   "oila"
+  ],
+  "dua_qarindosh": [
+   "oila",
+   "qalb"
+  ],
+  "dua_bemor": [
+   "kasallik",
+   "oila"
+  ],
+  "dua_tinchlik": [
+   "oila",
+   "himoya"
+  ],
+  "dua_uydagilar": [
+   "oila",
+   "istigfor"
   ]
  }
 }
