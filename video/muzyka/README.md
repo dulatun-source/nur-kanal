@@ -4,7 +4,7 @@
 
 | № | Файл | Где использован |
 |---|------|-----------------|
-| 1 | 1_emotional_humming.m4a (Emotional Humming — Nasheed) | «Джума» (11.12.2026), все 4 языка |
+| 1 | 1_emotional_humming.m4a (Emotional Humming — Nasheed) | «Джума» (11.12.2026), все 4 языка; «Уәләжа шайқасы» (27.12.2026, kz) |
 | 2 | 2_jannah_ali_gashi.m4a (NASHEED (JANNAH) — Ali Gashi) | следующий ролик |
 | 3 | 3_juma_zima.m4a (из присланного ролика «Жұма мүбәрак», 12 с) | короткие поздравления с джумой (11.12.2026) |
 
