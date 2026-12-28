@@ -49,7 +49,7 @@ function token(x,y,m,ang,al,flash,t){if(al<=0)return;const[c1,c2,c3]=m?['#37d6b0
  g.lineCap='round';seg(g,s*3,0,s*17,-50,3.4,'#2b1a0e');seg(g,s*3,0,s*17,-50,1.6,'#8a6236');                 // древко и стяг
  const X=s*17,Y=-50,n=9;g.beginPath();for(let i=0;i<=n;i++)g.lineTo(X+s*i*4.6,Y+i*.8+Math.sin(t*6-i*.75)*i*.42);for(let i=n;i>=0;i--)g.lineTo(X-s*5+s*i*4.6,Y+25+i*.8+Math.sin(t*6-i*.75)*i*.42);g.closePath();
  let G=g.createLinearGradient(X,Y,X+s*42,Y+26);G.addColorStop(0,c2);G.addColorStop(.45,c1);G.addColorStop(1,c2);g.fillStyle=G;g.fill();g.lineWidth=1.2;g.strokeStyle='rgba(255,240,205,.6)';g.stroke();
- g.save();g.rotate(ang);g.lineCap='butt';seg(g,8,0,45,0,5.4,'#1b1712');seg(g,8,0,44,0,3.6,'#dfe4e6');seg(g,8,-.8,44,-.8,1.2,'#fff');seg(g,20,-6,20,6,3.4,'#c79a4b');g.restore();                    // меч
+ if(ang!=null){g.save();g.rotate(ang);g.lineCap='butt';seg(g,8,0,45,0,5.4,'#1b1712');seg(g,8,0,44,0,3.6,'#dfe4e6');seg(g,8,-.8,44,-.8,1.2,'#fff');seg(g,20,-6,20,6,3.4,'#c79a4b');g.restore()}                    // меч
  G=g.createRadialGradient(-5,-6,1,0,0,R0);G.addColorStop(0,c1);G.addColorStop(.62,c2);G.addColorStop(1,c3);g.fillStyle=G;g.beginPath();g.arc(0,0,R0,0,7);g.fill();g.lineWidth=2.6;g.strokeStyle='#d8b06a';g.stroke();
  g.lineWidth=1;g.strokeStyle='rgba(255,235,190,.55)';g.beginPath();g.arc(0,0,R0*.62,0,7);g.stroke();g.fillStyle='#f0d9a4';for(let i=0;i<10;i++){const b=i*.6283;g.beginPath();g.arc(Math.cos(b)*R0*.81,Math.sin(b)*R0*.81,1.15,0,7);g.fill()}
  G=g.createRadialGradient(-1.5,-1.5,0,0,0,5);G.addColorStop(0,'#fff4d2');G.addColorStop(1,'#a87a35');g.fillStyle=G;g.beginPath();g.arc(0,0,4.6,0,7);g.fill();
@@ -68,7 +68,7 @@ function duelNames(t,list){for(const d of list){const a=Math.min(cl((t-(d.tm||d.
   box(d.nm,d.sm,GRN,Y+42,a*(d.go&&t>d.go[0]?cl((d.go[0]+.4-t)/.4):1));box(d.np,d.sp,RED,Y+(d.sm?110:88),a*cl((d.t2+1-t)/.4))}}
 window.draw=function(t){const L=T.L,E=TL.end;g.setTransform(1,0,0,1,0,0);A(1);g.fillStyle='#000';g.fillRect(0,0,W,H);camera(t);ST(1,0,0,1,0,0);g.drawImage(BG,0,0);under(t);drawUnits(t);fx(t);A(1);g.setTransform(1,0,0,1,0,0);over(t);A(1);
  g.strokeStyle='rgba(255,255,255,.55)';g.lineWidth=3;for(const[x,y,a,b]of[[24,322,1,1],[1056,322,-1,1],[24,1385,1,-1],[1056,1385,-1,-1]]){g.beginPath();g.moveTo(x+a*34,y);g.lineTo(x,y);g.lineTo(x,y+b*34);g.stroke()}
- A(.9);txt('СОЛТҮСТІК',34,1349,19);g.save();g.translate(CFG.north=='up'?205:222,1342);if(CFG.north=='up')g.rotate(-Math.PI/2);g.strokeStyle=g.fillStyle='#fff';g.lineWidth=3;g.beginPath();g.moveTo(-26,0);g.lineTo(12,0);g.stroke();g.beginPath();g.moveTo(26,0);g.lineTo(9,-9);g.lineTo(9,9);g.fill();g.restore();A(1);
+ A(.9);txt('СОЛТҮСТІК',34,1349,19);g.save();g.translate(CFG.north=='up'?205:222,1342);{const na=CFG.northA&&CFG.northA(t);g.rotate(na!=null?na:CFG.north=='up'?-Math.PI/2:0)}g.strokeStyle=g.fillStyle='#fff';g.lineWidth=3;g.beginPath();g.moveTo(-26,0);g.lineTo(12,0);g.stroke();g.beginPath();g.moveTo(26,0);g.lineTo(9,-9);g.lineTo(9,9);g.fill();g.restore();A(1);
  // шапка
  let G=g.createLinearGradient(0,255,0,320);G.addColorStop(0,'#050508');G.addColorStop(1,'rgba(5,5,8,0)');g.fillStyle='#050508';g.fillRect(0,0,W,256);g.fillStyle=G;g.fillRect(0,255,W,65);
  const mono='"DejaVu Sans Mono"';if(t%1.2<.8){g.fillStyle='#e23b3b';g.beginPath();g.arc(44,42,11,0,7);g.fill()}txt('REC',66,51,24,'#e8e8e8','left','bold',mono);txt(`00:0${t/60|0}:${String(t%60|0).padStart(2,0)}`,150,51,24,'#e8e8e8','left','bold',mono);
