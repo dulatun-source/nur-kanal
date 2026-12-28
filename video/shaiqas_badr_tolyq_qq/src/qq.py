@@ -127,6 +127,8 @@ def rep(m):
     if not re.search('[А-Яа-яӘҒҚҢӨҰҮҺІәғқңөұүһі]',v):return m[0]
     assert v in D,v;used.add(v);return "'"+D[v]+"'"
 s='\n'.join(l if l.lstrip().startswith('//') else re.sub(r"'([^'\n]*)'",rep,l) for l in s.split('\n'))
+for a,b in (('a1:L[7]+5.4','a1:L[7]+4.6'),('a2:L[7]+8.6','a2:L[7]+7.1'),('aEnd:L[7]+9.9','aEnd:L[7]+8.2')):
+    assert a in s;s=s.replace(a,b)  # фраза об Асўаде короче казахской
 s=s.replace('G(500,1365,','G(835,1365,')  # не под именем Абу Джахля
 s=s.replace("'':'17 ')","'':'17-')")
 assert not set(D)-used,set(D)-used
