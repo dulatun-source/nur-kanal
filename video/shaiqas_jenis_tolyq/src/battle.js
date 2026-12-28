@@ -76,6 +76,8 @@ function setup(L,E){Object.assign(T,{E,b:L[1]-.25,c:L[2]-.25,d:sn(2,1)-.2,e:L[3]
  // u: Мараш
  const u0=T.u,u1=sn(14,1),u2=sn(14,2);bx('u',545,980,80,16,26,30,i=>({s:'h'}),(x,y,i)=>[[-9,x,y+260],[u0+J0(i)*.5,x,y+200],[u0+1.7+J0(i),x,y]]);T.uk=one('u',[[-9,545,1130],[u0,545,1090],[u0+1.7,545,925]],{s:'h',v:1,face:UP});
  for(let i=0;i<10;i++){const s=i%2?1:-1;one('u',[[-9,540,HD],[u1-1+i*.1,540,HD],[u1-.99+i*.1,540,838],[u1+.6+i*.1,540+s*(36+(i>>1)*24),872]],{s:'p',v:i%3,face:DN})}
+ // мгновенные перестановки — строго между кадрами
+ for(const k in UL)for(const u of UL[k])for(let i=0;i<u.k.length-1;i++)if(u.k[i+1][0]-u.k[i][0]<.02)u.k[i][0]=u.k[i+1][0]-1e-6;
 }
 function halo(x,y,r,c,a){if(a<=0)return;A(1);const G=g.createRadialGradient(x,y,4,x,y,r);G.addColorStop(0,`rgba(${c},${a})`);G.addColorStop(1,`rgba(${c},0)`);g.fillStyle=G;g.fillRect(x-r,y-r,2*r,2*r)}
 function dash(P,s,al,c='#ffb0a4',w=5){if(al<=0)return;const o=curve(P,Math.max(.03,s));A(al);g.lineCap='round';for(const[k,q]of[[w+4,'rgba(0,0,0,.5)'],[w,c]]){g.strokeStyle=q;g.lineWidth=k;g.setLineDash([13,13]);g.beginPath();o.forEach(p=>g.lineTo(p[0],p[1]));g.stroke()}g.setLineDash([]);g.lineCap='butt';A(1)}
