@@ -3,3 +3,4 @@ __pycache__/
 *.zip
 node_modules/
 _card.html
+_slide.html
