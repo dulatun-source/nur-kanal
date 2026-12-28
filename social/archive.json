@@ -1,837 +1,828 @@
 [
-{
-"id": "oy_rajab_2",
-"src_date": "2026-12-17",
-"src_slot": "10:00",
-"date": "2026-12-29",
-"time": "07:30"
-},
-{
-"id": "oy_rajab_3",
-"src_date": "2026-12-21",
-"src_slot": "10:00",
-"date": "2026-12-29",
-"time": "11:00"
-},
-{
-"id": "oy_rajab_4",
-"src_date": "2026-12-28",
-"src_slot": "10:00",
-"date": "2026-12-29",
-"time": "14:00"
-},
-{
-"id": "d1_ayah",
-"src_date": "2026-12-11",
-"src_slot": "09:00",
-"date": "2026-12-29",
-"time": "15:00"
-},
-{
-"id": "d1_evening",
-"src_date": "2026-12-11",
-"src_slot": "16:30",
-"date": "2026-12-29",
-"time": "17:00"
-},
-{
-"id": "dua_uyut",
-"src_date": "2026-12-11",
-"src_slot": "19:00",
-"folder": "video/dua_uyut",
-"name": "dua_uyut",
-"date": "2026-12-29",
-"time": "22:30"
-},
-{
-"id": "rem_0700",
-"src_date": "2026-12-10",
-"src_slot": "07:00",
-"date": "2026-12-30",
-"time": "07:30"
-},
-{
-"id": "zikr_tong",
-"src_date": "2026-12-10",
-"src_slot": "07:30",
-"date": "2026-12-30",
-"time": "11:00"
-},
-{
-"id": "d1_story",
-"src_date": "2026-12-11",
-"src_slot": "20:00",
-"date": "2026-12-30",
-"time": "14:00"
-},
-{
-"id": "d2_ayah",
-"src_date": "2026-12-12",
-"src_slot": "09:00",
-"date": "2026-12-30",
-"time": "15:00"
-},
-{
-"id": "d1_night",
-"src_date": "2026-12-11",
-"src_slot": "22:30",
-"date": "2026-12-30",
-"time": "17:00"
-},
-{
-"id": "d2_gibat",
-"src_date": "2026-12-12",
-"src_slot": "13:00",
-"date": "2026-12-30",
-"time": "22:30"
-},
-{
-"id": "d1_morning",
-"src_date": "2026-12-11",
-"src_slot": "06:30",
-"date": "2026-12-31",
-"time": "07:30"
-},
-{
-"id": "d2_morning",
-"src_date": "2026-12-12",
-"src_slot": "06:30",
-"date": "2026-12-31",
-"time": "11:00"
-},
-{
-"id": "d2_hadith",
-"src_date": "2026-12-12",
-"src_slot": "20:00",
-"date": "2026-12-31",
-"time": "14:00"
-},
-{
-"id": "d3_ayah",
-"src_date": "2026-12-13",
-"src_slot": "09:00",
-"date": "2026-12-31",
-"time": "15:00"
-},
-{
-"id": "d2_evening",
-"src_date": "2026-12-12",
-"src_slot": "16:30",
-"date": "2026-12-31",
-"time": "17:00"
-},
-{
-"id": "d2_night",
-"src_date": "2026-12-12",
-"src_slot": "22:30",
-"date": "2026-12-31",
-"time": "22:30"
-},
-{
-"id": "d1_jumua",
-"src_date": "2026-12-11",
-"src_slot": "11:00",
-"date": "2027-01-01",
-"time": "07:30"
-},
-{
-"id": "d3_morning",
-"src_date": "2026-12-13",
-"src_slot": "06:30",
-"date": "2027-01-01",
-"time": "11:00"
-},
-{
-"id": "d3_gaze",
-"src_date": "2026-12-13",
-"src_slot": "13:00",
-"date": "2027-01-01",
-"time": "14:00"
-},
-{
-"id": "d3_story",
-"src_date": "2026-12-13",
-"src_slot": "20:00",
-"date": "2027-01-01",
-"time": "15:00"
-},
-{
-"id": "d3_evening",
-"src_date": "2026-12-13",
-"src_slot": "16:30",
-"date": "2027-01-01",
-"time": "17:00"
-},
-{
-"id": "d3_night",
-"src_date": "2026-12-13",
-"src_slot": "22:30",
-"date": "2027-01-01",
-"time": "22:30"
-},
-{
-"id": "d4_morning",
-"src_date": "2026-12-14",
-"src_slot": "06:30",
-"date": "2027-01-02",
-"time": "07:30"
-},
-{
-"id": "d4_ayah",
-"src_date": "2026-12-14",
-"src_slot": "09:00",
-"date": "2027-01-02",
-"time": "11:00"
-},
-{
-"id": "d4_speech",
-"src_date": "2026-12-14",
-"src_slot": "13:00",
-"date": "2027-01-02",
-"time": "14:00"
-},
-{
-"id": "d4_story",
-"src_date": "2026-12-14",
-"src_slot": "20:00",
-"date": "2027-01-02",
-"time": "15:00"
-},
-{
-"id": "d4_evening",
-"src_date": "2026-12-14",
-"src_slot": "16:30",
-"date": "2027-01-02",
-"time": "17:00"
-},
-{
-"id": "d4_night",
-"src_date": "2026-12-14",
-"src_slot": "22:30",
-"date": "2027-01-02",
-"time": "22:30"
-},
-{
-"id": "d5_morning",
-"src_date": "2026-12-15",
-"src_slot": "06:30",
-"date": "2027-01-03",
-"time": "07:30"
-},
-{
-"id": "d5_ayah",
-"src_date": "2026-12-15",
-"src_slot": "09:00",
-"date": "2027-01-03",
-"time": "11:00"
-},
-{
-"id": "d5_senses",
-"src_date": "2026-12-15",
-"src_slot": "13:00",
-"date": "2027-01-03",
-"time": "14:00"
-},
-{
-"id": "d5_hadith",
-"src_date": "2026-12-15",
-"src_slot": "20:00",
-"date": "2027-01-03",
-"time": "15:00"
-},
-{
-"id": "d5_evening",
-"src_date": "2026-12-15",
-"src_slot": "16:30",
-"date": "2027-01-03",
-"time": "17:00"
-},
-{
-"id": "d5_night",
-"src_date": "2026-12-15",
-"src_slot": "22:30",
-"date": "2027-01-03",
-"time": "22:30"
-},
-{
-"id": "d6_morning",
-"src_date": "2026-12-16",
-"src_slot": "06:30",
-"date": "2027-01-04",
-"time": "07:30"
-},
-{
-"id": "d6_ayah",
-"src_date": "2026-12-16",
-"src_slot": "09:00",
-"date": "2027-01-04",
-"time": "11:00"
-},
-{
-"id": "d6_anxiety",
-"src_date": "2026-12-16",
-"src_slot": "13:00",
-"date": "2027-01-04",
-"time": "14:00"
-},
-{
-"id": "d6_hadith",
-"src_date": "2026-12-16",
-"src_slot": "20:00",
-"date": "2027-01-04",
-"time": "15:00"
-},
-{
-"id": "d6_evening",
-"src_date": "2026-12-16",
-"src_slot": "16:30",
-"date": "2027-01-04",
-"time": "17:00"
-},
-{
-"id": "ne_odin",
-"src_date": "2026-12-16",
-"src_slot": "21:00",
-"folder": "video/ne_odin",
-"name": "ne_odin",
-"date": "2027-01-04",
-"time": "22:30"
-},
-{
-"id": "d7_morning",
-"src_date": "2026-12-17",
-"src_slot": "06:30",
-"date": "2027-01-05",
-"time": "07:30"
-},
-{
-"id": "d7_ayah",
-"src_date": "2026-12-17",
-"src_slot": "09:00",
-"date": "2027-01-05",
-"time": "11:00"
-},
-{
-"id": "d7_majlis",
-"src_date": "2026-12-17",
-"src_slot": "13:00",
-"date": "2027-01-05",
-"time": "14:00"
-},
-{
-"id": "d7_hadith",
-"src_date": "2026-12-17",
-"src_slot": "20:00",
-"date": "2027-01-05",
-"time": "15:00"
-},
-{
-"id": "d6_night",
-"src_date": "2026-12-16",
-"src_slot": "22:30",
-"date": "2027-01-05",
-"time": "17:00"
-},
-{
-"id": "d7_evening",
-"src_date": "2026-12-17",
-"src_slot": "16:30",
-"date": "2027-01-05",
-"time": "22:30"
-},
-{
-"id": "w2d1_morning",
-"src_date": "2026-12-18",
-"src_slot": "06:30",
-"date": "2027-01-06",
-"time": "07:30"
-},
-{
-"id": "w2d1_ayah",
-"src_date": "2026-12-18",
-"src_slot": "09:00",
-"date": "2027-01-06",
-"time": "11:00"
-},
-{
-"id": "w2d1_story",
-"src_date": "2026-12-18",
-"src_slot": "20:00",
-"date": "2027-01-06",
-"time": "14:00"
-},
-{
-"id": "w2d2_ayah",
-"src_date": "2026-12-19",
-"src_slot": "09:00",
-"date": "2027-01-06",
-"time": "15:00"
-},
-{
-"id": "d7_night",
-"src_date": "2026-12-17",
-"src_slot": "22:30",
-"date": "2027-01-06",
-"time": "17:00"
-},
-{
-"id": "w2d1_evening",
-"src_date": "2026-12-18",
-"src_slot": "16:30",
-"date": "2027-01-06",
-"time": "22:30"
-},
-{
-"id": "w2d2_morning",
-"src_date": "2026-12-19",
-"src_slot": "06:30",
-"date": "2027-01-07",
-"time": "07:30"
-},
-{
-"id": "w2d2_rich",
-"src_date": "2026-12-19",
-"src_slot": "13:00",
-"date": "2027-01-07",
-"time": "11:00"
-},
-{
-"id": "w2d2_story",
-"src_date": "2026-12-19",
-"src_slot": "20:00",
-"date": "2027-01-07",
-"time": "14:00"
-},
-{
-"id": "w2d3_ayah",
-"src_date": "2026-12-20",
-"src_slot": "09:00",
-"date": "2027-01-07",
-"time": "15:00"
-},
-{
-"id": "w2d1_night",
-"src_date": "2026-12-18",
-"src_slot": "22:30",
-"date": "2027-01-07",
-"time": "17:00"
-},
-{
-"id": "w2d2_evening",
-"src_date": "2026-12-19",
-"src_slot": "16:30",
-"date": "2027-01-07",
-"time": "22:30"
-},
-{
-"id": "juma_pozdr",
-"src_date": "2026-12-18",
-"src_slot": "08:00",
-"folder": "video/juma_pozdr",
-"name": "juma_pozdr",
-"date": "2027-01-08",
-"time": "07:30"
-},
-{
-"id": "w2d1_jumua",
-"src_date": "2026-12-18",
-"src_slot": "11:00",
-"date": "2027-01-08",
-"time": "11:00"
-},
-{
-"id": "w2d3_debt",
-"src_date": "2026-12-20",
-"src_slot": "13:00",
-"date": "2027-01-08",
-"time": "14:00"
-},
-{
-"id": "dua_20dek",
-"src_date": "2026-12-20",
-"src_slot": "19:00",
-"folder": "video/dua_20dek",
-"name": "dua_20dek",
-"date": "2027-01-08",
-"time": "15:00"
-},
-{
-"id": "w2d2_night",
-"src_date": "2026-12-19",
-"src_slot": "22:30",
-"date": "2027-01-08",
-"time": "17:00"
-},
-{
-"id": "w2d3_evening",
-"src_date": "2026-12-20",
-"src_slot": "16:30",
-"date": "2027-01-08",
-"time": "22:30"
-},
-{
-"id": "w2d3_morning",
-"src_date": "2026-12-20",
-"src_slot": "06:30",
-"date": "2027-01-09",
-"time": "07:30"
-},
-{
-"id": "w2d3_hadith",
-"src_date": "2026-12-20",
-"src_slot": "20:00",
-"date": "2027-01-09",
-"time": "11:00"
-},
-{
-"id": "w2d4_ayah",
-"src_date": "2026-12-21",
-"src_slot": "09:00",
-"date": "2027-01-09",
-"time": "14:00"
-},
-{
-"id": "w2d4_world",
-"src_date": "2026-12-21",
-"src_slot": "13:00",
-"date": "2027-01-09",
-"time": "15:00"
-},
-{
-"id": "w2d3_night",
-"src_date": "2026-12-20",
-"src_slot": "22:30",
-"date": "2027-01-09",
-"time": "17:00"
-},
-{
-"id": "w2d4_evening",
-"src_date": "2026-12-21",
-"src_slot": "16:30",
-"date": "2027-01-09",
-"time": "22:30"
-},
-{
-"id": "w2d4_morning",
-"src_date": "2026-12-21",
-"src_slot": "06:30",
-"date": "2027-01-10",
-"time": "07:30"
-},
-{
-"id": "w2d4_story",
-"src_date": "2026-12-21",
-"src_slot": "20:00",
-"date": "2027-01-10",
-"time": "11:00"
-},
-{
-"id": "w2d5_ayah",
-"src_date": "2026-12-22",
-"src_slot": "09:00",
-"date": "2027-01-10",
-"time": "14:00"
-},
-{
-"id": "yengillik",
-"src_date": "2026-12-22",
-"src_slot": "10:00",
-"folder": "video/yengillik",
-"name": "yengillik",
-"date": "2027-01-10",
-"time": "15:00"
-},
-{
-"id": "w2d4_night",
-"src_date": "2026-12-21",
-"src_slot": "22:30",
-"date": "2027-01-10",
-"time": "17:00"
-},
-{
-"id": "w2d5_best",
-"src_date": "2026-12-22",
-"src_slot": "13:00",
-"date": "2027-01-10",
-"time": "22:30"
-},
-{
-"id": "w2d5_morning",
-"src_date": "2026-12-22",
-"src_slot": "06:30",
-"date": "2027-01-11",
-"time": "07:30"
-},
-{
-"id": "w2d5_hadith",
-"src_date": "2026-12-22",
-"src_slot": "20:00",
-"date": "2027-01-11",
-"time": "11:00"
-},
-{
-"id": "w2d6_ayah",
-"src_date": "2026-12-23",
-"src_slot": "09:00",
-"date": "2027-01-11",
-"time": "14:00"
-},
-{
-"id": "w2d6_pain",
-"src_date": "2026-12-23",
-"src_slot": "13:00",
-"date": "2027-01-11",
-"time": "15:00"
-},
-{
-"id": "w2d5_evening",
-"src_date": "2026-12-22",
-"src_slot": "16:30",
-"date": "2027-01-11",
-"time": "17:00"
-},
-{
-"id": "w2d5_night",
-"src_date": "2026-12-22",
-"src_slot": "22:30",
-"date": "2027-01-11",
-"time": "22:30"
-},
-{
-"id": "w2d6_morning",
-"src_date": "2026-12-23",
-"src_slot": "06:30",
-"date": "2027-01-12",
-"time": "07:30"
-},
-{
-"id": "w2d6_story",
-"src_date": "2026-12-23",
-"src_slot": "20:00",
-"date": "2027-01-12",
-"time": "11:00"
-},
-{
-"id": "w2d7_ayah",
-"src_date": "2026-12-24",
-"src_slot": "09:00",
-"date": "2027-01-12",
-"time": "14:00"
-},
-{
-"id": "w2d7_birds",
-"src_date": "2026-12-24",
-"src_slot": "13:00",
-"date": "2027-01-12",
-"time": "15:00"
-},
-{
-"id": "w2d6_evening",
-"src_date": "2026-12-23",
-"src_slot": "16:30",
-"date": "2027-01-12",
-"time": "17:00"
-},
-{
-"id": "w2d6_night",
-"src_date": "2026-12-23",
-"src_slot": "22:30",
-"date": "2027-01-12",
-"time": "22:30"
-},
-{
-"id": "w2d7_morning",
-"src_date": "2026-12-24",
-"src_slot": "06:30",
-"date": "2027-01-13",
-"time": "07:30"
-},
-{
-"id": "w3d1_morning",
-"src_date": "2026-12-25",
-"src_slot": "06:30",
-"date": "2027-01-13",
-"time": "11:00"
-},
-{
-"id": "w3d1_ayah",
-"src_date": "2026-12-25",
-"src_slot": "09:00",
-"date": "2027-01-13",
-"time": "14:00"
-},
-{
-"id": "w3d1_story",
-"src_date": "2026-12-25",
-"src_slot": "20:00",
-"date": "2027-01-13",
-"time": "15:00"
-},
-{
-"id": "w2d7_evening",
-"src_date": "2026-12-24",
-"src_slot": "16:30",
-"date": "2027-01-13",
-"time": "17:00"
-},
-{
-"id": "w2d7_night",
-"src_date": "2026-12-24",
-"src_slot": "22:30",
-"date": "2027-01-13",
-"time": "22:30"
-},
-{
-"id": "w2d7_friday",
-"src_date": "2026-12-24",
-"src_slot": "20:00",
-"date": "2027-01-14",
-"time": "07:30"
-},
-{
-"id": "w3d2_morning",
-"src_date": "2026-12-26",
-"src_slot": "06:30",
-"date": "2027-01-14",
-"time": "11:00"
-},
-{
-"id": "w3d2_ayah",
-"src_date": "2026-12-26",
-"src_slot": "09:00",
-"date": "2027-01-14",
-"time": "14:00"
-},
-{
-"id": "w3d2_hand",
-"src_date": "2026-12-26",
-"src_slot": "13:00",
-"date": "2027-01-14",
-"time": "15:00"
-},
-{
-"id": "w3d1_evening",
-"src_date": "2026-12-25",
-"src_slot": "16:30",
-"date": "2027-01-14",
-"time": "17:00"
-},
-{
-"id": "w3d1_night",
-"src_date": "2026-12-25",
-"src_slot": "22:30",
-"date": "2027-01-14",
-"time": "22:30"
-},
-{
-"id": "juma_25dek",
-"src_date": "2026-12-25",
-"src_slot": "08:00",
-"folder": "video/juma_25dek",
-"name": "juma_25dek",
-"date": "2027-01-15",
-"time": "07:30"
-},
-{
-"id": "w3d1_jumua",
-"src_date": "2026-12-25",
-"src_slot": "11:00",
-"date": "2027-01-15",
-"time": "11:00"
-},
-{
-"id": "w3d2_story",
-"src_date": "2026-12-26",
-"src_slot": "20:00",
-"date": "2027-01-15",
-"time": "14:00"
-},
-{
-"id": "w3d3_ayah",
-"src_date": "2026-12-27",
-"src_slot": "09:00",
-"date": "2027-01-15",
-"time": "15:00"
-},
-{
-"id": "w3d2_evening",
-"src_date": "2026-12-26",
-"src_slot": "16:30",
-"date": "2027-01-15",
-"time": "17:00"
-},
-{
-"id": "w3d2_night",
-"src_date": "2026-12-26",
-"src_slot": "22:30",
-"date": "2027-01-15",
-"time": "22:30"
-},
-{
-"id": "w3d3_morning",
-"src_date": "2026-12-27",
-"src_slot": "06:30",
-"date": "2027-01-16",
-"time": "07:30"
-},
-{
-"id": "dunyo",
-"src_date": "2026-12-27",
-"src_slot": "10:00",
-"folder": "video/dunyo",
-"name": "dunyo",
-"date": "2027-01-16",
-"time": "11:00"
-},
-{
-"id": "w3d3_two",
-"src_date": "2026-12-27",
-"src_slot": "13:00",
-"date": "2027-01-16",
-"time": "14:00"
-},
-{
-"id": "w3d3_hadith",
-"src_date": "2026-12-27",
-"src_slot": "20:00",
-"date": "2027-01-16",
-"time": "15:00"
-},
-{
-"id": "w3d3_evening",
-"src_date": "2026-12-27",
-"src_slot": "16:30",
-"date": "2027-01-16",
-"time": "17:00"
-},
-{
-"id": "w3d3_night",
-"src_date": "2026-12-27",
-"src_slot": "22:30",
-"date": "2027-01-16",
-"time": "22:30"
-},
-{
-"id": "w3d4_morning",
-"src_date": "2026-12-28",
-"src_slot": "06:30",
-"date": "2027-01-17",
-"time": "07:30"
-},
-{
-"id": "w3d4_ayah",
-"src_date": "2026-12-28",
-"src_slot": "09:00",
-"date": "2027-01-17",
-"time": "11:00"
-},
-{
-"id": "badr_tolyq",
-"src_date": "2026-12-28",
-"src_slot": "20:00",
-"folder": "video/shaiqas_badr_tolyq",
-"name": "badr_tolyq",
-"date": "2027-01-17",
-"time": "14:00"
-}
+ {
+  "id": "oy_rajab_2",
+  "src_date": "2026-12-17",
+  "src_slot": "10:00",
+  "date": "2026-12-29",
+  "time": "07:30"
+ },
+ {
+  "id": "oy_rajab_3",
+  "src_date": "2026-12-21",
+  "src_slot": "10:00",
+  "date": "2026-12-29",
+  "time": "11:00"
+ },
+ {
+  "id": "oy_rajab_4",
+  "src_date": "2026-12-28",
+  "src_slot": "10:00",
+  "date": "2026-12-29",
+  "time": "14:00"
+ },
+ {
+  "id": "d1_ayah",
+  "src_date": "2026-12-11",
+  "src_slot": "09:00",
+  "date": "2026-12-29",
+  "time": "15:00"
+ },
+ {
+  "id": "d1_evening",
+  "src_date": "2026-12-11",
+  "src_slot": "16:30",
+  "date": "2026-12-29",
+  "time": "17:00"
+ },
+ {
+  "id": "dua_uyut",
+  "src_date": "2026-12-11",
+  "src_slot": "19:00",
+  "folder": "video/dua_uyut",
+  "name": "dua_uyut",
+  "date": "2026-12-29",
+  "time": "22:30"
+ },
+ {
+  "id": "rem_0700",
+  "src_date": "2026-12-10",
+  "src_slot": "07:00",
+  "date": "2026-12-30",
+  "time": "07:30"
+ },
+ {
+  "id": "zikr_tong",
+  "src_date": "2026-12-10",
+  "src_slot": "07:30",
+  "date": "2026-12-30",
+  "time": "11:00"
+ },
+ {
+  "id": "d1_story",
+  "src_date": "2026-12-11",
+  "src_slot": "20:00",
+  "date": "2026-12-30",
+  "time": "14:00"
+ },
+ {
+  "id": "d2_ayah",
+  "src_date": "2026-12-12",
+  "src_slot": "09:00",
+  "date": "2026-12-30",
+  "time": "15:00"
+ },
+ {
+  "id": "d1_night",
+  "src_date": "2026-12-11",
+  "src_slot": "22:30",
+  "date": "2026-12-30",
+  "time": "17:00"
+ },
+ {
+  "id": "d2_gibat",
+  "src_date": "2026-12-12",
+  "src_slot": "13:00",
+  "date": "2026-12-30",
+  "time": "22:30"
+ },
+ {
+  "id": "d1_morning",
+  "src_date": "2026-12-11",
+  "src_slot": "06:30",
+  "date": "2026-12-31",
+  "time": "07:30"
+ },
+ {
+  "id": "d2_morning",
+  "src_date": "2026-12-12",
+  "src_slot": "06:30",
+  "date": "2026-12-31",
+  "time": "11:00"
+ },
+ {
+  "id": "d2_hadith",
+  "src_date": "2026-12-12",
+  "src_slot": "20:00",
+  "date": "2026-12-31",
+  "time": "14:00"
+ },
+ {
+  "id": "d3_ayah",
+  "src_date": "2026-12-13",
+  "src_slot": "09:00",
+  "date": "2026-12-31",
+  "time": "15:00"
+ },
+ {
+  "id": "d2_evening",
+  "src_date": "2026-12-12",
+  "src_slot": "16:30",
+  "date": "2026-12-31",
+  "time": "17:00"
+ },
+ {
+  "id": "d2_night",
+  "src_date": "2026-12-12",
+  "src_slot": "22:30",
+  "date": "2026-12-31",
+  "time": "22:30"
+ },
+ {
+  "id": "d1_jumua",
+  "src_date": "2026-12-11",
+  "src_slot": "11:00",
+  "date": "2027-01-01",
+  "time": "07:30"
+ },
+ {
+  "id": "d3_morning",
+  "src_date": "2026-12-13",
+  "src_slot": "06:30",
+  "date": "2027-01-01",
+  "time": "11:00"
+ },
+ {
+  "id": "d3_gaze",
+  "src_date": "2026-12-13",
+  "src_slot": "13:00",
+  "date": "2027-01-01",
+  "time": "14:00"
+ },
+ {
+  "id": "d3_story",
+  "src_date": "2026-12-13",
+  "src_slot": "20:00",
+  "date": "2027-01-01",
+  "time": "15:00"
+ },
+ {
+  "id": "d3_evening",
+  "src_date": "2026-12-13",
+  "src_slot": "16:30",
+  "date": "2027-01-01",
+  "time": "17:00"
+ },
+ {
+  "id": "d3_night",
+  "src_date": "2026-12-13",
+  "src_slot": "22:30",
+  "date": "2027-01-01",
+  "time": "22:30"
+ },
+ {
+  "id": "d4_morning",
+  "src_date": "2026-12-14",
+  "src_slot": "06:30",
+  "date": "2027-01-02",
+  "time": "07:30"
+ },
+ {
+  "id": "d4_ayah",
+  "src_date": "2026-12-14",
+  "src_slot": "09:00",
+  "date": "2027-01-02",
+  "time": "11:00"
+ },
+ {
+  "id": "d4_speech",
+  "src_date": "2026-12-14",
+  "src_slot": "13:00",
+  "date": "2027-01-02",
+  "time": "14:00"
+ },
+ {
+  "id": "d4_story",
+  "src_date": "2026-12-14",
+  "src_slot": "20:00",
+  "date": "2027-01-02",
+  "time": "15:00"
+ },
+ {
+  "id": "d4_evening",
+  "src_date": "2026-12-14",
+  "src_slot": "16:30",
+  "date": "2027-01-02",
+  "time": "17:00"
+ },
+ {
+  "id": "d4_night",
+  "src_date": "2026-12-14",
+  "src_slot": "22:30",
+  "date": "2027-01-02",
+  "time": "22:30"
+ },
+ {
+  "id": "d5_morning",
+  "src_date": "2026-12-15",
+  "src_slot": "06:30",
+  "date": "2027-01-03",
+  "time": "07:30"
+ },
+ {
+  "id": "d5_ayah",
+  "src_date": "2026-12-15",
+  "src_slot": "09:00",
+  "date": "2027-01-03",
+  "time": "11:00"
+ },
+ {
+  "id": "d5_senses",
+  "src_date": "2026-12-15",
+  "src_slot": "13:00",
+  "date": "2027-01-03",
+  "time": "14:00"
+ },
+ {
+  "id": "d5_hadith",
+  "src_date": "2026-12-15",
+  "src_slot": "20:00",
+  "date": "2027-01-03",
+  "time": "15:00"
+ },
+ {
+  "id": "d5_evening",
+  "src_date": "2026-12-15",
+  "src_slot": "16:30",
+  "date": "2027-01-03",
+  "time": "17:00"
+ },
+ {
+  "id": "d5_night",
+  "src_date": "2026-12-15",
+  "src_slot": "22:30",
+  "date": "2027-01-03",
+  "time": "22:30"
+ },
+ {
+  "id": "d6_morning",
+  "src_date": "2026-12-16",
+  "src_slot": "06:30",
+  "date": "2027-01-04",
+  "time": "07:30"
+ },
+ {
+  "id": "d6_ayah",
+  "src_date": "2026-12-16",
+  "src_slot": "09:00",
+  "date": "2027-01-04",
+  "time": "11:00"
+ },
+ {
+  "id": "d6_anxiety",
+  "src_date": "2026-12-16",
+  "src_slot": "13:00",
+  "date": "2027-01-04",
+  "time": "14:00"
+ },
+ {
+  "id": "d6_hadith",
+  "src_date": "2026-12-16",
+  "src_slot": "20:00",
+  "date": "2027-01-04",
+  "time": "15:00"
+ },
+ {
+  "id": "d6_evening",
+  "src_date": "2026-12-16",
+  "src_slot": "16:30",
+  "date": "2027-01-04",
+  "time": "17:00"
+ },
+ {
+  "id": "ne_odin",
+  "src_date": "2026-12-16",
+  "src_slot": "21:00",
+  "folder": "video/ne_odin",
+  "name": "ne_odin",
+  "date": "2027-01-04",
+  "time": "22:30"
+ },
+ {
+  "id": "d7_morning",
+  "src_date": "2026-12-17",
+  "src_slot": "06:30",
+  "date": "2027-01-05",
+  "time": "07:30"
+ },
+ {
+  "id": "d7_ayah",
+  "src_date": "2026-12-17",
+  "src_slot": "09:00",
+  "date": "2027-01-05",
+  "time": "11:00"
+ },
+ {
+  "id": "d7_majlis",
+  "src_date": "2026-12-17",
+  "src_slot": "13:00",
+  "date": "2027-01-05",
+  "time": "14:00"
+ },
+ {
+  "id": "d7_hadith",
+  "src_date": "2026-12-17",
+  "src_slot": "20:00",
+  "date": "2027-01-05",
+  "time": "15:00"
+ },
+ {
+  "id": "d6_night",
+  "src_date": "2026-12-16",
+  "src_slot": "22:30",
+  "date": "2027-01-05",
+  "time": "17:00"
+ },
+ {
+  "id": "d7_evening",
+  "src_date": "2026-12-17",
+  "src_slot": "16:30",
+  "date": "2027-01-05",
+  "time": "22:30"
+ },
+ {
+  "id": "w2d1_morning",
+  "src_date": "2026-12-18",
+  "src_slot": "06:30",
+  "date": "2027-01-06",
+  "time": "07:30"
+ },
+ {
+  "id": "w2d1_ayah",
+  "src_date": "2026-12-18",
+  "src_slot": "09:00",
+  "date": "2027-01-06",
+  "time": "11:00"
+ },
+ {
+  "id": "w2d1_story",
+  "src_date": "2026-12-18",
+  "src_slot": "20:00",
+  "date": "2027-01-06",
+  "time": "14:00"
+ },
+ {
+  "id": "w2d2_ayah",
+  "src_date": "2026-12-19",
+  "src_slot": "09:00",
+  "date": "2027-01-06",
+  "time": "15:00"
+ },
+ {
+  "id": "d7_night",
+  "src_date": "2026-12-17",
+  "src_slot": "22:30",
+  "date": "2027-01-06",
+  "time": "17:00"
+ },
+ {
+  "id": "w2d1_evening",
+  "src_date": "2026-12-18",
+  "src_slot": "16:30",
+  "date": "2027-01-06",
+  "time": "22:30"
+ },
+ {
+  "id": "w2d2_morning",
+  "src_date": "2026-12-19",
+  "src_slot": "06:30",
+  "date": "2027-01-07",
+  "time": "07:30"
+ },
+ {
+  "id": "w2d2_rich",
+  "src_date": "2026-12-19",
+  "src_slot": "13:00",
+  "date": "2027-01-07",
+  "time": "11:00"
+ },
+ {
+  "id": "w2d2_story",
+  "src_date": "2026-12-19",
+  "src_slot": "20:00",
+  "date": "2027-01-07",
+  "time": "14:00"
+ },
+ {
+  "id": "w2d3_ayah",
+  "src_date": "2026-12-20",
+  "src_slot": "09:00",
+  "date": "2027-01-07",
+  "time": "15:00"
+ },
+ {
+  "id": "w2d1_night",
+  "src_date": "2026-12-18",
+  "src_slot": "22:30",
+  "date": "2027-01-07",
+  "time": "17:00"
+ },
+ {
+  "id": "w2d2_evening",
+  "src_date": "2026-12-19",
+  "src_slot": "16:30",
+  "date": "2027-01-07",
+  "time": "22:30"
+ },
+ {
+  "id": "juma_pozdr",
+  "src_date": "2026-12-18",
+  "src_slot": "08:00",
+  "folder": "video/juma_pozdr",
+  "name": "juma_pozdr",
+  "date": "2027-01-08",
+  "time": "07:30"
+ },
+ {
+  "id": "w2d1_jumua",
+  "src_date": "2026-12-18",
+  "src_slot": "11:00",
+  "date": "2027-01-08",
+  "time": "11:00"
+ },
+ {
+  "id": "w2d3_debt",
+  "src_date": "2026-12-20",
+  "src_slot": "13:00",
+  "date": "2027-01-08",
+  "time": "14:00"
+ },
+ {
+  "id": "dua_20dek",
+  "src_date": "2026-12-20",
+  "src_slot": "19:00",
+  "folder": "video/dua_20dek",
+  "name": "dua_20dek",
+  "date": "2027-01-08",
+  "time": "15:00"
+ },
+ {
+  "id": "w2d2_night",
+  "src_date": "2026-12-19",
+  "src_slot": "22:30",
+  "date": "2027-01-08",
+  "time": "17:00"
+ },
+ {
+  "id": "w2d3_evening",
+  "src_date": "2026-12-20",
+  "src_slot": "16:30",
+  "date": "2027-01-08",
+  "time": "22:30"
+ },
+ {
+  "id": "w2d3_morning",
+  "src_date": "2026-12-20",
+  "src_slot": "06:30",
+  "date": "2027-01-09",
+  "time": "07:30"
+ },
+ {
+  "id": "w2d3_hadith",
+  "src_date": "2026-12-20",
+  "src_slot": "20:00",
+  "date": "2027-01-09",
+  "time": "11:00"
+ },
+ {
+  "id": "w2d4_ayah",
+  "src_date": "2026-12-21",
+  "src_slot": "09:00",
+  "date": "2027-01-09",
+  "time": "14:00"
+ },
+ {
+  "id": "w2d4_world",
+  "src_date": "2026-12-21",
+  "src_slot": "13:00",
+  "date": "2027-01-09",
+  "time": "15:00"
+ },
+ {
+  "id": "w2d3_night",
+  "src_date": "2026-12-20",
+  "src_slot": "22:30",
+  "date": "2027-01-09",
+  "time": "17:00"
+ },
+ {
+  "id": "w2d4_evening",
+  "src_date": "2026-12-21",
+  "src_slot": "16:30",
+  "date": "2027-01-09",
+  "time": "22:30"
+ },
+ {
+  "id": "w2d4_morning",
+  "src_date": "2026-12-21",
+  "src_slot": "06:30",
+  "date": "2027-01-10",
+  "time": "07:30"
+ },
+ {
+  "id": "w2d4_story",
+  "src_date": "2026-12-21",
+  "src_slot": "20:00",
+  "date": "2027-01-10",
+  "time": "11:00"
+ },
+ {
+  "id": "w2d5_ayah",
+  "src_date": "2026-12-22",
+  "src_slot": "09:00",
+  "date": "2027-01-10",
+  "time": "14:00"
+ },
+ {
+  "id": "yengillik",
+  "src_date": "2026-12-22",
+  "src_slot": "10:00",
+  "folder": "video/yengillik",
+  "name": "yengillik",
+  "date": "2027-01-10",
+  "time": "15:00"
+ },
+ {
+  "id": "w2d4_night",
+  "src_date": "2026-12-21",
+  "src_slot": "22:30",
+  "date": "2027-01-10",
+  "time": "17:00"
+ },
+ {
+  "id": "w2d5_best",
+  "src_date": "2026-12-22",
+  "src_slot": "13:00",
+  "date": "2027-01-10",
+  "time": "22:30"
+ },
+ {
+  "id": "w2d5_morning",
+  "src_date": "2026-12-22",
+  "src_slot": "06:30",
+  "date": "2027-01-11",
+  "time": "07:30"
+ },
+ {
+  "id": "w2d5_hadith",
+  "src_date": "2026-12-22",
+  "src_slot": "20:00",
+  "date": "2027-01-11",
+  "time": "11:00"
+ },
+ {
+  "id": "w2d6_ayah",
+  "src_date": "2026-12-23",
+  "src_slot": "09:00",
+  "date": "2027-01-11",
+  "time": "14:00"
+ },
+ {
+  "id": "w2d6_pain",
+  "src_date": "2026-12-23",
+  "src_slot": "13:00",
+  "date": "2027-01-11",
+  "time": "15:00"
+ },
+ {
+  "id": "w2d5_evening",
+  "src_date": "2026-12-22",
+  "src_slot": "16:30",
+  "date": "2027-01-11",
+  "time": "17:00"
+ },
+ {
+  "id": "w2d5_night",
+  "src_date": "2026-12-22",
+  "src_slot": "22:30",
+  "date": "2027-01-11",
+  "time": "22:30"
+ },
+ {
+  "id": "w2d6_morning",
+  "src_date": "2026-12-23",
+  "src_slot": "06:30",
+  "date": "2027-01-12",
+  "time": "07:30"
+ },
+ {
+  "id": "w2d6_story",
+  "src_date": "2026-12-23",
+  "src_slot": "20:00",
+  "date": "2027-01-12",
+  "time": "11:00"
+ },
+ {
+  "id": "w2d7_ayah",
+  "src_date": "2026-12-24",
+  "src_slot": "09:00",
+  "date": "2027-01-12",
+  "time": "14:00"
+ },
+ {
+  "id": "w2d7_birds",
+  "src_date": "2026-12-24",
+  "src_slot": "13:00",
+  "date": "2027-01-12",
+  "time": "15:00"
+ },
+ {
+  "id": "w2d6_evening",
+  "src_date": "2026-12-23",
+  "src_slot": "16:30",
+  "date": "2027-01-12",
+  "time": "17:00"
+ },
+ {
+  "id": "w2d6_night",
+  "src_date": "2026-12-23",
+  "src_slot": "22:30",
+  "date": "2027-01-12",
+  "time": "22:30"
+ },
+ {
+  "id": "w2d7_morning",
+  "src_date": "2026-12-24",
+  "src_slot": "06:30",
+  "date": "2027-01-13",
+  "time": "07:30"
+ },
+ {
+  "id": "w3d1_morning",
+  "src_date": "2026-12-25",
+  "src_slot": "06:30",
+  "date": "2027-01-13",
+  "time": "11:00"
+ },
+ {
+  "id": "w3d1_ayah",
+  "src_date": "2026-12-25",
+  "src_slot": "09:00",
+  "date": "2027-01-13",
+  "time": "14:00"
+ },
+ {
+  "id": "w3d1_story",
+  "src_date": "2026-12-25",
+  "src_slot": "20:00",
+  "date": "2027-01-13",
+  "time": "15:00"
+ },
+ {
+  "id": "w2d7_evening",
+  "src_date": "2026-12-24",
+  "src_slot": "16:30",
+  "date": "2027-01-13",
+  "time": "17:00"
+ },
+ {
+  "id": "w2d7_night",
+  "src_date": "2026-12-24",
+  "src_slot": "22:30",
+  "date": "2027-01-13",
+  "time": "22:30"
+ },
+ {
+  "id": "w2d7_friday",
+  "src_date": "2026-12-24",
+  "src_slot": "20:00",
+  "date": "2027-01-14",
+  "time": "07:30"
+ },
+ {
+  "id": "w3d2_morning",
+  "src_date": "2026-12-26",
+  "src_slot": "06:30",
+  "date": "2027-01-14",
+  "time": "11:00"
+ },
+ {
+  "id": "w3d2_ayah",
+  "src_date": "2026-12-26",
+  "src_slot": "09:00",
+  "date": "2027-01-14",
+  "time": "14:00"
+ },
+ {
+  "id": "w3d2_hand",
+  "src_date": "2026-12-26",
+  "src_slot": "13:00",
+  "date": "2027-01-14",
+  "time": "15:00"
+ },
+ {
+  "id": "w3d1_evening",
+  "src_date": "2026-12-25",
+  "src_slot": "16:30",
+  "date": "2027-01-14",
+  "time": "17:00"
+ },
+ {
+  "id": "w3d1_night",
+  "src_date": "2026-12-25",
+  "src_slot": "22:30",
+  "date": "2027-01-14",
+  "time": "22:30"
+ },
+ {
+  "id": "juma_25dek",
+  "src_date": "2026-12-25",
+  "src_slot": "08:00",
+  "folder": "video/juma_25dek",
+  "name": "juma_25dek",
+  "date": "2027-01-15",
+  "time": "07:30"
+ },
+ {
+  "id": "w3d1_jumua",
+  "src_date": "2026-12-25",
+  "src_slot": "11:00",
+  "date": "2027-01-15",
+  "time": "11:00"
+ },
+ {
+  "id": "w3d2_story",
+  "src_date": "2026-12-26",
+  "src_slot": "20:00",
+  "date": "2027-01-15",
+  "time": "14:00"
+ },
+ {
+  "id": "w3d3_ayah",
+  "src_date": "2026-12-27",
+  "src_slot": "09:00",
+  "date": "2027-01-15",
+  "time": "15:00"
+ },
+ {
+  "id": "w3d2_evening",
+  "src_date": "2026-12-26",
+  "src_slot": "16:30",
+  "date": "2027-01-15",
+  "time": "17:00"
+ },
+ {
+  "id": "w3d2_night",
+  "src_date": "2026-12-26",
+  "src_slot": "22:30",
+  "date": "2027-01-15",
+  "time": "22:30"
+ },
+ {
+  "id": "w3d3_morning",
+  "src_date": "2026-12-27",
+  "src_slot": "06:30",
+  "date": "2027-01-16",
+  "time": "07:30"
+ },
+ {
+  "id": "dunyo",
+  "src_date": "2026-12-27",
+  "src_slot": "10:00",
+  "folder": "video/dunyo",
+  "name": "dunyo",
+  "date": "2027-01-16",
+  "time": "11:00"
+ },
+ {
+  "id": "w3d3_two",
+  "src_date": "2026-12-27",
+  "src_slot": "13:00",
+  "date": "2027-01-16",
+  "time": "14:00"
+ },
+ {
+  "id": "w3d3_hadith",
+  "src_date": "2026-12-27",
+  "src_slot": "20:00",
+  "date": "2027-01-16",
+  "time": "15:00"
+ },
+ {
+  "id": "w3d3_evening",
+  "src_date": "2026-12-27",
+  "src_slot": "16:30",
+  "date": "2027-01-16",
+  "time": "17:00"
+ },
+ {
+  "id": "w3d3_night",
+  "src_date": "2026-12-27",
+  "src_slot": "22:30",
+  "date": "2027-01-16",
+  "time": "22:30"
+ },
+ {
+  "id": "w3d4_morning",
+  "src_date": "2026-12-28",
+  "src_slot": "06:30",
+  "date": "2027-01-17",
+  "time": "07:30"
+ },
+ {
+  "id": "w3d4_ayah",
+  "src_date": "2026-12-28",
+  "src_slot": "09:00",
+  "date": "2027-01-17",
+  "time": "11:00"
+ }
 ]

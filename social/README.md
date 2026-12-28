@@ -28,3 +28,7 @@ vidIQ пускает в TikTok около 10 постов в сутки (pacing 
 а пару postId/publicationId дописываем в `social/tiktok_queue.json`. Каждый день, когда в TikTok есть место,
 берём из очереди первые: `draft_update` (TikTok publishAt на свободное время дня) → publish с этим publicationId.
 Между постами в одном аккаунте — не меньше часа (pacing `too_close`).
+
+## Ролики о битвах в Instagram/TikTok
+Идут по хронологии: Бадр (IG 29.12 19:00, TikTok 30.12 09:00), Ухуд (IG 29.12 20:00, TikTok 30.12 20:00),
+далее — по video/schedule.json. В TikTok ролик битвы не раньше предыдущей битвы.
