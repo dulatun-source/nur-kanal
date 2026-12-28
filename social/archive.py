@@ -7,7 +7,7 @@ sys.path.insert(0, ROOT)
 import post, autopost
 SLOTS = ['07:30', '11:00', '14:00', '15:00', '17:00', '22:30']
 START, END = datetime.date(2026, 12, 29), datetime.date(2026, 12, 29)
-SKIP = {'oy_rajab_1'}             # «Ережеп айы кірді» — устарело
+SKIP = {'badr_tolyq', 'oy_rajab_1'}             # «Ережеп айы кірді» — устарело
 FRIDAY = {'d1_jumua', 'w2d1_jumua', 'w3d1_jumua', 'juma_pozdr', 'juma_25dek'}
 THURSDAY = {'w2d7_friday'}        # «Жұма түні келе жатыр»
 seen, fut, items = set(), set(), []
