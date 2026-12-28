@@ -1,0 +1,18 @@
+# Instagram и TikTok @nur.dua.kz — автопостинг (решение владельца, 28.12.2026)
+
+Каждый день в Instagram и TikTok @nur.dua.kz уходят **все посты канала @nur_dua_kz** в то же время (Ташкент),
+кроме ночного аудио 22:00 (владелец: «не ставить»). Публикует vidIQ по расписанию.
+
+- Instagram: platformAccountId `29697399819917568`
+- TikTok: platformAccountId `_000U-0aRnVsT7YLu_kN6dejtpXKy5FnLmIE`; настройки выбрал владелец:
+  privacyLevel `PUBLIC_TO_EVERYONE`, allowComment `true`, musicUsageConfirmed `true`, autoAddMusic `false`.
+
+## Как поставить день
+1. `python3 social/build.py ГГГГ-ММ-ДД` → `social/media/<дата>/plan.json` + картинки 1080×1350
+   (карточка 06:30 из `out/kz`, текстовые посты — `social/slides.js`, ролики — из `video/schedule.json`).
+2. Посмотреть картинки (не обрезан ли текст), закоммитить и запушить.
+3. Каждую картинку — `vidiq_upload_image` по raw-ссылке
+   `https://raw.githubusercontent.com/dulatun-source/nur-kanal/<sha>/<путь>`; ролик — `vidiq_video_upload` по такой же ссылке.
+4. На каждый пост — `vidiq_social_post_draft_create` (Instagram + TikTok, `publishAt` с `+05:00`,
+   у TikTok-фото `title` = первая строка, до 90 знаков), затем `vidiq_social_post_publish`.
+5. postId записать в `social/media/<дата>/scheduled.json`.
