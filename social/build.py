@@ -28,6 +28,24 @@ def day(d):
             for f in glob.glob(os.path.join(dst, '*.jpg')): os.remove(f)
             jobs.append({'out': dst, 'text': p['caption'], 'night': s >= '12'})
         plan.append({'time': s, 'id': p['id'], 'title': clean(p['caption'].split('\n')[0])[:90], 'caption': clean(cap), 'dir': os.path.relpath(dst, ROOT)})
+    # старые посты канала (social/archive.json) — по 6 в день в свободные слоты
+    for a in json.load(open(os.path.join(ROOT, 'social', 'archive.json'))):
+        if a['date'] != d: continue
+        if 'folder' in a:
+            f = os.path.join(a['folder'], a['name'] + '_kz.mp4'); cap = json.load(open(os.path.join(ROOT, a['folder'], 'captions.json'))).get('kz')
+            if cap: plan.append({'time': a['time'], 'id': a['id'], 'title': clean(cap.split('\n')[0])[:90], 'caption': clean(cap), 'video': f})
+            continue
+        p = post.find('kz', a['src_date'], a['src_slot'])
+        cap = tags.add(p['caption'], p['id'], 'kz', 2200)
+        dst = os.path.join(out, 'a' + a['time'].replace(':', '')); os.makedirs(dst, exist_ok=True)
+        for f in glob.glob(os.path.join(dst, '*.jpg')): os.remove(f)
+        if p['type'] == 'card':
+            png = glob.glob(os.path.join(ROOT, 'out', 'kz', f"{a['src_date']}_{a['src_slot'].replace(':','')}_{p['id']}.png"))
+            if not png: print('нет карточки', a); continue
+            Image.open(png[0]).convert('RGB').save(os.path.join(dst, '1.jpg'), quality=92)
+        else:
+            jobs.append({'out': dst, 'text': p['caption'], 'night': a['src_slot'] >= '12'})
+        plan.append({'time': a['time'], 'id': p['id'], 'title': clean(p['caption'].split('\n')[0])[:90], 'caption': clean(cap), 'dir': os.path.relpath(dst, ROOT)})
     for v in json.load(open(os.path.join(ROOT, 'video', 'schedule.json'))):
         if v['date'] != d: continue
         f = os.path.join(v['folder'], f"{v['name']}_kz.mp4"); c = os.path.join(ROOT, v['folder'], 'captions.json')

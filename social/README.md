@@ -16,3 +16,8 @@
 4. На каждый пост — `vidiq_social_post_draft_create` (Instagram + TikTok, `publishAt` с `+05:00`,
    у TikTok-фото `title` = первая строка, до 90 знаков), затем `vidiq_social_post_publish`.
 5. postId записать в `social/media/<дата>/scheduled.json`.
+
+## Старые посты (владелец, 28.12.2026: «По 6 в день»)
+`social/archive.json` (из `social/archive.py`) — 117 старых постов канала до 29.12, по 6 в день
+в слоты 07:30, 11:00, 14:00, 15:00, 17:00, 19:30 (29.12 → 17.01). Посты о джуме — в пятницу.
+`build.py` берёт их сам; ставятся так же, как обычные.
