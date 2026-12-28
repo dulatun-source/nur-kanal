@@ -5,7 +5,7 @@ import sys, os, json, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import post, autopost
-SLOTS = ['07:30', '11:00', '14:00', '15:00', '17:00', '19:30']
+SLOTS = ['07:30', '11:00', '14:00', '15:00', '17:00', '22:30']
 START, END = datetime.date(2026, 12, 29), datetime.date(2026, 12, 29)
 SKIP = {'oy_rajab_1'}             # «Ережеп айы кірді» — устарело
 FRIDAY = {'d1_jumua', 'w2d1_jumua', 'w3d1_jumua', 'juma_pozdr', 'juma_25dek'}
@@ -27,7 +27,7 @@ for v in json.load(open(os.path.join(ROOT, 'video', 'schedule.json'))):
         items.append({'id': v['name'], 'src_date': v['date'], 'src_slot': v['time'], 'folder': v['folder'], 'name': v['name']})
 items.sort(key=lambda i: (not i['id'].startswith('oy_rajab'), i['src_date'], i['src_slot']))  # Ережеп — пока не кончился месяц
 out, day, free = [], START, {}
-MORNING, EVENING = ['07:30', '11:00'], ['17:00', '19:30']
+MORNING, EVENING = ['07:30', '11:00'], ['17:00', '22:30']
 def part(i):   # утренние посты — утром, вечерние и ночные — вечером
     x = i['id']
     if 'morning' in x or x in ('zikr_tong', 'rem_0700'): return MORNING
