@@ -501,3 +501,4 @@ Asia/Tashkent 2026-12-28 06:30
 Asia/Tashkent 2026-12-28 09:00
 Asia/Tashkent 2026-12-28 10:00
 Asia/Tashkent 2026-12-28 12:30
+Etc/GMT+2 2026-12-28 06:30
