@@ -76,5 +76,47 @@
     "time": "20:00",
     "folder": "video/shaiqas_badr_tolyq",
     "name": "badr_tolyq"
+  },
+  {
+    "date": "2026-12-29",
+    "time": "20:00",
+    "folder": "video/shaiqas_uhud_tolyq",
+    "name": "uhud_tolyq"
+  },
+  {
+    "date": "2026-12-30",
+    "time": "20:00",
+    "folder": "video/shaiqas_handaq_tolyq",
+    "name": "handaq_tolyq"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "20:00",
+    "folder": "video/shaiqas_muta_tolyq",
+    "name": "muta_tolyq"
+  },
+  {
+    "date": "2027-01-01",
+    "time": "20:00",
+    "folder": "video/shaiqas_mekke_tolyq",
+    "name": "mekke_tolyq"
+  },
+  {
+    "date": "2027-01-02",
+    "time": "20:00",
+    "folder": "video/shaiqas_hunain_tolyq",
+    "name": "hunain_tolyq"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "20:00",
+    "folder": "video/shaiqas_taif_tolyq",
+    "name": "taif_tolyq"
+  },
+  {
+    "date": "2027-01-04",
+    "time": "20:00",
+    "folder": "video/shaiqas_daumat_tolyq",
+    "name": "daumat_tolyq"
   }
 ]
