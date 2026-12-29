@@ -1,18 +1,19 @@
 # python3 ../../shaiqas_lib/audio.py out.wav <нашид> — запускать из src битвы; события битвы в sound.py
 import json,numpy as np,subprocess,sys,wave
 S=44100;T=json.load(open('timeline.json'));N=int(T['total']*S);L=[l['t'] for l in T['lines']];r=np.random.default_rng(3);t=np.arange(N)/S
+WX,WY=zip(*(T.get('warp') or [[0,0],[T['total'],T['total']]]));tw=np.interp(t,WX,WY)  # время карты; события sound.py — в нём
 def dec(f): return np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',f,'-ac','1','-ar',str(S),'-f','f32le','-']),'f4')
 def band(n,lo,hi):
     F=np.fft.rfft(r.standard_normal(n));f=np.fft.rfftfreq(n,1/S);F*=np.exp(-.5*((np.log(f+1)-np.log((lo*hi)**.5))/(np.log(hi/lo)/2))**2);x=np.fft.irfft(F,n);return x/np.std(x)
-def env(p): return np.interp(t,[a for a,_ in p],[b for _,b in p])
+def env(p): return np.interp(tw,[a for a,_ in p],[b for _,b in p])
 vo=np.zeros(N)
 for i,l in enumerate(T['lines']):
-    x=dec(f'vo/0{i}.mp3');a=int(l['t']*S);vo[a:a+len(x)]+=x[:N-a]
+    x=dec(f'vo/0{i}.mp3');a=int((T['vo'][i] if 'vo' in T else l['t'])*S);vo[a:a+len(x)]+=x[:N-a]
 vo*=.13/np.sqrt(np.mean(vo[np.abs(vo)>.01]**2))
 fx=np.zeros(N);E=T['end']
 fx+=band(N,150,700)*.012*(1+.5*np.sin(t*.7)+.3*np.sin(t*1.9+1))                                # ветер
 def add(a,x):
-    a=int(a*S)
+    a=int(np.interp(a,WY,WX)*S)
     if 0<=a<N: x=x[:N-a];fx[a:a+len(x)]+=x
 def thud(f,d,g): n=int(d*S);k=np.arange(n)/S;return g*np.sin(2*np.pi*f*k*np.exp(-k*3))*np.exp(-k*22)
 def gallop(a,b,g,n):

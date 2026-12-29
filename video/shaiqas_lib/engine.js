@@ -68,12 +68,14 @@ function duelNames(t,list){for(const d of list){const a=Math.min(cl((t-(d.tm||d.
   box(d.nm,d.sm,GRN,Y+42,a*(d.go&&t>d.go[0]?cl((d.go[0]+.4-t)/.4):1));box(d.np,d.sp,RED,Y+(d.sm?110:88),a*cl((d.t2+1-t)/.4))}}
 // подписи экрана; другой язык — CFG.ui
 const UI=['СОЛТҮСТІК','ШАЙҚАС КАРТАСЫ','САНДАР ШАМАМЕН АЛЫНҒАН · ШАРТТЫ КӨРСЕТІЛІМ','КЕЗЕҢ'],ui=i=>(CFG.ui||UI)[i];
-window.draw=function(t){const L=T.L,E=TL.end;g.setTransform(1,0,0,1,0,0);A(1);g.fillStyle='#000';g.fillRect(0,0,W,H);camera(t);ST(1,0,0,1,0,0);g.drawImage(BG,0,0);under(t);drawUnits(t);fx(t);A(1);g.setTransform(1,0,0,1,0,0);over(t);A(1);
+// TL.warp — ролик на другом языке: карта живёт по времени исходной озвучки
+const warp=t=>{const w=TL.warp;if(!w)return t;let i=1;while(i<w.length-1&&w[i][0]<=t)i++;const a=w[i-1],b=w[i];return a[1]+(t-a[0])*(b[1]-a[1])/(b[0]-a[0])};
+window.draw=function(rt){const t=warp(rt),L=T.L,E=TL.end;g.setTransform(1,0,0,1,0,0);A(1);g.fillStyle='#000';g.fillRect(0,0,W,H);camera(t);ST(1,0,0,1,0,0);g.drawImage(BG,0,0);under(t);drawUnits(t);fx(t);A(1);g.setTransform(1,0,0,1,0,0);over(t);A(1);
  g.strokeStyle='rgba(255,255,255,.55)';g.lineWidth=3;for(const[x,y,a,b]of[[24,322,1,1],[1056,322,-1,1],[24,1385,1,-1],[1056,1385,-1,-1]]){g.beginPath();g.moveTo(x+a*34,y);g.lineTo(x,y);g.lineTo(x,y+b*34);g.stroke()}
  A(.9);txt(ui(0),34,1349,19);g.save();g.translate(CFG.north=='up'?205:222,1342);{const na=CFG.northA&&CFG.northA(t);g.rotate(na!=null?na:CFG.north=='up'?-Math.PI/2:0)}g.strokeStyle=g.fillStyle='#fff';g.lineWidth=3;g.beginPath();g.moveTo(-26,0);g.lineTo(12,0);g.stroke();g.beginPath();g.moveTo(26,0);g.lineTo(9,-9);g.lineTo(9,9);g.fill();g.restore();A(1);
  // шапка
  let G=g.createLinearGradient(0,255,0,320);G.addColorStop(0,'#050508');G.addColorStop(1,'rgba(5,5,8,0)');g.fillStyle='#050508';g.fillRect(0,0,W,256);g.fillStyle=G;g.fillRect(0,255,W,65);
- const mono='"DejaVu Sans Mono"';if(t%1.2<.8){g.fillStyle='#e23b3b';g.beginPath();g.arc(44,42,11,0,7);g.fill()}txt('REC',66,51,24,'#e8e8e8','left','bold',mono);txt(`00:0${t/60|0}:${String(t%60|0).padStart(2,0)}`,150,51,24,'#e8e8e8','left','bold',mono);
+ const mono='"DejaVu Sans Mono"';if(rt%1.2<.8){g.fillStyle='#e23b3b';g.beginPath();g.arc(44,42,11,0,7);g.fill()}txt('REC',66,51,24,'#e8e8e8','left','bold',mono);txt(`00:0${rt/60|0}:${String(rt%60|0).padStart(2,0)}`,150,51,24,'#e8e8e8','left','bold',mono);
  txt(ui(1),1044,51,24,'#f2f2f2','right');txt(CFG.title,34,136,53);txt(CFG.year,1044,131,35,'#f2f2f2','right');
  const num=n=>'≈'+String(Math.round(n)).replace(/(\d)(?=(\d{3})+$)/g,'$1 '),mx=Math.max(...CFG.sides.map(s=>s.n));
  CFG.sides.forEach((s,i)=>{const x=i?590:34,v=s.n-s.loss(t),cc=s.col||(i?'#22b08a':'#d9534a');g.fillStyle=cc;g.fillRect(x,168,5,30);{const n=typeof s.name=='function'?s.name(t):s.name;g.font=`bold 27px ${F}`;txt(n,x+18,194,Math.min(27,27*430/g.measureText(n).width),'#f2f2f2')};s.text?txt(s.text,x,243,34):txt(num(v),x,247,48);g.fillStyle='rgba(255,255,255,.22)';g.fillRect(x,264,450,5);g.fillStyle=cc;g.fillRect(x,264,450*v/mx,5)});
