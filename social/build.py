@@ -12,11 +12,15 @@ def clean(t):  # маркеры ~…~ из Telegram в подписи не ну�
     return '\n'.join(l[1:-1] if len(l) > 2 and l.startswith('~') and l.endswith('~') else l for l in t.split('\n'))
 
 def pad(src, dst):
-    """Ролик для Instagram/TikTok: телефоны обрезают края 9:16, поэтому кадр уменьшается до 880 px
-    и ставится сверху на тёмный фон 1080×1920 (одобрено владельцем 29.12.2026). Telegram — без изменений."""
-    if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src): return
+    """Ролик для Instagram/TikTok: кадр уменьшается на 5 % (1000 px) и ставится по центру 1080×1920
+    на фон цвета края самого ролика — поля почти незаметны (выбор владельца 29.12.2026,
+    прежний вариант 880 px сверху оставлял пустоту). Telegram — без изменений."""
+    if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src) and os.path.getmtime(dst) >= os.path.getmtime(__file__): return
+    px = subprocess.run(['ffmpeg', '-v', 'error', '-i', src, '-frames:v', '1', '-vf', 'crop=1:1:4:4',
+                         '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout[:3]
+    color = '0x%02x%02x%02x' % tuple(px) if len(px) == 3 else '0x040306'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-vf',
-                    'scale=880:-2,pad=1080:1920:100:40:color=0x0b0d10,setsar=1',
+                    f'scale=1000:-2,pad=1080:1920:40:(oh-ih)/2:color={color},setsar=1',
                     '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-pix_fmt', 'yuv420p',
                     '-c:a', 'copy', '-movflags', '+faststart', dst], check=True)
 
