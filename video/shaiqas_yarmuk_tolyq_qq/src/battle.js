@@ -1,7 +1,7 @@
 // «Ярмук», август 636 (раджаб 15 г. х.): шесть дней битвы. Акрам, гл. 35; Вакиди, Табари, Балазури
 const sn=(i,j)=>TL.lines[i].t+TL.lines[i].c[j][0];
 const CFG={ui:['АРҚА','УРЫС КАРТАСЫ','САНЛАР ШАМА МЕНЕН АЛЫНҒАН · ШӘРТЛИ КӨРСЕТИЛГЕН','БАСҚЫШ'],title:'ЯРМУК УРЫСЫ',year:'636-ЖЫЛ',date:'',north:'up',northA:()=>null,scale:.52,glow:1,img:{yar:'yar.jpg',pole:'pole.jpg',kamp:'kamp.jpg',rad:'rad.jpg'},
- cam:t=>{const[a,b]=CFG.sides;a.text='150 000 ЖАЎЫНГЕР';b.text='40 000 ЖАЎЫНГЕР';const D=[T.e,T.j,T.k,T.o,T.p].filter(x=>t>=x-.02).length+1;CFG.date=`ТАМЫЗ, ҺИЖРИ 15 · ${D}-КҮН`;
+ cam:t=>{const[a,b]=CFG.sides;a.text='150 000 ЖАЎЫНГЕР';b.text='40 000 ЖАЎЫНГЕР';const D=[T.e,T.j,T.k,T.o,T.p].filter(x=>t>=x-.02).length+1;CFG.date=`АВГУСТ, ҲИЖРИЙ 15 · ${D}-КҮН`;
   const K=T.cam;let i=0;while(i<K.length-1&&K[i+1][0]<=t)i++;const p=K[i],q2=K[Math.min(i+1,K.length-1)],s=p===q2||q2[4]?0:ss(p[0],q2[0],t),z=mix(p[1],q2[1],s),h=540/z;return[1,z,cl(mix(p[2],q2[2],s),h,1080-h),mix(p[3],q2[3],s)]},
  sides:[{name:'РУМ ӘСКЕРИ',n:150000,loss:()=>0},{name:'МУСЫЛМАНЛАР',n:40000,loss:()=>0}],
  card:{date:'636-ЖЫЛ, АВГУСТ  |  ҲИЖРИЙ 15-ЖЫЛ',sub:'МУСЫЛМАНЛАРДЫҢ УЛЛЫ ЖЕҢИСИ',arSize:56,arGap:90,ar:['وَمَا ٱلنَّصْرُ إِلَّا مِنْ عِندِ ٱللَّهِ','إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ'],
