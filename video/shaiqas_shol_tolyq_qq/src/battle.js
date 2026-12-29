@@ -2,7 +2,7 @@
 const sn=(i,j)=>TL.lines[i].t+TL.lines[i].c[j][0];
 const CFG={ui:['АРҚА','УРЫС КАРТАСЫ','САНЛАР ШАМА МЕНЕН АЛЫНҒАН · ШӘРТЛИ КӨРСЕТИЛГЕН','БАСҚЫШ'],title:'ҚӘЎИПЛИ ЖОЛ',year:'634-ЖЫЛ',date:'ШАМ ЖҮРИСИ · ҲИЖРИЙ 13',north:'up',scale:.52,glow:1,
  img:{sham:'sham.jpg',camp:'../../shaiqas_ualazha_tolyq/src/camp.jpg',quq:'quq.jpg',kum:'kum.jpg',tobe:'tobe.jpg'},
- cam:t=>{const[a,b]=CFG.sides,k=scn(t),d=t>T.d&&t<T.w;a.name=d?'СУЎСЫЗ ШӨЛ':'РУМ ӘСКЕРИ';a.text=!d?(t<T.d?'≈100 000 ЖАЎЫНГЕР':t<T.z?'ҲЕШ НӘРСЕ БИЛМЕЙДИ':'АРТТА ҚАЛДЫ'):dayN(t)+'-КҮН';b.text=t<T.m?'ШАМҒА ЖӘРДЕМ КЕРЕК':'9 000 ЖАЎЫНГЕР';
+ cam:t=>{const[a,b]=CFG.sides,k=scn(t),d=t>T.d&&t<T.w;a.name=d?'СУЎСЫЗ ШӨЛ':'РУМ ӘСКЕРИ';a.text=!d?(t<T.d?'≈100 000 ЖАЎЫНГЕР':t<T.z?'ҲЕШ НӘРСЕ БИЛМЕЙДИ':'АРТТА ҚАЛДЫ'):dayN(t)+'-КҮН';b.text=t<T.m?'ЖӘРДЕМ КЕРЕК':'9 000 ЖАЎЫНГЕР';
   const K=T.cam;let i=0;while(i<K.length-1&&K[i+1][0]<=t)i++;const p=K[i],q=K[Math.min(i+1,K.length-1)],s=p===q||q[4]?0:ss(p[0],q[0],t),z=mix(p[1],q[1],s),h=540/z;return[1,z,cl(mix(p[2],q[2],s),h,1080-h),mix(p[3],q[3],s)]},
  sides:[{name:'РУМ ӘСКЕРИ',n:9000,loss:()=>0},{name:'МУСЫЛМАНЛАР',n:4000,loss:()=>0}],
  card:{date:'634-ЖЫЛ  |  ҲИЖРИЙ 13-ЖЫЛ',sub:'ШАМ ЖҮРИСИ БАСЛАНДЫ',arSize:66,arGap:94,ar:['حَسْبُنَا ٱللَّهُ','وَنِعْمَ ٱلْوَكِيلُ'],

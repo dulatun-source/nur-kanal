@@ -13,7 +13,8 @@ def build(ch):
     assert len(head)==15,(ch,len(head));TT,Q=map(list,zip(*[x.split(' | ',1) for x in head]))
     D=dict(x.split(' => ',1) for x in t[i+1:e] if x);E=[x.split(' ==> ',1) for x in t[e+1:] if x]
     j=json.load(open(k+'script.json'));spl=lambda s:re.split(r'(?<=[.?!]) (?=[А-ЯӘҒҚҢӨҰҮҺІЎҲ«])',s)
-    for n,(a,b) in enumerate(zip(j['kz'],Q)): assert len(spl(a))==len(spl(b)),(ch,n,spl(a),spl(b))
+    TK=json.load(open(k+'timeline.json'))['lines']  # число фраз сверяем с казахским таймингом
+    for n,(a,b) in enumerate(zip(TK,Q)): assert len(a['c'])==len(spl(b)),(ch,n,a['c'],spl(b))
     s=open(k+'battle.js').read();miss=[];used=set()
     def rep(m):
         v=m[1]
