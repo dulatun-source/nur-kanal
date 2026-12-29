@@ -4,7 +4,7 @@ gallop(L[1]+.2,L[1]+4.6,.04,3);gallop(L[2]+.1,L[2]+2.4,.04,1);gallop(L[2]+11,L[2
 gallop(L[3]+2,L[3]+5.5,.045,4);march(L[4]+.1,L[4]+7.8,.06,12);horn(L[4]+.1);gallop(L[4]+2.6,L[4]+5.6,.03,4)
 gallop(L[6]+.1,L[6]+5.2,.035,2);gallop(L[7]+8.6,L[7]+11.6,.04,1)
 horn(L[8]+.1);march(g8,L[8]+10,.07,12);horn(L[10]+3)
-arrows(L[10]+8.4,hi+.2);gallop(ch,hi,.06,14);swords(hi,ru,8,.016);gallop(ru,ru+2.4,.035,6)
+arrows(L[10]+8.8,hi+.2);gallop(ch,hi,.06,14);swords(hi,ru,8,.016);gallop(ru,ru+2.4,.035,6)
 march(L[11]+10.5,L[12]+2.6,.05,10)
 rn=np.random.default_rng(3)
 for i in range(16):
