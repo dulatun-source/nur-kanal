@@ -110,4 +110,8 @@ s='\n'.join(l if l.lstrip().startswith('//') else re.sub(r"'([^'\n]*)'",rep,l) f
 assert not set(D)-used,set(D)-used
 code=re.sub(r'//.*','',s);assert not re.search("'[^'\n]*[ҰҺІұһі][^'\n]*'",code) and not re.search('[ҰҺІұһі]',''.join(Q+TT))
 s=s.replace("const CFG={","const CFG={ui:['АРҚА','УРЫС КАРТАСЫ','САНЛАР ШАМА МЕНЕН АЛЫНҒАН · ШӘРТЛИ КӨРСЕТИЛГЕН','БАСҚЫШ'],",1)
+# время событий под каракалпакскую речь
+for a,b in [('in:L[5]+4.1,shot:L[5]+4.3,dawn:L[5]+4.6','in:L[5]+4.3,shot:L[5]+4.5,dawn:L[5]+4.8'),('t>L[1]+9?','t>L[1]+9.4?'),
+ ('m(t,L[13]+7.7,L[13]+9.3)','m(t,L[13]+8,L[13]+9.9)')]:
+    assert s.count(a)==1,a;s=s.replace(a,b)
 open('battle.js','w').write(s);print(len(''.join(Q)),'знаков')
