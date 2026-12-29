@@ -1,0 +1,13 @@
+c=__import__('json').load(open('timeline.json'))['lines'];sn=lambda i,j:c[i]['t']+c[i]['c'][j][0]
+march(-.2 if False else .1,L[1]-.4,.045,8);gallop(1.4,L[1]-.6,.025,2);march(L[1],L[3]+.4,.055,10);horn(sn(1,1)+.3);march(L[3]+2.2,L[3]+4,.03,4)
+for i in range(6): add(L[2]+1.4+i*.3,clang(.012))
+march(L[4]-.2,L[5]+.6,.065,12);horn(L[4]+.3);march(L[5]+.6,L[6]-.4,.045,8);march(L[6]+.2,L[6]+4.6,.03,5)
+gallop(L[8]-.2,L[9]-.5,.05,12);horn(L[8]+.2);gallop(L[9]-.2,L[9]+3,.035,8)
+fx+=band(N,200,900)*env([(0,0),(L[9]-.4,0),(L[9]+.6,.007),(L[12]-.6,.007),(L[12],0),(E,0)])
+for i in range(9): n=int(.18*S);add(L[9]+4.6+i*.62,band(n,300,1400)*np.hanning(n)*.03)
+add(L[10]+3.7,thud(60,.5,.14));gallop(L[10]+4,L[11]+.2,.035,4)
+gallop(L[11]+.1,L[11]+3.6,.06,10);add(L[11]+3.55,thud(60,.5,.18))
+for i in range(9): add(L[11]+3.6+i*.28,clang(.02))
+gallop(L[11]+6.7,L[11]+9,.045,5);add(L[11]+9.1,thud(52,.6,.2))
+gallop(L[12]-.1,L[12]+2.8,.045,10);gallop(L[14]-.6,L[14]+5,.04,8)
+roar([(0,0),(L[11]+.6,0),(L[11]+2,.014),(L[11]+6,.008),(L[11]+8,0),(E,0)])
