@@ -98,7 +98,7 @@ function fx(t){const k=scn(t);
  if(k=='c')dust(t,14,200,880,1080,140,.14*win(t,T.sp,T.sp+2.6,.4));
  fade(t)}
 // запас воды: пять капель, на сколько дней осталось
-function water(x,y,n,al){if(al<=0)return;A(al);g.fillStyle='rgba(5,8,12,.88)';g.fillRect(x-172,y-46,344,92);txt('СУЎ ЗАПАСЫ',x-154,y+8,24);for(let i=0;i<5;i++){const X=x+8+i*34,f=cl(n-i),p=new Path2D(`M${X} ${y-26} C${X+6} ${y-10} ${X+13} ${y-2} ${X+13} ${y+9} A13 13 0 0 1 ${X-13} ${y+9} C${X-13} ${y-2} ${X-6} ${y-10} ${X} ${y-26}Z`);g.fillStyle='#22303a';g.fill(p);if(f>0){g.save();g.beginPath();g.rect(X-16,y+23-50*f,32,60);g.clip();g.fillStyle='#35a7dd';g.fill(p);g.restore()}g.strokeStyle=n<=0?'#ff5a4d':'#a8dcf2';g.lineWidth=2.4;g.stroke(p)}A(1)}
+function water(x,y,n,al){if(al<=0)return;A(al);g.fillStyle='rgba(5,8,12,.88)';g.fillRect(x-222,y-46,394,92);txt('СУЎ ЗАПАСЫ',x-204,y+8,24);for(let i=0;i<5;i++){const X=x+8+i*34,f=cl(n-i),p=new Path2D(`M${X} ${y-26} C${X+6} ${y-10} ${X+13} ${y-2} ${X+13} ${y+9} A13 13 0 0 1 ${X-13} ${y+9} C${X-13} ${y-2} ${X-6} ${y-10} ${X} ${y-26}Z`);g.fillStyle='#22303a';g.fill(p);if(f>0){g.save();g.beginPath();g.rect(X-16,y+23-50*f,32,60);g.clip();g.fillStyle='#35a7dd';g.fill(p);g.restore()}g.strokeStyle=n<=0?'#ff5a4d':'#a8dcf2';g.lineWidth=2.4;g.stroke(p)}A(1)}
 function fade(t){for(const[s]of T.sc){const k=1-Math.abs(t-s)/.3;if(k>0){A(k*1.2);ST(1,0,0,1,0,0);g.fillStyle='#050508';g.fillRect(-300,-300,W+800,2600);A(1)}}}
 
 function scroll(x,y,a,s){if(a<=0)return;A(a);g.fillStyle='rgba(0,0,0,.5)';g.fillRect(x-208,y-52,426,112);g.fillStyle='#e6cf9c';g.fillRect(x-212,y-58,424,112);g.fillStyle='#b98f55';g.fillRect(x-220,y-64,12,124);g.fillRect(x+208,y-64,12,124);g.direction='rtl';txt(s,x,y+16,46,'#3a2413','center','normal','Hafs');g.direction='ltr';A(1)}
