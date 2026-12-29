@@ -29,7 +29,8 @@ def day(d):
             jobs.append({'out': dst, 'text': p['caption'], 'night': s >= '12'})
         plan.append({'time': s, 'id': p['id'], 'title': clean(p['caption'].split('\n')[0])[:90], 'caption': clean(cap), 'dir': os.path.relpath(dst, ROOT)})
     # старые посты канала (social/archive.json) — по 6 в день в свободные слоты
-    for a in json.load(open(os.path.join(ROOT, 'social', 'archive.json'))):
+    # выключено владельцем 29.12.2026: «сделай точно как в тг каналах, много постов не надо»
+    for a in []:
         if a['date'] != d: continue
         if 'folder' in a:
             f = os.path.join(a['folder'], a['name'] + '_kz.mp4'); cap = json.load(open(os.path.join(ROOT, a['folder'], 'captions.json'))).get('kz')
