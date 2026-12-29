@@ -2,7 +2,8 @@
 """Дәріс 1, 16:9. build.py <папка: d1.mp3, words.json, v1..v5.mp4> <выход.mp4>  (звук ұстаза в репозиторий не кладём)"""
 import sys,json,re,os,subprocess,shutil
 from concurrent.futures import ThreadPoolExecutor
-D=os.path.dirname(os.path.abspath(__file__)); S,OUT=sys.argv[1:3]; W=S+'/w'; shutil.rmtree(W,1); os.makedirs(W)
+D=os.path.dirname(os.path.abspath(__file__)); S,OUT=sys.argv[1:3]; W=S+'/w'; ZV='--zvuk' in sys.argv  # --zvuk: планы уже готовы, только звук и склейка
+if not ZV: shutil.rmtree(W,1); os.makedirs(W)
 A0,FPS,X=35.4,25,0.6
 nz=lambda s:re.sub(r'[^\w ]','',s.lower()).strip()
 w=json.load(open(S+'/words.json')); w=[x for x in (w['words'] if isinstance(w,dict) else w) if x.get('type','word')=='word' and nz(x['text'])]
@@ -47,7 +48,7 @@ for a,b in zip(ev,ev[1:]):
     else:lay.append([a,b,c,k])
 json.dump(lay,open(W+'/lay.json','w'),ensure_ascii=False)
 json.dump(caps,open(W+'/caps.json','w'),ensure_ascii=False)
-subprocess.run(['node',D+'/titry.js',W],check=True)
+if not ZV: subprocess.run(['node',D+'/titry.js',W],check=True)
 if '--titry' in sys.argv:sys.exit()
 def src(n,off,d,idx):
     """входы ffmpeg и фильтр одного плана: плавное движение, непрерывное и в хвосте перехода"""
@@ -76,10 +77,11 @@ def seg(n):
     r=subprocess.run(['ffmpeg','-v','error','-y',*inp,'-f','concat','-safe','0','-i',f'{W}/l{n}.txt','-filter_complex',f,'-map','[o]','-frames:v',str(round(d*FPS)),'-threads','2','-c:v','libx264','-preset','veryfast','-crf','22','-maxrate','3M','-bufsize','6M',f'{W}/s{n:02d}.mp4'],capture_output=True,text=True)
     if r.returncode or r.stderr:print(n,shots[n],r.stderr[-600:])
 only=[int(x) for x in os.environ.get('ONLY','').split(',') if x] or range(len(shots))
-with ThreadPoolExecutor(4) as p:list(p.map(seg,only))
+if not ZV:
+  with ThreadPoolExecutor(4) as p:list(p.map(seg,only))
 if os.environ.get('ONLY'):sys.exit()
 open(W+'/all.txt','w').write(''.join(f"file 's{n:02d}.mp4'\n" for n in range(len(shots))))
-mute='+'.join(f'between(t,{a-.6},{b+.3})' for a,b,_ in cz) or '0'
-af=f"[1:a]atrim={A0}:{A1},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,highpass=f=70,afade=t=in:d=.3,afade=t=out:st={A1-A0-.3}:d=.3,apad[a];[2:a]aresample=48000,aformat=channel_layouts=stereo,volume='if(gt({mute},0),0,0.10)':eval=frame[m];[a][m]amix=2:normalize=0:duration=first,atrim=0:{TOT},loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,afade=t=out:st={TOT-2}:d=2[o]"
+tish='*'.join(['0.10']+[f'clip(max({a-.3:.2f}-t,t-{b:.2f})/0.9,0,1)' for a,b,_ in cz])  # под аятами нашид стихает
+af=f"[1:a]atrim={A0}:{A1},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,highpass=f=70,afade=t=in:d=0.3,afade=t=out:st={A1-A0-.3}:d=0.3,apad[a];[2:a]aresample=48000,aformat=channel_layouts=stereo,volume='{tish}':eval=frame[m];[a][m]amix=2:normalize=0:duration=first,atrim=0:{TOT},loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,afade=t=out:st={TOT-2}:d=2[o]"
 subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-i',W+'/all.txt','-i',S+'/d1.mp3','-stream_loop','-1','-i',D+'/../../muzyka/1_emotional_humming.m4a','-filter_complex',af,'-map','0:v','-map','[o]','-c:v','copy','-c:a','aac','-b:a','160k','-t',str(TOT),'-movflags','+faststart',OUT],check=True)
 print(OUT,TOT)
