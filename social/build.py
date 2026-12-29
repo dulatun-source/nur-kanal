@@ -11,6 +11,15 @@ from PIL import Image
 def clean(t):  # маркеры ~…~ из Telegram в подписи не нужны
     return '\n'.join(l[1:-1] if len(l) > 2 and l.startswith('~') and l.endswith('~') else l for l in t.split('\n'))
 
+def pad(src, dst):
+    """Ролик для Instagram/TikTok: телефоны обрезают края 9:16, поэтому кадр уменьшается до 880 px
+    и ставится сверху на тёмный фон 1080×1920 (одобрено владельцем 29.12.2026). Telegram — без изменений."""
+    if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src): return
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-vf',
+                    'scale=880:-2,pad=1080:1920:100:40:color=0x0b0d10,setsar=1',
+                    '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-pix_fmt', 'yuv420p',
+                    '-c:a', 'copy', '-movflags', '+faststart', dst], check=True)
+
 def day(d):
     out = os.path.join(ROOT, 'social', 'media', d); os.makedirs(out, exist_ok=True)
     plan, jobs = [], []
@@ -52,7 +61,9 @@ def day(d):
         f = os.path.join(v['folder'], f"{v['name']}_kz.mp4"); c = os.path.join(ROOT, v['folder'], 'captions.json')
         if not os.path.exists(os.path.join(ROOT, f)) or not os.path.exists(c): continue
         cap = json.load(open(c)).get('kz')
-        if cap: plan.append({'time': v['time'], 'id': v['name'], 'title': clean(cap.split('\n')[0])[:90], 'caption': clean(cap), 'video': f})
+        if not cap: continue
+        sv = os.path.join(out, 'v' + v['time'].replace(':', '') + '.mp4'); pad(os.path.join(ROOT, f), sv)
+        plan.append({'time': v['time'], 'id': v['name'], 'title': clean(cap.split('\n')[0])[:90], 'caption': clean(cap), 'video': os.path.relpath(sv, ROOT)})
     if jobs:
         jf = os.path.join(out, '_job.json'); json.dump(jobs, open(jf, 'w'), ensure_ascii=False)
         subprocess.run(['node', os.path.join(ROOT, 'social', 'slides.js'), jf], check=True); os.remove(jf)
