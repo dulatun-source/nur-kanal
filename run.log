@@ -13485,3 +13485,18 @@ ru Bad Request: message is not modified: specified new message content and reply
 kz Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
 qq Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
 en Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+=== 2026-12-29 17:05:36 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2026-12-29 17:00 UTC, опоздание 0:05:37.475664
+>> python3 post_audio.py 2026-12-29 ru kz qq uz --tz=Asia/Tashkent
+ru OK message_id 285
+kz OK message_id 291
+qq OK message_id 290
+uz OK message_id 283
+>> python3 katalog.py
+uz Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+сбой связи: <urlopen error [Errno 104] Connection reset by peer> — повтор
+ru Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+kz Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+qq Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+en Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
