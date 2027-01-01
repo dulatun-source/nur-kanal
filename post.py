@@ -42,14 +42,18 @@ def week_post(lang, date, slot):
                     if p['slot'] == slot:
                         return p
 
-KEYCAP = {1: '1️⃣', 3: '3️⃣', 10: '🔟', 100: '💯'}
+KEYCAP = {1: '1️⃣', 3: '3️⃣', 7: '7️⃣', 10: '🔟', 100: '💯'}
 
 def zikr_list(lang, date, slot):
     z = json.load(open(os.path.join(ROOT, 'content', 'zikr_checklist.json')))
     part = z['slots'].get(slot)
     if not part or lang not in z['head'][part]:
         return None
-    keys = z['sets'][part][datetime.date.fromisoformat(date).weekday()]
+    cyc = z.get('cycle', {}).get(part)
+    if cyc and date >= z['cycle_from']:  # круг из 30 наборов: каждый — раз в месяц
+        keys = cyc[(datetime.date.fromisoformat(date) - datetime.date.fromisoformat(z['cycle_from'])).days % len(cyc)]
+    else:
+        keys = z['sets'][part][datetime.date.fromisoformat(date).weekday()]
     words = z['count'][lang]
     out = [z['head'][part][lang]]
     for k in keys:
