@@ -14846,3 +14846,17 @@ ru Bad Request: message is not modified: specified new message content and reply
 kz Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
 qq Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
 en Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+=== 2027-01-01 03:02:56 UTC · workflow_dispatch
+Токен: OK @NurDuaZikr_bot
+Слот 2027-01-01 03:00 UTC, опоздание 0:02:56.669059
+>> python3 post_video.py video/juma_01yan juma_01yan ru kz qq uz --tz=Asia/Tashkent
+ru OK message_id 304
+kz OK message_id 312
+qq OK message_id 311
+uz OK message_id 302
+>> python3 katalog.py
+uz Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+ru Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+kz Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+qq Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+en Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
