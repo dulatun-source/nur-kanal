@@ -1,5 +1,5 @@
 {
- "_izoh": "Qisqa zikr çek-listi: tong 07:30, keç 16:00. Har kuni 3 ta zikr. sets[0]=dushanba … sets[6]=yakshanba",
+ "_izoh": "Qisqa zikr çek-listi: tong 07:30, keç 16:00. Har kuni 3 ta zikr. sets[0]=dushanba … sets[6]=yakshanba. 16:00 с 03.01.2027 — cycle.kech, круг 30 дней: один набор не чаще раза в месяц",
  "slots": {
   "07:30": "tong",
   "16:00": "kech"
@@ -212,7 +212,7 @@
    "en": {
     "tr": "Allahumma ʿafini fi badani, Allahumma ʿafini fi samʿi, Allahumma ʿafini fi basari, la ilaha illa Ant",
     "text": "O Allah, grant me well-being in my body, in my hearing and in my sight. There is no god but You",
-    "src": "Ábiw Dawıt, 5090"
+    "src": "Abu Dawud, 5090"
    }
   },
   "adada": {
@@ -412,6 +412,365 @@
     "text": "O Allah, I ask You for beneficial knowledge, pure provision and accepted deeds",
     "src": "Ibn Majah, 925"
    }
+  },
+  "radiytu": {
+   "n": 3,
+   "ar": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ ﷺ نَبِيًّا",
+   "uz": {
+    "tr": "Roziytu billahi Robban, va bil-Islami dinan, va bi-Muhammadin ﷺ nabiyya",
+    "text": "Robbim Alloh ekanidan, dinim Islom ekanidan va Payğambarim Muhammad ﷺ ekanidan roziman",
+    "src": "Abu Dovud, 5072; Termiziy, 3389"
+   },
+   "ru": {
+    "tr": "Радыту би-Ллахи Раббан, ва би-ль-Ислами динан, ва би-Мухаммадин ﷺ набиййа",
+    "text": "Я доволен Аллахом как Господом, исламом как религией и Мухаммадом ﷺ как пророком",
+    "src": "Абу Дауд, 5072; ат-Тирмизи, 3389"
+   },
+   "kz": {
+    "tr": "Радиту билләһи Раббән, уә бил-Исләми динән, уә би Мухаммадин ﷺ нәбиййә",
+    "text": "Раббым — Алла, дінім — Ислам, пайғамбарым — Мұхаммед ﷺ болғанына разымын",
+    "src": "Әбу Дәуіт, 5072; Тирмизи, 3389"
+   },
+   "qq": {
+    "tr": "Разийту биллаҳи Раббан, ўа бил-Ислами динан, ўа би Муҳаммадин ﷺ набийя",
+    "text": "Рәббим — Аллаҳ, диним — Ислам, пайғамбарым — Муҳаммед ﷺ болғанына разыман",
+    "src": "Әбиў Даўыт, 5072; Термизий, 3389"
+   },
+   "tj": {
+    "tr": "Разийту биллоҳи Роббан, ва бил-Исломи динан, ва би Муҳаммадин ﷺ набийё",
+    "text": "Ба Аллоҳ ҳамчун Парвардигор, ба Ислом ҳамчун дин ва ба Муҳаммад ﷺ ҳамчун паёмбар розӣ шудам",
+    "src": "Абӯдовуд, 5072; Тирмизӣ, 3389"
+   },
+   "en": {
+    "tr": "Raditu billahi Rabban, wa bil-Islami dinan, wa bi-Muhammadin ﷺ nabiyya",
+    "text": "I am pleased with Allah as my Lord, with Islam as my religion and with Muhammad ﷺ as my Prophet",
+    "src": "Abu Dawud, 5072; al-Tirmidhi, 3389"
+   }
+  },
+  "hasbi": {
+   "n": 7,
+   "ar": "حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ، عَلَيْهِ تَوَكَّلْتُ، وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+   "uz": {
+    "tr": "Hasbiyallohu, la ilaha illa huva, ʼalayhi tavakkaltu, va huva Robbul-ʼarşil-ʼazim",
+    "text": "Menga Alloh kifoya, Undan özga iloh yöq. Unga tavakkul qildim, U uluğ Arşning Robbidir",
+    "src": "Abu Dovud, 5081"
+   },
+   "ru": {
+    "tr": "Хасбия-Ллаху ля иляха илля хува, ‘аляйхи таваккальту, ва хува Раббу-ль-‘арши-ль-‘азым",
+    "text": "Достаточно мне Аллаха, нет божества, кроме Него. На Него я уповаю, и Он — Господь великого Трона",
+    "src": "Абу Дауд, 5081"
+   },
+   "kz": {
+    "tr": "Хасбийаллаһу лә иләһә иллә һуә, ‘аләйһи тәуәккәлту, уә һуә Раббул-‘аршил-‘азим",
+    "text": "Маған Алла жеткілікті. Одан басқа құдай жоқ. Оған ғана тәуекел еттім. Ол — ұлы Аршының Иесі",
+    "src": "Әбу Дәуіт, 5081"
+   },
+   "qq": {
+    "tr": "Ҳасбияллаҳу ла илаҳа илла ҳуўа, алайҳи таўаккалту, ўа ҳуўа Раббул-аршил-азим",
+    "text": "Маған Аллаҳ жеткиликли, Оннан басқа илаҳ жоқ. Оған тәўекел еттим, Ол — уллы Арштың Рәбби",
+    "src": "Әбиў Даўыт, 5081"
+   },
+   "tj": {
+    "tr": "Ҳасбияллоҳу ло илоҳа илло ҳува, ъалайҳи таваккалту, ва ҳува Роббул-ъаршил-ъазим",
+    "text": "Аллоҳ маро бас аст, ҷуз Ӯ маъбуде нест. Бар Ӯ таваккал кардам ва Ӯ Парвардигори Арши бузург аст",
+    "src": "Абӯдовуд, 5081"
+   },
+   "en": {
+    "tr": "Hasbiyallahu la ilaha illa huwa, ʿalayhi tawakkaltu, wa huwa Rabbul-ʿarshil-ʿazim",
+    "text": "Allah is sufficient for me; there is no god but Him. In Him I put my trust, and He is the Lord of the Mighty Throne",
+    "src": "Abu Dawud, 5081"
+   }
+  },
+  "sayyid": {
+   "n": 1,
+   "ar": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+   "uz": {
+    "tr": "Allohumma Anta Robbiy, la ilaha illa Anta, xolaqtaniy va ana ʼabduka, va ana ʼala ʼahdika va vaʼdika mastatoʼtu, aʼuzu bika min şarri ma sonaʼtu, abuʼu laka biniʼmatika ʼalayya, va abuʼu bizanbiy, fağfir liy, fainnahu la yağfiruz-zunuba illa Anta",
+    "text": "Allohim, Sen mening Robbimsan, Sendan özga iloh yöq. Sen meni yaratding, men Sening bandangman. Qölimdan kelgança Sening ahding va vaʼdangga sodiqman. Qilgan işlarimning yomonligidan Senga panoh tilayman. Menga bergan neʼmatingni eʼtirof etaman va gunohimni ham eʼtirof etaman. Meni keçir, çunki gunohlarni Sendan boşqa heç kim keçirmaydi",
+    "src": "Buxoriy, 6306"
+   },
+   "ru": {
+    "tr": "Аллахумма Анта Рабби, ля иляха илля Анта, халяктани ва ана ‘абдук, ва ана ‘аля ‘ахдика ва ва‘дика ма-стата‘ту, а‘узу бика мин шарри ма сана‘ту, абу’у ляка би-ни‘матика ‘аляййа, ва абу’у би-занби, фа-гфир ли, фа-иннаху ля йагфиру-з-зунуба илля Анта",
+    "text": "О Аллах, Ты — мой Господь, нет божества, кроме Тебя. Ты сотворил меня, а я — Твой раб, и я верен завету с Тобой и Твоему обещанию, пока у меня есть силы. Прибегаю к Тебе от зла того, что я совершил. Признаю Твою милость ко мне и признаю свой грех. Прости же меня, ибо никто не прощает грехи, кроме Тебя",
+    "src": "аль-Бухари, 6306"
+   },
+   "kz": {
+    "tr": "Аллаһумма Әнтә Рабби, лә иләһә иллә Әнт, халақтани уә әнә ‘абдук, уә әнә ‘алә ‘аһдикә уә уә‘дикә мәстата‘ту, ә‘узу бикә мин шарри мә сана‘ту, әбу’у ләкә бини‘мәтикә ‘аләййә, уә әбу’у бизәнби, фағфир ли, фә иннәһу лә йағфируз-зунубә иллә Әнт",
+    "text": "Уа, Алла, Сен — менің Раббымсың, Сенен басқа құдай жоқ. Сен мені жараттың, мен — Сенің құлыңмын. Шамам келгенше Сенімен жасасқан келісімім мен Сенің уәдеңе адалмын. Істеген ісімнің жамандығынан Саған сыйынамын. Маған берген нығметіңді мойындаймын, күнәмді де мойындаймын. Мені кешіре гөр, өйткені күнәларды Сенен басқа ешкім кешірмейді",
+    "src": "Бұхари, 6306"
+   },
+   "qq": {
+    "tr": "Аллаҳумма Анта Рабби, ла илаҳа илла Анта, халақтани ўа ана абдука, ўа ана ала аҳдика ўа ўаъдика мастатаъту, аъузу бика мин шарри ма санаъту, абуъу лака биниъматика алайя, ўа абуъу бизанби, фағфир ли, фаиннаҳу ла яғфируз-зунуба илла Анта",
+    "text": "Аллаҳым, Сен — мениң Рәббимсең, Сеннен басқа илаҳ жоқ. Сен мени жараттың, мен — Сениң бендеңмен. Күшим жеткенше Сениң менен келисимиме ҳәм Сениң ўәдеңе садықпан. Ислеген исимниң жаманлығынан Саған сыйынаман. Маған берген нәметиңди мойынлайман, гүнамды да мойынлайман. Мени кешире гөр, себеби гүналарды Сеннен басқа ҳеш ким кеширмейди",
+    "src": "Бухарий, 6306"
+   },
+   "tj": {
+    "tr": "Аллоҳумма Анта Роббӣ, ло илоҳа илло Анта, халақтанӣ ва ана ъабдука, ва ана ъало ъаҳдика ва ваъдика мастатаъту, аъузу бика мин шарри мо санаъту, абӯъу лака биниъматика ъалайя, ва абӯъу бизанбӣ, фағфир лӣ, фаиннаҳу ло яғфируз-зунуба илло Анта",
+    "text": "Илоҳо, Ту Парвардигори манӣ, ҷуз Ту маъбуде нест. Маро Ту офаридӣ ва ман бандаи Тӯам. То тавонам, бар аҳду ваъдаи Ту устуворам. Аз шарри он чи кардаам, ба Ту паноҳ мебарам. Ба неъмати Ту бар худ иқрор мекунам ва ба гуноҳам низ иқрор мекунам. Пас маро бубахш, зеро ҷуз Ту касе гуноҳонро намебахшад",
+    "src": "Бухорӣ, 6306"
+   },
+   "en": {
+    "tr": "Allahumma Anta Rabbi, la ilaha illa Anta, khalaqtani wa ana ʿabduka, wa ana ʿala ʿahdika wa waʿdika mastataʿtu, aʿudhu bika min sharri ma sanaʿtu, abu'u laka bi niʿmatika ʿalayya, wa abu'u bi dhanbi, faghfir li, fa innahu la yaghfirudh-dhunuba illa Anta",
+    "text": "O Allah, You are my Lord; there is no god but You. You created me and I am Your servant, and I keep to Your covenant and Your promise as much as I can. I seek refuge in You from the evil of what I have done. I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for none forgives sins but You",
+    "src": "al-Bukhari, 6306"
+   }
+  },
+  "hayy": {
+   "n": 1,
+   "ar": "يَا حَيُّ يَا قَيُّومُ، بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+   "uz": {
+    "tr": "Ya Hayyu, ya Qayyum, birohmatika astağis, aslih liy şaʼniy kullahu, va la takilniy ila nafsiy torfata ʼayn",
+    "text": "Ey Tirik, ey Abadiy Turuvçi! Rahmating bilan yordam sörayman. Barça işlarimni isloh qil va meni köz oçib-yumgunça ham özimga topşirib qöyma",
+    "src": "Nasaiy; Hokim"
+   },
+   "ru": {
+    "tr": "Йа Хаййу, йа Каййум, би-рахматика астагис, аслих ли ша’ни кулляху, ва ля такильни иля нафси тарфата ‘айн",
+    "text": "О Живой, о Вечносущий! К Твоей милости взываю о помощи: исправь все мои дела и не оставляй меня на самого себя даже на мгновение ока",
+    "src": "ан-Насаи; аль-Хаким"
+   },
+   "kz": {
+    "tr": "Йә Хаййу, йә Қаййум, бирахмәтикә әстағис, әслих ли шә’ни куллаһу, уә лә тәкилни илә нафси тарфәтә ‘айн",
+    "text": "Уа, Тірі, уа, Бәрін Басқарушы! Сенің рахметіңнен жәрдем тілеймін. Барлық ісімді түзей гөр және мені көзді ашып-жұмғандай сәтке де өз-өзіме қалдырма",
+    "src": "Насаи; Хаким"
+   },
+   "qq": {
+    "tr": "Я Ҳаййу, я Қаййум, бираҳматика астағис, аслиҳ ли шаъни куллаҳу, ўа ла такилни ила нафси тарфата айн",
+    "text": "Әй Тири, әй Бәрин Басқарыўшы! Сениң рәҳметиңнен жәрдем сорайман. Барлық исимди дүзете гөр ҳәм мени көз ашып-жумғанша да өзиме қалдырма",
+    "src": "Насаий; Ҳаким"
+   },
+   "tj": {
+    "tr": "Ё Ҳаййу, ё Қайюм, бираҳматика астағис, аслиҳ лӣ шаънӣ куллаҳу, ва ло такилнӣ ило нафсӣ тарфата ъайн",
+    "text": "Эй Зинда, эй Поянда! Ба раҳмати Ту мадад металабам. Ҳамаи корҳоямро ислоҳ кун ва маро як лаҳза ҳам ба худам вомагузор",
+    "src": "Насоӣ; Ҳоким"
+   },
+   "en": {
+    "tr": "Ya Hayyu, ya Qayyum, bi rahmatika astaghith, aslih li sha'ni kullahu, wa la takilni ila nafsi tarfata ʿayn",
+    "text": "O Ever-Living, O Sustainer of all! By Your mercy I seek help: set right all my affairs and do not leave me to myself even for the blink of an eye",
+    "src": "al-Nasa'i; al-Hakim"
+   }
+  },
+  "tahlil": {
+   "n": 1,
+   "ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+   "uz": {
+    "tr": "La ilaha illallohu vahdahu la şarika lah, lahul-mulku va lahul-hamd, va huva ʼala kulli şayʼin qodir",
+    "text": "Allohdan özga iloh yöq, U yagona, Uning şeriki yöq. Mulk ham, hamd ham Unikidir. U har narsaga qodirdir",
+    "src": "Abu Dovud, 5077; Ibn Moja, 3867"
+   },
+   "ru": {
+    "tr": "Ля иляха илля-Ллаху вахдаху ля шарика лях, ляху-ль-мульку ва ляху-ль-хамд, ва хува ‘аля кулли шай’ин кадир",
+    "text": "Нет божества, кроме Аллаха, Единого, у Которого нет сотоварища. Ему принадлежит власть и Ему хвала, и Он над всякой вещью мощен",
+    "src": "Абу Дауд, 5077; Ибн Маджа, 3867"
+   },
+   "kz": {
+    "tr": "Лә иләһә иллаллаһу уахдәһу лә шәрикә ләһ, ләһул-мулку уә ләһул-хамд, уә һуә ‘алә кулли шәй’ин қадир",
+    "text": "Алладан басқа құдай жоқ, Ол жалғыз, Оның серігі жоқ. Билік те, мадақ та Оған тән. Ол — барлық нәрсеге құдіретті",
+    "src": "Әбу Дәуіт, 5077; Ибн Мәжә, 3867"
+   },
+   "qq": {
+    "tr": "Ла илаҳа иллаллаҳу ўаҳдаҳу ла шарика лаҳ, лаҳул-мулку ўа лаҳул-ҳамд, ўа ҳуўа ала кулли шайъин қадир",
+    "text": "Аллаҳтан басқа илаҳ жоқ, Ол жалғыз, Оның шериги жоқ. Ҳүкимлик те, мақтаў да Оған тийисли. Ол ҳәр нәрсеге қүдиретли",
+    "src": "Әбиў Даўыт, 5077; Ибн Мажа, 3867"
+   },
+   "tj": {
+    "tr": "Ло илоҳа иллаллоҳу ваҳдаҳу ло шарика лаҳ, лаҳул-мулку ва лаҳул-ҳамд, ва ҳува ъало кулли шайъин қадир",
+    "text": "Ҷуз Аллоҳ маъбуде нест, Ӯ ягона аст ва шарике надорад. Подшоҳӣ ва ситоиш аз они Ӯст ва Ӯ бар ҳар чиз тавоност",
+    "src": "Абӯдовуд, 5077; Ибни Моҷа, 3867"
+   },
+   "en": {
+    "tr": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamd, wa huwa ʿala kulli shay'in qadir",
+    "text": "There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things",
+    "src": "Abu Dawud, 5077; Ibn Majah, 3867"
+   }
+  },
+  "kufr": {
+   "n": 3,
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ",
+   "uz": {
+    "tr": "Allohumma inniy aʼuzu bika minal-kufri val-faqr, va aʼuzu bika min ʼazobil-qobr, la ilaha illa Ant",
+    "text": "Allohim, kufrdan va faqirlikdan Senga panoh tilayman, qabr azobidan Senga panoh tilayman. Sendan özga iloh yöq",
+    "src": "Abu Dovud, 5090"
+   },
+   "ru": {
+    "tr": "Аллахумма инни а‘узу бика мина-ль-куфри ва-ль-факр, ва а‘узу бика мин ‘азаби-ль-кабр, ля иляха илля Ант",
+    "text": "О Аллах, прибегаю к Тебе от неверия и бедности и прибегаю к Тебе от мучений могилы. Нет божества, кроме Тебя",
+    "src": "Абу Дауд, 5090"
+   },
+   "kz": {
+    "tr": "Аллаһумма инни ә‘узу бикә минәл-куфри уәл-фақр, уә ә‘узу бикә мин ‘азәбил-қабр, лә иләһә иллә Әнт",
+    "text": "Уа, Алла, күпірліктен және кедейліктен Саған сыйынамын, қабір азабынан Саған сыйынамын. Сенен басқа құдай жоқ",
+    "src": "Әбу Дәуіт, 5090"
+   },
+   "qq": {
+    "tr": "Аллаҳумма инни аъузу бика минал-куфри ўал-фақр, ўа аъузу бика мин азабил-қабр, ла илаҳа илла Ант",
+    "text": "Аллаҳым, күпирликтен ҳәм пақырлықтан Саған сыйынаман, қәбир азабынан Саған сыйынаман. Сеннен басқа илаҳ жоқ",
+    "src": "Әбиў Даўыт, 5090"
+   },
+   "tj": {
+    "tr": "Аллоҳумма иннӣ аъузу бика минал-куфри вал-фақр, ва аъузу бика мин ъазобил-қабр, ло илоҳа илло Ант",
+    "text": "Илоҳо, аз куфр ва фақр ба Ту паноҳ мебарам ва аз азоби қабр ба Ту паноҳ мебарам. Ҷуз Ту маъбуде нест",
+    "src": "Абӯдовуд, 5090"
+   },
+   "en": {
+    "tr": "Allahumma inni aʿudhu bika minal-kufri wal-faqr, wa aʿudhu bika min ʿadhabil-qabr, la ilaha illa Ant",
+    "text": "O Allah, I seek refuge in You from disbelief and poverty, and I seek refuge in You from the punishment of the grave. There is no god but You",
+    "src": "Abu Dawud, 5090"
+   }
   }
+ },
+ "cycle_from": "2027-01-03",
+ "cycle": {
+  "kech": [
+   [
+    "kalimat",
+    "afini",
+    "hayy"
+   ],
+   [
+    "subhan",
+    "yadurru",
+    "afw"
+   ],
+   [
+    "tahlil",
+    "kufr",
+    "sayyid"
+   ],
+   [
+    "kalimat",
+    "subhan",
+    "hayy"
+   ],
+   [
+    "afini",
+    "yadurru",
+    "afw"
+   ],
+   [
+    "kalimat",
+    "tahlil",
+    "kufr"
+   ],
+   [
+    "afini",
+    "subhan",
+    "sayyid"
+   ],
+   [
+    "yadurru",
+    "afw",
+    "hayy"
+   ],
+   [
+    "kalimat",
+    "tahlil",
+    "sayyid"
+   ],
+   [
+    "subhan",
+    "yadurru",
+    "kufr"
+   ],
+   [
+    "afini",
+    "afw",
+    "hayy"
+   ],
+   [
+    "kalimat",
+    "kufr",
+    "sayyid"
+   ],
+   [
+    "afini",
+    "subhan",
+    "tahlil"
+   ],
+   [
+    "yadurru",
+    "afw",
+    "kufr"
+   ],
+   [
+    "hayy",
+    "tahlil",
+    "sayyid"
+   ],
+   [
+    "kalimat",
+    "subhan",
+    "kufr"
+   ],
+   [
+    "afini",
+    "yadurru",
+    "hayy"
+   ],
+   [
+    "afw",
+    "tahlil",
+    "sayyid"
+   ],
+   [
+    "kalimat",
+    "yadurru",
+    "hayy"
+   ],
+   [
+    "afini",
+    "subhan",
+    "afw"
+   ],
+   [
+    "tahlil",
+    "kufr",
+    "hasbi"
+   ],
+   [
+    "kalimat",
+    "afini",
+    "sayyid"
+   ],
+   [
+    "subhan",
+    "yadurru",
+    "hayy"
+   ],
+   [
+    "afw",
+    "tahlil",
+    "hasbi"
+   ],
+   [
+    "subhan",
+    "kufr",
+    "sayyid"
+   ],
+   [
+    "kalimat",
+    "afini",
+    "afw"
+   ],
+   [
+    "yadurru",
+    "hayy",
+    "hasbi"
+   ],
+   [
+    "tahlil",
+    "kufr",
+    "radiytu"
+   ],
+   [
+    "kalimat",
+    "subhan",
+    "sayyid"
+   ],
+   [
+    "afini",
+    "yadurru",
+    "hasbi"
+   ]
+  ]
  }
 }
