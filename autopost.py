@@ -19,11 +19,19 @@ SLOTS_OLD = ['06:30', '07:00', '07:30', '09:00', '10:00', '11:00', '12:30', '13:
 # вечерний зикр, дуа 18:00, дуа за семью (+ ночное аудио 22:00, ролики и посты о месяцах в 10:00).
 SLOTS_NEW = ['06:30', '09:00', '10:00', '12:30', '16:00', '18:00', '21:30']
 SLOTS_FROM = '2026-12-28'
-SLOTS = SLOTS_NEW
+# С 02.01.2027 (владелец): 5 постов в день и все — утро, аят дня, вечерний зикр, дуа 18:00,
+# ролик 20:00 (если ролика нет — текст недели на 20:00). Без 12:30, 21:30 и ночного аудио.
+SLOTS5 = ['06:30', '09:00', '16:00', '18:00', '20:00']
+SLOTS5_FROM = '2027-01-02'
+SLOTS = SLOTS5
 
 
 def slots(d):
-    return SLOTS_NEW if d >= SLOTS_FROM else SLOTS_OLD
+    return SLOTS5 if d >= SLOTS5_FROM else SLOTS_NEW if d >= SLOTS_FROM else SLOTS_OLD
+
+
+def audio_on(d):
+    return d < SLOTS5_FROM
 AUDIO = '22:00'
 MAX_LATE = datetime.timedelta(hours=2)
 
@@ -90,12 +98,12 @@ def main():
             print(f'{key}: уже опубликовано вручную — пропуск'); continue
         if key in posted:
             print(f'{key}: этот слот уже выполнен другим запуском — пропуск'); continue
-        if not dry and pf and (t in slots(d) or t == AUDIO or any(v['date'] == d and v['time'] == t for v in videos)):
+        if not dry and pf and (t in slots(d) or (t == AUDIO and audio_on(d)) or any(v['date'] == d and v['time'] == t for v in videos)):
             with open(pf, 'a') as f:
                 f.write(key + '\n')
         if t in slots(d):
             rc |= run(['post.py', d, t] + langs + flag, dry)
-        if t == AUDIO:
+        if t == AUDIO and audio_on(d):
             rc |= run(['post_audio.py', d] + langs + flag, dry)
         for v in videos:
             if v['date'] == d and v['time'] == t:

@@ -59,7 +59,27 @@ def zikr_list(lang, date, slot):
     out.append(z['foot'][part][lang])
     return {'slot': slot, 'type': 'text', 'id': 'zikr_' + part, 'caption': '\n\n'.join(out)}
 
+FIVE_FROM = '2027-01-02'  # 5 постов в день (владелец 02.01.2027), см. autopost.SLOTS5
+
+def video_at(date, slot):
+    return any(v['date'] == date and v['time'] == slot
+               for v in json.load(open(os.path.join(ROOT, 'video', 'schedule.json'))))
+
 def find(lang, date, slot):
+    if date >= FIVE_FROM:
+        if slot == '20:00' and video_at(date, slot):
+            return None  # в 20:00 только ролик
+        if slot == '09:00':
+            # пост о священном месяце (бывший слот 10:00) выходит вместо аята дня
+            for o in json.load(open(os.path.join(ROOT, 'content', 'oylar_posts.json')))['posts']:
+                if o['date'] == date and lang in o['caption']:
+                    return {'slot': slot, 'type': 'text', 'id': o['id'], 'caption': o['caption'][lang]}
+            # пятница без ролика о джуме: пост о джуме (бывший 11:00) вместо аята дня
+            j = week_post(lang, date, '11:00')
+            if j and datetime.date.fromisoformat(date).weekday() == 4 and not any(
+                    v['date'] == date and 'juma' in v['name']
+                    for v in json.load(open(os.path.join(ROOT, 'video', 'schedule.json')))):
+                return dict(j, slot=slot)
     p = week_post(lang, date, slot)
     if p:
         return p
@@ -79,6 +99,16 @@ def find(lang, date, slot):
     N = json.load(open(os.path.join(ROOT, 'content', 'napominaniya.json')))
     # 18:00 и 21:30 — круг из 14 дуа, по одной теме в день
     rot = N.get('rotation', {}).get(rem_slot)
+    if date >= FIVE_FROM:
+        # один круг из 28 дуа на 18:00: каждая дуа — раз в 4 недели (владелец 02.01.2027)
+        rot = (N['rotation']['18:00'] + N['rotation']['21:30']) if rem_slot == '18:00' else None
+        if rot:
+            e = rot[(datetime.date.fromisoformat(date) - datetime.date.fromisoformat(N['rotation_start'])).days % len(rot)]
+            if lang in e:
+                return {'slot': slot, 'type': 'text', 'id': e['id'], 'caption': e[lang]}
+            return None
+        if rem_slot not in ('06:30', '09:00', '16:00', '20:00'):
+            return None
     if rot and date >= N['rotation_start']:
         e = rot[(datetime.date.fromisoformat(date) - datetime.date.fromisoformat(N['rotation_start'])).days % len(rot)]
         if lang in e:
